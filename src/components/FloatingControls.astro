@@ -1,0 +1,300 @@
+---
+import SidebarSublist from '@astrojs/starlight/components/SidebarSublist.astro';
+
+const { sidebar, toc } = Astro.locals.starlightRoute;
+const pathname = Astro.url.pathname;
+const isEn = Astro.locals.starlightRoute?.lang === 'en' || /^\/en(\/|$)/.test(pathname);
+const normalizedPath = pathname.replace(/^\/en(?=\/|$)/, '') || '/';
+
+const sections = [
+  { label: isEn ? 'Chronicle' : '编年史', prefix: '/chronicle', groupLabel: isEn ? 'Starsea Chronicle' : '星海编年史' },
+  { label: isEn ? 'Neighbors' : '人物志', prefix: '/neighbors', groupLabel: isEn ? 'Neighbors & Characters' : '街市人物志' },
+  { label: isEn ? 'Stories' : '旅人故事集', prefix: '/stories', groupLabel: isEn ? 'Traveler Stories' : '旅人故事集' },
+  { label: isEn ? 'Almanac' : '风物与生活手账', prefix: '/archive', groupLabel: isEn ? 'Flora & Living Almanac' : '风物与生活手账' },
+  { label: isEn ? 'About' : '关于我们', prefix: '/preface', groupLabel: isEn ? 'About' : '关于我们' },
+];
+
+const activeSection = sections.find((s) => normalizedPath.startsWith(s.prefix));
+const filteredSidebar = activeSection
+  ? sidebar
+      .filter((entry) => entry.label === activeSection.groupLabel)
+      .flatMap((entry) => (entry.type === 'group' ? entry.entries : [entry]))
+  : sidebar;
+
+type TocItem = {
+  depth: number;
+  slug: string;
+  text: string;
+  children: TocItem[];
+};
+
+function flattenToc(items: TocItem[] = []): TocItem[] {
+  const result: TocItem[] = [];
+  for (const item of items) {
+    if (item.slug !== '_top' && item.slug !== 'footnote-label') {
+      result.push(item);
+    }
+    if (item.children?.length) {
+      result.push(...flattenToc(item.children));
+    }
+  }
+  return result;
+}
+
+const flatToc = toc ? flattenToc(toc.items as TocItem[]) : [];
+---
+
+<!-- 遮罩层（仅手机/平板右侧悬浮侧栏打开时显示） -->
+<div id="nc-drawer-backdrop" class="nc-drawer-backdrop" aria-hidden="true"></div>
+
+<!-- 右侧悬浮侧栏：当前根内列表树（手机端使用） -->
+<aside id="nc-drawer-tree" class="nc-right-drawer" aria-label={isEn ? 'Section Contents' : '本卷列表树'} aria-hidden="true">
+  <div class="nc-drawer-head">
+    <span class="nc-drawer-title">{activeSection ? activeSection.label : (isEn ? 'Chapters' : '章节列表')}</span>
+    <button type="button" class="nc-drawer-close" data-close-drawer aria-label={isEn ? 'Close' : '关闭'}>✕</button>
+  </div>
+  <div class="nc-drawer-body">
+    <SidebarSublist sublist={filteredSidebar} />
+  </div>
+</aside>
+
+<!-- 右侧悬浮侧栏：本页目录（手机/平板端使用） -->
+<aside id="nc-drawer-toc" class="nc-right-drawer" aria-label={isEn ? 'On this page' : '本页目录'} aria-hidden="true">
+  <div class="nc-drawer-head">
+    <span class="nc-drawer-title">{isEn ? 'On this page' : '本页目录'}</span>
+    <button type="button" class="nc-drawer-close" data-close-drawer aria-label={isEn ? 'Close' : '关闭'}>✕</button>
+  </div>
+  <div class="nc-drawer-body">
+    {
+      flatToc.length > 0 ? (
+        <ul class="nc-toc-list">
+          {flatToc.map((item) => (
+            <li class={`nc-toc-item depth-${item.depth}`}>
+              <a href={`#${item.slug}`} class="nc-toc-link">
+                {item.text}
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="nc-toc-empty">{isEn ? 'No headings on this page' : '本页暂无小节目录'}</p>
+      )
+    }
+  </div>
+</aside>
+
+<!-- 右下角四个悬浮球：从上到下依次为 回到顶部 / 根列表树 / 本页目录 / 深浅色调整 -->
+<div class="nc-fab-stack print:hidden" role="toolbar" aria-label="快捷阅读工具">
+  <button id="nc-fab-top" type="button" class="nc-fab" title="回到顶部" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5" />
+      <path d="M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <button id="nc-fab-tree" type="button" class="nc-fab" title="打开/收起本卷列表树" aria-label="打开或收起本卷列表树" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 6h16" />
+      <path d="M4 12h10" />
+      <path d="M4 18h14" />
+    </svg>
+  </button>
+
+  <button id="nc-fab-toc" type="button" class="nc-fab" title="打开/收起本页目录" aria-label="打开或收起本页目录" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="5" cy="7" r="1.3" fill="currentColor" stroke="none" />
+      <circle cx="5" cy="12" r="1.3" fill="currentColor" stroke="none" />
+      <circle cx="5" cy="17" r="1.3" fill="currentColor" stroke="none" />
+      <path d="M9 7h11" />
+      <path d="M9 12h11" />
+      <path d="M9 17h11" />
+    </svg>
+  </button>
+
+  <button id="nc-fab-theme" type="button" class="nc-fab" title="切换深浅色模式" aria-label="切换深浅色模式">
+    <svg class="nc-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+    </svg>
+    <svg class="nc-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+    </svg>
+  </button>
+</div>
+
+<script is:inline>
+  (() => {
+    const root = document.documentElement;
+    const body = document.body;
+
+    // 恢复桌面端左右栏自定义宽度
+    try {
+      const savedLeft = localStorage.getItem('nc-left-width');
+      const savedRight = localStorage.getItem('nc-right-width');
+      if (savedLeft) root.style.setProperty('--sl-sidebar-width', savedLeft + 'px');
+      if (savedRight) root.style.setProperty('--sl-toc-width', savedRight + 'px');
+    } catch {}
+
+    const backdrop = document.getElementById('nc-drawer-backdrop');
+    const drawerTree = document.getElementById('nc-drawer-tree');
+    const drawerToc = document.getElementById('nc-drawer-toc');
+    const fabStack = document.querySelector('.nc-fab-stack');
+    const fabTop = document.getElementById('nc-fab-top');
+    const fabTree = document.getElementById('nc-fab-tree');
+    const fabToc = document.getElementById('nc-fab-toc');
+    const fabTheme = document.getElementById('nc-fab-theme');
+
+    // 将悬浮球与右侧悬浮抽屉挂载到 body 根层级，避免被 .main-pane 的 isolation: isolate 截断层级而被桌面端右侧目录遮挡
+    [backdrop, drawerTree, drawerToc, fabStack].forEach((el) => {
+      if (el && el.parentElement !== body) {
+        body.appendChild(el);
+      }
+    });
+
+    const closeAllDrawers = () => {
+      [drawerTree, drawerToc].forEach((el) => {
+        if (!el) return;
+        el.classList.remove('open');
+        el.setAttribute('aria-hidden', 'true');
+      });
+      backdrop?.classList.remove('open');
+      fabTree?.setAttribute('aria-expanded', 'false');
+      fabToc?.setAttribute('aria-expanded', 'false');
+    };
+
+    const toggleDrawer = (target, trigger) => {
+      if (!target) return;
+      const willOpen = !target.classList.contains('open');
+      closeAllDrawers();
+      if (willOpen) {
+        target.classList.add('open');
+        target.setAttribute('aria-hidden', 'false');
+        backdrop?.classList.add('open');
+        trigger?.setAttribute('aria-expanded', 'true');
+      }
+    };
+
+    backdrop?.addEventListener('click', closeAllDrawers);
+    document.querySelectorAll('[data-close-drawer]').forEach((btn) => {
+      btn.addEventListener('click', closeAllDrawers);
+    });
+    drawerToc?.querySelectorAll('a').forEach((a) => {
+      a.addEventListener('click', closeAllDrawers);
+    });
+    drawerTree?.querySelectorAll('a').forEach((a) => {
+      a.addEventListener('click', closeAllDrawers);
+    });
+
+    // 1. 回到顶部
+    fabTop?.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // 2. 根列表树（手机端右侧悬浮抽屉；电脑端折叠/展开左侧树）
+    fabTree?.addEventListener('click', () => {
+      if (window.matchMedia('(min-width: 50rem)').matches) {
+        const collapsed = body.classList.toggle('nc-left-collapsed');
+        fabTree.setAttribute('aria-expanded', String(!collapsed));
+      } else {
+        toggleDrawer(drawerTree, fabTree);
+      }
+    });
+
+    // 3. 本页目录（手机/平板右侧悬浮抽屉；电脑端 >= 72rem 折叠/展开右侧目录）
+    fabToc?.addEventListener('click', () => {
+      if (window.matchMedia('(min-width: 72rem)').matches) {
+        const collapsed = body.classList.toggle('nc-right-collapsed');
+        fabToc.setAttribute('aria-expanded', String(!collapsed));
+      } else {
+        toggleDrawer(drawerToc, fabToc);
+      }
+    });
+
+    // 4. 深浅色切换
+    fabTheme?.addEventListener('click', () => {
+      const current = root.dataset.theme === 'dark' ? 'dark' : 'light';
+      const next = current === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try {
+        localStorage.setItem('starlight-theme', next);
+      } catch {}
+      document.querySelectorAll('starlight-theme-select select').forEach((sel) => {
+        sel.value = next;
+      });
+    });
+
+    // Esc 关闭抽屉
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAllDrawers();
+    });
+
+    // 电脑端左右侧栏拖动调整宽度
+    const initResizers = () => {
+      const leftPane = document.getElementById('starlight__sidebar');
+      if (leftPane && !document.getElementById('nc-resizer-left')) {
+        const leftHandle = document.createElement('div');
+        leftHandle.id = 'nc-resizer-left';
+        leftHandle.className = 'nc-resizer nc-resizer-left';
+        leftHandle.title = '拖动调整左侧目录宽度';
+        body.appendChild(leftHandle);
+
+        leftHandle.addEventListener('pointerdown', (e) => {
+          if (!window.matchMedia('(min-width: 50rem)').matches) return;
+          e.preventDefault();
+          leftHandle.setPointerCapture(e.pointerId);
+          body.classList.add('nc-resizing');
+
+          const onMove = (ev) => {
+            const w = Math.min(440, Math.max(220, ev.clientX));
+            root.style.setProperty('--sl-sidebar-width', w + 'px');
+          };
+          const onUp = () => {
+            body.classList.remove('nc-resizing');
+            const val = parseInt(getComputedStyle(root).getPropertyValue('--sl-sidebar-width'), 10);
+            if (!Number.isNaN(val)) {
+              try { localStorage.setItem('nc-left-width', String(val)); } catch {}
+            }
+            leftHandle.removeEventListener('pointermove', onMove);
+            leftHandle.removeEventListener('pointerup', onUp);
+          };
+          leftHandle.addEventListener('pointermove', onMove);
+          leftHandle.addEventListener('pointerup', onUp);
+        });
+      }
+
+      const rightSidebar = document.querySelector('.right-sidebar');
+      if (rightSidebar && !document.getElementById('nc-resizer-right')) {
+        const rightHandle = document.createElement('div');
+        rightHandle.id = 'nc-resizer-right';
+        rightHandle.className = 'nc-resizer nc-resizer-right';
+        rightHandle.title = '拖动调整右侧本页目录宽度';
+        body.appendChild(rightHandle);
+
+        rightHandle.addEventListener('pointerdown', (e) => {
+          if (!window.matchMedia('(min-width: 72rem)').matches) return;
+          e.preventDefault();
+          rightHandle.setPointerCapture(e.pointerId);
+          body.classList.add('nc-resizing');
+
+          const onMove = (ev) => {
+            const w = Math.min(400, Math.max(200, window.innerWidth - ev.clientX));
+            root.style.setProperty('--sl-toc-width', w + 'px');
+          };
+          const onUp = () => {
+            body.classList.remove('nc-resizing');
+            const val = parseInt(getComputedStyle(root).getPropertyValue('--sl-toc-width'), 10);
+            if (!Number.isNaN(val)) {
+              try { localStorage.setItem('nc-right-width', String(val)); } catch {}
+            }
+            rightHandle.removeEventListener('pointermove', onMove);
+            rightHandle.removeEventListener('pointerup', onUp);
+          };
+          rightHandle.addEventListener('pointermove', onMove);
+          rightHandle.addEventListener('pointerup', onUp);
+        });
+      }
+    };
+
+    initResizers();
+  })();
+</script>

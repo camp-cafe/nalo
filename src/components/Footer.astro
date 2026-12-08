@@ -1,0 +1,178 @@
+---
+import DefaultFooter from '@astrojs/starlight/components/Footer.astro';
+import FloatingControls from './FloatingControls.astro';
+
+const pathname = Astro.url.pathname;
+const isEn = Astro.locals.starlightRoute?.lang === 'en' || /^\/en(\/|$)/.test(pathname);
+const currentYear = new Date().getFullYear();
+---
+
+<DefaultFooter {...Astro.props}><slot /></DefaultFooter>
+
+<div class="site-footer-custom print:hidden">
+  <div class="site-footer-divider"></div>
+  <div class="site-footer-content">
+    <div class="site-footer-brand">
+      <span class="brand-title">
+        <span class="brand-main">{isEn ? 'Cafe Untamed' : '野咖啡'}</span>
+        <span class="brand-sub">
+          <span class="brand-sub-dot">·</span>
+          <span class="brand-sub-text">{isEn ? 'Petit Planet Almanac' : '星布谷地志'}</span>
+        </span>
+      </span>
+      <span class="brand-dot">·</span>
+      <span class="brand-domain">nalo.cafe</span>
+    </div>
+
+    <div class="site-footer-license">
+      {
+        isEn ? (
+          <p>
+            Except where otherwise noted, original content on this site is licensed under{' '}
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">
+              CC BY-NC-SA 4.0
+            </a>
+            .
+          </p>
+        ) : (
+          <p>
+            除另有声明外，本站原创文字与整理资料均遵循{' '}
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener noreferrer">
+              知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）
+            </a>
+            。
+          </p>
+        )
+      }
+    </div>
+
+    <div class="site-footer-disclaimer">
+      {
+        isEn ? (
+          <p>
+            <em>Petit Planet</em> and related game assets, characters, and trademarks are the property of miHoYo / HoYoverse.
+            This site is an unofficial, non-commercial fan almanac and is not affiliated with or endorsed by miHoYo / HoYoverse.
+          </p>
+        ) : (
+          <p>
+            《星布谷地》（Petit Planet）及其相关游戏素材、角色设定、音频与视觉商标著作权归米哈游（miHoYo / HoYoverse）所有。
+            本站为非营利性同好游戏志与玩家记忆档案馆，与米哈游官方无商业附属关系。
+          </p>
+        )
+      }
+    </div>
+
+    <div class="site-footer-copyright">
+      <span>© {currentYear} nalo.cafe Almanac Contributors</span>
+      <span class="copy-divider">|</span>
+      <a href={isEn ? '/en/preface/about/' : '/preface/about/'}>
+        {isEn ? 'About Us' : '关于我们'}
+      </a>
+      <span class="copy-divider">|</span>
+      <a href={isEn ? '/en/preface/editorial-guide/' : '/preface/editorial-guide/'}>
+        {isEn ? 'Editorial Guide & Citations' : '编纂凡例与引用'}
+      </a>
+      <span class="copy-divider">|</span>
+      <a href="https://github.com/camp-cafe/nalo" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span class="copy-divider">|</span>
+      <a href="mailto:contact@nalo.cafe">contact@nalo.cafe</a>
+    </div>
+  </div>
+</div>
+
+<FloatingControls />
+
+<style>
+  .site-footer-custom {
+    margin-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    font-size: 0.8125rem;
+    line-height: 1.65;
+    color: var(--sl-color-gray-3);
+  }
+
+  .site-footer-divider {
+    height: 1px;
+    background: var(--sl-color-hairline-light);
+    margin-bottom: 1.5rem;
+  }
+
+  .site-footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    text-align: center;
+    max-width: 52rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+
+  .site-footer-brand {
+    font-weight: 700;
+    font-size: 0.9375rem;
+    color: var(--sl-color-text);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+  }
+
+  .brand-sub-dot {
+    margin-inline: 0.35em;
+  }
+
+  .brand-dot {
+    opacity: 0.5;
+  }
+
+  .brand-domain {
+    font-weight: 500;
+    color: var(--sl-color-text-accent);
+  }
+
+  .site-footer-license p,
+  .site-footer-disclaimer p {
+    margin: 0;
+  }
+
+  .site-footer-disclaimer {
+    font-size: 0.775rem;
+    color: var(--sl-color-gray-4);
+  }
+
+  .site-footer-custom a {
+    color: var(--sl-color-text-accent);
+    text-decoration: none;
+    transition: color 0.15s, text-decoration 0.15s;
+  }
+
+  .site-footer-custom a:hover {
+    color: var(--sl-color-accent-high);
+    text-decoration: underline;
+  }
+
+  .site-footer-copyright {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-top: 0.35rem;
+    font-size: 0.775rem;
+    flex-wrap: wrap;
+  }
+
+  .copy-divider {
+    opacity: 0.35;
+  }
+
+  @media (max-width: 49.99rem) {
+    .site-footer-custom {
+      font-size: 0.775rem;
+      padding-bottom: 3.5rem;
+    }
+
+    .brand-sub {
+      display: none;
+    }
+  }
+</style>

@@ -1,0 +1,119 @@
+---
+import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
+import SidebarPersister from '@astrojs/starlight/components/SidebarPersister.astro';
+import SidebarSublist from '@astrojs/starlight/components/SidebarSublist.astro';
+
+const { sidebar } = Astro.locals.starlightRoute;
+const pathname = Astro.url.pathname;
+const isEn = Astro.locals.starlightRoute?.lang === 'en' || /^\/en(\/|$)/.test(pathname);
+const normalizedPath = pathname.replace(/^\/en(?=\/|$)/, '') || '/';
+const localePrefix = isEn ? '/en' : '';
+
+const sections = [
+  { label: isEn ? 'Chronicle' : '编年史', href: `${localePrefix}/chronicle/timeline/`, prefix: '/chronicle', groupLabel: isEn ? 'Starsea Chronicle' : '星海编年史' },
+  { label: isEn ? 'Neighbors' : '人物志', href: `${localePrefix}/neighbors/nalo/`, prefix: '/neighbors', groupLabel: isEn ? 'Neighbors & Characters' : '街市人物志' },
+  { label: isEn ? 'Stories' : '旅人故事集', href: `${localePrefix}/stories/preface/`, prefix: '/stories', groupLabel: isEn ? 'Traveler Stories' : '旅人故事集' },
+  { label: isEn ? 'Almanac' : '风物与生活手账', href: `${localePrefix}/archive/cafe-menu/`, prefix: '/archive', groupLabel: isEn ? 'Flora & Living Almanac' : '风物与生活手账' },
+  { label: isEn ? 'About' : '关于我们', href: `${localePrefix}/preface/about/`, prefix: '/preface', groupLabel: isEn ? 'About' : '关于我们' },
+];
+
+const activeSection = sections.find((s) => normalizedPath.startsWith(s.prefix));
+const filteredSidebar = activeSection
+  ? sidebar
+      .filter((entry) => entry.label === activeSection.groupLabel)
+      .flatMap((entry) => (entry.type === 'group' ? entry.entries : [entry]))
+  : sidebar;
+---
+
+<div class="mobile-section-nav md:sl-hidden" aria-label={isEn ? 'Almanac Sections' : '志书板块切换'}>
+  <div class="mobile-section-title">{isEn ? 'Sections' : '志书板块'}</div>
+  <ul class="mobile-section-list">
+    {
+      sections.map((sec) => {
+        const isActive = normalizedPath.startsWith(sec.prefix);
+        return (
+          <li>
+            <a href={sec.href} class:list={['mobile-sec-link', { active: isActive }]} aria-current={isActive ? 'page' : undefined}>
+              <span>{sec.label}</span>
+              <span class="mobile-sec-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+        );
+      })
+    }
+  </ul>
+</div>
+
+<SidebarPersister>
+  <div class="desktop-root-tree">
+    <SidebarSublist sublist={filteredSidebar} />
+  </div>
+</SidebarPersister>
+
+<div class="md:sl-hidden"><MobileMenuFooter /></div>
+
+<style>
+  @media (max-width: 49.99rem) {
+    .desktop-root-tree {
+      display: none;
+    }
+  }
+
+  .mobile-section-nav {
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--sl-color-hairline-light);
+  }
+
+  .mobile-section-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--sl-color-gray-3);
+    margin-bottom: 0.4rem;
+    padding-inline: 0.5rem;
+    letter-spacing: 0.03em;
+  }
+
+  .mobile-section-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .mobile-sec-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--sl-color-gray-2);
+    padding: 0.5rem 0.65rem;
+    border-radius: 0.45rem;
+    transition: background-color 0.15s, color 0.15s;
+  }
+
+  .mobile-sec-link:hover {
+    color: var(--sl-color-white);
+    background-color: var(--sl-color-gray-6);
+  }
+
+  .mobile-sec-link.active {
+    font-weight: 600;
+    color: var(--sl-color-accent-high);
+    background-color: var(--sl-color-accent-low);
+  }
+
+  .mobile-sec-arrow {
+    font-size: 1rem;
+    opacity: 0.55;
+    line-height: 1;
+  }
+
+  .mobile-sec-link.active .mobile-sec-arrow {
+    opacity: 0.9;
+  }
+</style>

@@ -1,0 +1,65 @@
+---
+title: Cafe Untamed · Petit Planet Almanac
+description: Starting from Cafe Untamed in the Galactic Bazaar, recording the Starsea Chronicle, Neighbors, and Living Almanac of Petit Planet.
+template: splash
+hero:
+  tagline: Starting from a warm drink at the counter, chronicling the years of this starsea. Guided by barista Nalo's memories, documenting beta to launch history, animal neighbors, and living lore.
+  image:
+    file: ../../../assets/cafe-logo.svg
+  actions:
+    - text: Explore Chronicle
+      link: /en/chronicle/timeline/
+      icon: right-arrow
+      variant: primary
+    - text: About This Almanac
+      link: /en/preface/about/
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## Almanac Volumes
+
+<CardGrid stagger>
+  <Card title="Volume I · Starsea Chronicle" icon="document">
+    Documenting milestones from the 2025 Habitable Test, Star Voyage Test, and Connection Test to the December 2026 global launch.
+    <LinkCard title="Enter Chronicle" href="/en/chronicle/timeline/" />
+  </Card>
+
+  <Card title="Volume II · Neighbors & Characters" icon="star">
+    Featuring Cafe Untamed owner Nalo who retains beta memories, bazaar crew, planet partners, and all 12 animal neighbors across 4 galaxies.
+    <LinkCard title="Enter Neighbors" href="/en/neighbors/nalo/" />
+  </Card>
+
+  <Card title="Volume III · Traveler Stories" icon="pencil">
+    True accounts from travelers: late-night bar talks, bazaar icebreakers, creative gameplay antics, and community echoes.
+    <LinkCard title="Read Stories" href="/en/stories/preface/" />
+  </Card>
+
+  <Card title="Volume IV · Flora & Living Almanac" icon="open-book">
+    Cafe Untamed signature brews, Luca Arbor crossbreeding ecology, cooking recipes, and starsea voyage guides.
+    <LinkCard title="Browse Living Almanac" href="/en/archive/cafe-menu/" />
+  </Card>
+</CardGrid>
+
+## Why Start with Nalo?
+
+> **Nalo · Cafe Untamed Owner**  
+> (Opens the yellowed notebook at the counter corner, gently setting down a hot cup of tea)  
+> "A new traveler? No need to rush. Take a seat and enjoy a warm drink first—all the stories and rumors left by previous guests are carefully kept right here in this almanac."
+
+In the Galactic Bazaar of Petit Planet, Nalo stands out as a living chronicler. Sitting behind her counter, she listens to stories brought by wanderers across galaxies. "To remember and recount" is the true foundation of this almanac.
+
+<CardGrid>
+  <LinkCard
+    title="Neighbor Gift & Bond Guide"
+    description="Look up favorite gifts, dislikes, and unique starsea perks for all 12 animal neighbors."
+    href="/en/neighbors/villager-profiles/"
+  />
+  <LinkCard
+    title="Editorial & Citation Guide"
+    description="Learn about our archival sources, beta notations, and contribution standards."
+    href="/en/preface/editorial-guide/"
+  />
+</CardGrid>

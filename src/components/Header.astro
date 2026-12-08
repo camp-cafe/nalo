@@ -1,0 +1,242 @@
+---
+import config from 'virtual:starlight/user-config';
+import Search from 'virtual:starlight/components/Search';
+import SiteTitle from './SiteTitle.astro';
+import SocialIcons from 'virtual:starlight/components/SocialIcons';
+import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
+import LanguageSelect from 'virtual:starlight/components/LanguageSelect';
+
+const shouldRenderSearch =
+  config.pagefind || config.components.Search !== '@astrojs/starlight/components/Search.astro';
+
+const pathname = Astro.url.pathname;
+const isEn = Astro.locals.starlightRoute?.lang === 'en' || /^\/en(\/|$)/.test(pathname);
+const normalizedPath = pathname.replace(/^\/en(?=\/|$)/, '') || '/';
+const localePrefix = isEn ? '/en' : '';
+
+const sections = [
+  { label: isEn ? 'Chronicle' : '编年史', href: `${localePrefix}/chronicle/timeline/`, prefix: '/chronicle' },
+  { label: isEn ? 'Neighbors' : '人物志', href: `${localePrefix}/neighbors/nalo/`, prefix: '/neighbors' },
+  { label: isEn ? 'Stories' : '旅人故事集', href: `${localePrefix}/stories/preface/`, prefix: '/stories' },
+  { label: isEn ? 'Almanac' : '风物与生活手账', href: `${localePrefix}/archive/cafe-menu/`, prefix: '/archive' },
+  { label: isEn ? 'About' : '关于我们', href: `${localePrefix}/preface/about/`, prefix: '/preface' },
+];
+---
+
+<div class="header" id="nc-site-header">
+  <div class="title-wrapper sl-flex">
+    <SiteTitle />
+  </div>
+
+  <nav class="top-sections" id="nc-top-sections" aria-label={isEn ? 'Almanac Sections' : '志书板块导航'}>
+    {
+      sections.map((sec) => {
+        const isActive = normalizedPath.startsWith(sec.prefix);
+        return (
+          <a href={sec.href} class:list={['sec-link', { active: isActive }]}>
+            {sec.label}
+          </a>
+        );
+      })
+    }
+  </nav>
+
+  <div class="sl-flex print:hidden search-slot" id="nc-search-slot">
+    {shouldRenderSearch && <Search />}
+  </div>
+
+  <div class="sl-hidden md:sl-flex print:hidden right-group" id="nc-right-group">
+    <div class="sl-flex social-icons"><SocialIcons /></div>
+    <ThemeSelect />
+    <LanguageSelect />
+  </div>
+</div>
+
+<script>
+  // 电脑端计算标题是否超宽（带迟滞回差 Hysteresis 算法，消除临界尺寸下的震荡与闪烁）：
+  // 从导航栏最后一个元素（About / 关于我们）右侧开始计算与右侧工具栏（搜索、深浅色、语言）的间距
+  (() => {
+    let cachedSubWidth = 0;
+
+    const measureSubWidth = () => {
+      const sub = document.querySelector<HTMLElement>('.site-title .title-sub');
+      if (sub && sub.offsetWidth > 0) {
+        cachedSubWidth = Math.max(cachedSubWidth, sub.getBoundingClientRect().width);
+      }
+    };
+
+    const checkDesktopOverflow = () => {
+      // 仅在电脑端（>= 50rem）生效；移动端由 CSS 纯媒体查询折叠
+      if (!window.matchMedia('(min-width: 50rem)').matches) {
+        document.documentElement.classList.remove('nc-compact-title');
+        return;
+      }
+
+      const nav = document.getElementById('nc-top-sections');
+      const searchSlot = document.getElementById('nc-search-slot');
+      const rightGroup = document.getElementById('nc-right-group');
+      if (!nav) return;
+
+      const isCurrentlyCompact = document.documentElement.classList.contains('nc-compact-title');
+
+      // 若处于展开状态，实时更新缓存副标题宽度
+      if (!isCurrentlyCompact) {
+        measureSubWidth();
+      }
+
+      // 如果尚未量测到副标题宽度，给一个保守的基准回退值（中英文大约 110px ~ 180px）
+      const subWidth = cachedSubWidth > 0 ? cachedSubWidth : 140;
+
+      const lastLink = nav.querySelector<HTMLElement>('.sec-link:last-child') || nav;
+      const navRight = lastLink.getBoundingClientRect().right;
+
+      // 右侧第一个非空障碍物（搜索框或设置区）的左边界
+      let rightBoundary = window.innerWidth - 16;
+      const searchBox = searchSlot?.querySelector<HTMLElement>('button, input, .pagefind-ui') || searchSlot;
+      if (searchBox && searchBox.offsetWidth > 0) {
+        rightBoundary = Math.min(rightBoundary, searchBox.getBoundingClientRect().left);
+      } else if (rightGroup && rightGroup.offsetWidth > 0) {
+        rightBoundary = Math.min(rightBoundary, rightGroup.getBoundingClientRect().left);
+      }
+
+      // 迟滞区设计（双阈值）：
+      // 1. 折叠阈值：若当前是完整展示，只要 About 右侧逼近右侧栏不足 20px，立刻折叠；
+      // 2. 展开阈值：若当前已是折叠状态，必须满足“当前位置 + 展开副标题所需宽度 + 36px 安全缓冲区”仍在右边界左侧，才允许展开。
+      if (!isCurrentlyCompact) {
+        if (navRight + 20 > rightBoundary) {
+          document.documentElement.classList.add('nc-compact-title');
+        }
+      } else {
+        if (navRight + subWidth + 36 <= rightBoundary) {
+          document.documentElement.classList.remove('nc-compact-title');
+        }
+      }
+    };
+
+    // 采用 requestAnimationFrame 节流 resize 事件，保证最高 60/120fps 流畅计算且不掉帧
+    let rafId: number | null = null;
+    const onResize = () => {
+      if (rafId !== null) cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => {
+        checkDesktopOverflow();
+        rafId = null;
+      });
+    };
+
+    window.addEventListener('resize', onResize, { passive: true });
+    window.addEventListener('DOMContentLoaded', () => {
+      measureSubWidth();
+      checkDesktopOverflow();
+    });
+    document.addEventListener('astro:page-load', () => {
+      measureSubWidth();
+      checkDesktopOverflow();
+    });
+
+    // 初始多次延迟执行以等待字体与 Starlight 路由组件挂载就绪
+    setTimeout(() => { measureSubWidth(); checkDesktopOverflow(); }, 50);
+    setTimeout(() => { measureSubWidth(); checkDesktopOverflow(); }, 200);
+    setTimeout(() => { measureSubWidth(); checkDesktopOverflow(); }, 500);
+  })();
+</script>
+
+<style>
+  @layer starlight.core {
+    .header {
+      display: flex;
+      gap: 1rem;
+      justify-content: space-between;
+      align-items: center;
+      height: 100%;
+    }
+
+    .title-wrapper {
+      overflow: clip;
+      padding: 0.25rem;
+      margin: -0.25rem;
+      min-width: 0;
+      flex-shrink: 0;
+    }
+
+    .top-sections {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-inline-start: 0.5rem;
+      min-width: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .top-sections::-webkit-scrollbar {
+      display: none;
+    }
+
+    .sec-link {
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--sl-color-gray-2);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background-color 0.15s, color 0.15s;
+    }
+
+    .sec-link:hover {
+      color: var(--sl-color-white);
+      background-color: var(--sl-color-gray-6);
+    }
+
+    .sec-link.active {
+      color: var(--sl-color-accent-high);
+      background-color: var(--sl-color-accent-low);
+    }
+
+    .search-slot {
+      margin-inline-start: auto;
+    }
+
+    .right-group {
+      gap: 0.75rem;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .social-icons {
+      gap: 0.75rem;
+      align-items: center;
+      margin-inline: 0.35rem;
+    }
+
+    .social-icons :global(a) {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.35rem;
+      margin: 0;
+      border-radius: 0.375rem;
+      transition: background-color 0.15s, color 0.15s;
+    }
+
+    .social-icons :global(a:hover) {
+      background-color: var(--sl-color-gray-6);
+    }
+
+    .social-icons :global(svg) {
+      --sl-icon-size: 1.25rem;
+      width: 1.25rem;
+      height: 1.25rem;
+    }
+
+    @media (max-width: 49.99rem) {
+      .header {
+        gap: 0.5rem;
+      }
+
+      .top-sections {
+        display: none;
+      }
+    }
+  }
+</style>

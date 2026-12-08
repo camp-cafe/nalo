@@ -1,0 +1,65 @@
+---
+title: 野咖啡 · 星布谷地志
+description: 以星空街市野咖啡馆为起点，记录《星布谷地》的星海编年、友邻人物志与风物手账。
+template: splash
+hero:
+  tagline: 从吧台的一杯热饮开始，记下这片星海的岁月。以店主娜洛的记忆为引，记录测试至公测版本变迁、动物友邻与生活手账。
+  image:
+    file: ../../assets/cafe-logo.svg
+  actions:
+    - text: 翻阅星海编年
+      link: /chronicle/timeline/
+      icon: right-arrow
+      variant: primary
+    - text: 关于这部志书
+      link: /preface/about/
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## 馆藏卷目导引
+
+<CardGrid stagger>
+  <Card title="卷一 · 星海编年史" icon="document">
+    收录自 2025 年宜居测试、星旅测试、连接测试至 2026 年 12 月全球公测的版本大事记、开服档案与幕后访谈。
+    <LinkCard title="进入编年史卷" href="/chronicle/timeline/" />
+  </Card>
+
+  <Card title="卷二 · 街市人物志" icon="star">
+    收录跨测保留记忆的野咖啡店主娜洛、中枢与街市伙伴、星球基地常驻伙伴，以及四大星系全部 12 位动物友邻档案。
+    <LinkCard title="进入人物志卷" href="/neighbors/nalo/" />
+  </Card>
+
+  <Card title="卷三 · 旅人故事集" icon="pencil">
+    记录来自各大星球旅人的真实经历：深夜吧台树洞、街市偶遇破冰、整活玩法与社区回响。
+    <LinkCard title="阅读故事集" href="/stories/preface/" />
+  </Card>
+
+  <Card title="卷四 · 风物与生活手账" icon="open-book">
+    野咖啡招牌饮品（火山灰翼、和煦花果茶）、露卡树杂交生态、料理图鉴与星海航行玩法考据。
+    <LinkCard title="翻阅风物手账" href="/archive/cafe-menu/" />
+  </Card>
+</CardGrid>
+
+## 为什么以“娜洛”为切入点？
+
+> **娜洛 · 野咖啡店主**  
+> （翻开吧台角落那本微黄的手账本，轻轻放下一杯热茶）  
+> “新来的旅人吗？不用急着赶路。先坐下来喝一口热饮吧——以前客人们留下的故事和星海传闻，我都好好记在这本志里了。”
+
+在《星布谷地》的星空街市中，野咖啡馆店主娜洛是极具代表性的人物。她每日在吧台倾听来自不同星球旅人的叙述。“记住并转述”，正是这部游戏志编纂的初衷。
+
+<CardGrid>
+  <LinkCard
+    title="动物友邻好感与送礼指南"
+    description="快速查询 12 位动物友邻的喜好礼物、厌恶物品与专属星海能力。"
+    href="/neighbors/villager-profiles/"
+  />
+  <LinkCard
+    title="编纂凡例与引用规范"
+    description="了解野咖啡档案馆的资料来源分类、版本标记与投稿说明。"
+    href="/preface/editorial-guide/"
+  />
+</CardGrid>

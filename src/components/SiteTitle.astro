@@ -1,0 +1,98 @@
+---
+import { logos } from 'virtual:starlight/user-images';
+import config from 'virtual:starlight/user-config';
+
+const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
+
+// 分离主标题与副标题（如 "野咖啡 · 星布谷地志" -> "野咖啡" 与 "星布谷地志"）
+const dotIndex = siteTitle.indexOf('·');
+const mainTitle = dotIndex !== -1 ? siteTitle.slice(0, dotIndex).trim() : siteTitle;
+const subTitle = dotIndex !== -1 ? siteTitle.slice(dotIndex + 1).trim() : '';
+---
+
+<a href={siteTitleHref} class="site-title sl-flex">
+  {
+    config.logo && logos.dark && (
+      <>
+        <img
+          class:list={{ 'light:sl-hidden print:hidden': !('src' in config.logo) }}
+          alt={config.logo.alt}
+          src={logos.dark.src}
+          width={logos.dark.width}
+          height={logos.dark.height}
+        />
+        {!('src' in config.logo) && (
+          <img
+            class="dark:sl-hidden print:block"
+            alt={config.logo.alt}
+            src={logos.light?.src}
+            width={logos.light?.width}
+            height={logos.light?.height}
+          />
+        )}
+      </>
+    )
+  }
+  <span class:list={['site-title-text', { 'sr-only': config.logo?.replacesTitle }]} translate="no">
+    <span class="title-main">{mainTitle}</span>
+    {
+      subTitle && (
+        <span class="title-sub">
+          <span class="title-separator" aria-hidden="true">·</span>
+          <span class="title-rest">{subTitle}</span>
+        </span>
+      )
+    }
+  </span>
+</a>
+
+<style>
+  @layer starlight.core {
+    .site-title {
+      align-items: center;
+      gap: var(--sl-nav-gap);
+      font-size: var(--sl-text-h4);
+      font-weight: 600;
+      color: var(--sl-color-text-accent);
+      text-decoration: none;
+      white-space: nowrap;
+      min-width: 0;
+    }
+
+    .site-title-text {
+      overflow: hidden;
+      display: inline-flex;
+      align-items: baseline;
+      white-space: nowrap;
+    }
+
+    .title-main {
+      flex-shrink: 0;
+    }
+
+    .title-separator {
+      margin-inline: 0.35em;
+    }
+
+    img {
+      height: calc(var(--sl-nav-height) - 2 * var(--sl-nav-pad-y));
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      object-position: 0 50%;
+      flex-shrink: 0;
+    }
+
+    /* 移动端与较小屏幕：仅保留前半句（“野咖啡”或“Cafe Untamed”）以保证空间与操作体验 */
+    @media (max-width: 49.99rem) {
+      .title-sub {
+        display: none;
+      }
+    }
+
+    /* 电脑端当计算标题加顶部导航超宽时（由 html.nc-compact-title 标记），仅保留前半句 */
+    :global(html.nc-compact-title) .title-sub {
+      display: none;
+    }
+  }
+</style>

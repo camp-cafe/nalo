@@ -248,11 +248,25 @@
 @media (min-width: 72rem) {
   .right-sidebar-container {
     width: var(--sl-toc-width) !important;
+    min-width: var(--sl-toc-width) !important;
+    max-width: var(--sl-toc-width) !important;
     flex-shrink: 0;
   }
 
   .right-sidebar {
     width: var(--sl-toc-width) !important;
+    min-width: var(--sl-toc-width) !important;
+    max-width: var(--sl-toc-width) !important;
+  }
+
+  .right-sidebar-panel {
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .right-sidebar-panel .sl-container {
+    width: 100% !important;
+    max-width: 100% !important;
   }
 
   [data-has-sidebar][data-has-toc] .main-pane {

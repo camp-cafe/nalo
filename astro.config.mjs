@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import { unified } from '@astrojs/markdown-remark';
 import rehypeWikiFootnotes from './src/plugins/rehype-wiki-footnotes.mjs';
+import buildGuard from './src/plugins/astro-build-guard.mjs';
 
 export default defineConfig({
   site: 'https://nalo.cafe',
@@ -11,6 +12,7 @@ export default defineConfig({
     }),
   },
   integrations: [
+    buildGuard(),
     starlight({
       title: {
         'zh-CN': '野咖啡 · 星布谷地志',

@@ -7,6 +7,7 @@ template: splash
 import CategoryPortal from '../../../components/wiki/CategoryPortal.astro';
 import WikiSectionBox from '../../../components/wiki/WikiSectionBox.astro';
 import ResetCountdown from '../../../components/wiki/ResetCountdown.tsx';
+import OfficialAnnouncementsBox from '../../../components/wiki/OfficialAnnouncementsBox.astro';
 import Navbox from '../../../components/wiki/Navbox.astro';
 import '../../../components/wiki/wiki-portal.css';
 import eventsData from '../../../data/events.json';
@@ -107,6 +108,8 @@ import neighborsData from '../../../data/neighbors.json';
           },
         ]}
       />
+
+      <OfficialAnnouncementsBox locale="en" limit={5} />
     </div>
 
     <div class="nc-wiki-col-side">

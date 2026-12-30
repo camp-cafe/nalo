@@ -1,0 +1,165 @@
+{
+  "updatedAt": "2026-12-30",
+  "archiveHref": {
+    "zh-CN": "/chronicle/launch-patches/",
+    "en": "/en/chronicle/launch-patches/"
+  },
+  "items": [
+    {
+      "id": "ki-2026-12-30",
+      "date": "12-30",
+      "fullDate": "2026-12-30",
+      "type": "hotfix",
+      "tag": {
+        "zh-CN": "热修",
+        "en": "Hotfix"
+      },
+      "title": {
+        "zh-CN": "已知问题与优化更新（新增 28 项）",
+        "en": "Known Issues & Optimizations (+28 Entries)"
+      },
+      "summary": {
+        "zh-CN": "优化鹤玉温泉馆剧情与雪球交互，修复热贝尔聚餐、格连商店、批量烹饪与肥料桶等问题。",
+        "en": "Heyu hot spring & snowball polish; fixes for Rebella's meal, Glenn's Goods, batch cooking, and Composters."
+      },
+      "sourceLabel": {
+        "zh-CN": "HoYoLAB",
+        "en": "HoYoLAB"
+      },
+      "url": {
+        "zh-CN": "https://www.hoyolab.com/article/47663555",
+        "en": "https://www.hoyolab.com/article/47663555"
+      }
+    },
+    {
+      "id": "ny-2026-12-30",
+      "date": "12-30",
+      "fullDate": "2026-12-30",
+      "type": "event",
+      "tag": {
+        "zh-CN": "活动",
+        "en": "Event"
+      },
+      "title": {
+        "zh-CN": "「烟火迎新年」活动说明（12/31–01/04）",
+        "en": "New Year Fireworks Event Notice (Dec 31 – Jan 4)"
+      },
+      "summary": {
+        "zh-CN": "开放四项跨年定时活动，可获限定称号「你好，2027」与露芽 ×80，电视购上架 3 款限时商品。",
+        "en": "Four timed activities with the \"Hello, 2027\" title, Lucasprout ×80, and 3 limited Loomix Mart items."
+      },
+      "sourceLabel": {
+        "zh-CN": "节庆档案",
+        "en": "Festival Guide"
+      },
+      "url": {
+        "zh-CN": "/chronicle/festivals-snowfall/",
+        "en": "/en/chronicle/festivals-snowfall/"
+      }
+    },
+    {
+      "id": "ki-2026-12-28",
+      "date": "12-28",
+      "fullDate": "2026-12-28",
+      "type": "hotfix",
+      "tag": {
+        "zh-CN": "热修",
+        "en": "Hotfix"
+      },
+      "title": {
+        "zh-CN": "12 月 28 日热修修复（3 项）",
+        "en": "December 28 Hotfix (3 Entries)"
+      },
+      "summary": {
+        "zh-CN": "修复星蓝图追踪、见面礼物品选择与部分友邻备忘行为异常。",
+        "en": "Fixes for Blueprint tracking, Welcome Gift selection, and Neighbor Memo behavior."
+      },
+      "sourceLabel": {
+        "zh-CN": "HoYoLAB",
+        "en": "HoYoLAB"
+      },
+      "url": {
+        "zh-CN": "https://www.hoyolab.com/article/47663555",
+        "en": "https://www.hoyolab.com/article/47663555"
+      }
+    },
+    {
+      "id": "tool-2026-12-25",
+      "date": "12-25",
+      "fullDate": "2026-12-25",
+      "type": "tool",
+      "tag": {
+        "zh-CN": "工具",
+        "en": "Tool"
+      },
+      "title": {
+        "zh-CN": "「好星友市集」上线格连商店与跨星球看板",
+        "en": "Starmigo Market Adds Glenn's Goods & Shop Board"
+      },
+      "summary": {
+        "zh-CN": "可分享自家格连商店每日在售清单，或按分类检索其他种星人商店家具与服饰。",
+        "en": "Share daily Glenn's Goods stock and search furniture or apparel across other players' shops."
+      },
+      "sourceLabel": {
+        "zh-CN": "更新档案",
+        "en": "Patch Archive"
+      },
+      "url": {
+        "zh-CN": "/chronicle/launch-patches/",
+        "en": "/en/chronicle/launch-patches/"
+      }
+    },
+    {
+      "id": "penalty-2026-12-24",
+      "date": "12-24",
+      "fullDate": "2026-12-24",
+      "type": "notice",
+      "tag": {
+        "zh-CN": "公示",
+        "en": "Notice"
+      },
+      "title": {
+        "zh-CN": "违规行为处理公示（12/16–12/23）",
+        "en": "Account Violation Notice (Dec 16–23)"
+      },
+      "summary": {
+        "zh-CN": "国服处理 2,934 个账号（含 1 例篡改聊天永久封禁），国际服处理 230 个账号。",
+        "en": "2,934 CN accounts (incl. 1 permanent chat-tampering ban) and 230 Global accounts penalized."
+      },
+      "sourceLabel": {
+        "zh-CN": "米游社",
+        "en": "Miyoushe"
+      },
+      "url": {
+        "zh-CN": "https://www.miyoushe.com/planet/article/80499018",
+        "en": "https://www.miyoushe.com/planet/article/80499018"
+      }
+    },
+    {
+      "id": "ki-2026-12-23",
+      "date": "12-23",
+      "fullDate": "2026-12-23",
+      "type": "hotfix",
+      "tag": {
+        "zh-CN": "优化",
+        "en": "QoL"
+      },
+      "title": {
+        "zh-CN": "12 月 23 日体验优化与热修（37 项）",
+        "en": "December 23 QoL & Hotfix (37 Entries)"
+      },
+      "summary": {
+        "zh-CN": "新增剧情动画跳过功能，提升星念字数上限，调整金色特等花朵与菜肴每日赠收上限。",
+        "en": "Added story cutscene skip, raised Star Note limit, and adjusted Gold Stellar gifting limits."
+      },
+      "sourceLabel": {
+        "zh-CN": "HoYoLAB",
+        "en": "HoYoLAB"
+      },
+      "url": {
+        "zh-CN": "https://www.hoyolab.com/article/47663555",
+        "en": "https://www.hoyolab.com/article/47663555"
+      }
+    }
+  ]
+}

@@ -44,6 +44,7 @@ function flattenToc(items: TocItem[] = []): TocItem[] {
 }
 
 const flatToc = toc ? flattenToc(toc.items as TocItem[]) : [];
+const hasToc = flatToc.length > 0;
 ---
 
 <!-- 遮罩层（仅手机/平板右侧悬浮侧栏打开时显示） -->
@@ -106,7 +107,16 @@ const flatToc = toc ? flattenToc(toc.items as TocItem[]) : [];
     </svg>
   </button>
 
-  <button id="nc-fab-toc" type="button" class="nc-fab" title="打开/收起本页目录" aria-label="打开或收起本页目录" aria-expanded="false">
+  <button
+    id="nc-fab-toc"
+    type="button"
+    class="nc-fab"
+    title={hasToc ? (isEn ? 'Toggle table of contents' : '打开/收起本页目录') : (isEn ? 'No table of contents on this page' : '本页无目录')}
+    aria-label={hasToc ? (isEn ? 'Toggle table of contents' : '打开或收起本页目录') : (isEn ? 'Table of contents unavailable' : '本页目录不可用')}
+    aria-expanded="false"
+    disabled={!hasToc}
+    aria-disabled={!hasToc}
+  >
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <circle cx="5" cy="7" r="1.3" fill="currentColor" stroke="none" />
       <circle cx="5" cy="12" r="1.3" fill="currentColor" stroke="none" />
@@ -208,6 +218,7 @@ const flatToc = toc ? flattenToc(toc.items as TocItem[]) : [];
 
     // 3. 本页目录（手机/平板右侧悬浮抽屉；电脑端 >= 72rem 折叠/展开右侧目录）
     fabToc?.addEventListener('click', () => {
+      if (fabToc.hasAttribute('disabled')) return;
       if (window.matchMedia('(min-width: 72rem)').matches) {
         const collapsed = body.classList.toggle('nc-right-collapsed');
         fabToc.setAttribute('aria-expanded', String(!collapsed));
@@ -309,6 +320,90 @@ const flatToc = toc ? flattenToc(toc.items as TocItem[]) : [];
       fabToc?.setAttribute('aria-expanded', 'false');
     }
 
+    // 标题锚点改为「复制指向链接」（替代默认页面跳转）
+    const initHeadingCopyLinks = () => {
+      const isEn = /^en/i.test(root.lang || '') || /^\/en(\/|$)/.test(window.location.pathname);
+      const copyLabel = isEn ? 'Copy link to section' : '复制指向链接';
+      const copiedLabel = isEn ? 'Copied' : '已复制';
+      const checkSvg =
+        '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>';
+
+      const copyText = async (text) => {
+        if (navigator.clipboard && window.isSecureContext) {
+          try {
+            await navigator.clipboard.writeText(text);
+            return true;
+          } catch {}
+        }
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.top = '-9999px';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          const ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          return ok;
+        } catch {
+          return false;
+        }
+      };
+
+      document.querySelectorAll('.sl-markdown-content .sl-heading-wrapper .sl-anchor-link').forEach((link) => {
+        const href = link.getAttribute('href');
+        if (!href || !href.startsWith('#')) return;
+        const heading = link.closest('.sl-heading-wrapper')?.querySelector('h1,h2,h3,h4,h5,h6');
+        const headingText = heading ? heading.textContent?.trim() || '' : '';
+        link.setAttribute('role', 'button');
+        link.setAttribute('title', copyLabel);
+        link.setAttribute('aria-label', headingText ? `${copyLabel}: ${headingText}` : copyLabel);
+
+        const iconSpan = link.querySelector('.sl-anchor-icon');
+        const originalSvg = iconSpan ? iconSpan.innerHTML : '';
+        let timer = null;
+
+        const doCopy = async (e) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || (e.type === 'click' && e.button !== 0)) {
+            return;
+          }
+          e.preventDefault();
+          const fullUrl = `${window.location.origin}${window.location.pathname}${window.location.search}${href}`;
+          await copyText(fullUrl);
+
+          if (timer) clearTimeout(timer);
+          link.classList.add('is-copied');
+          link.setAttribute('title', copiedLabel);
+          if (iconSpan) iconSpan.innerHTML = checkSvg;
+
+          let tip = link.querySelector('.nc-anchor-copied-tip');
+          if (!tip) {
+            tip = document.createElement('span');
+            tip.className = 'nc-anchor-copied-tip';
+            tip.setAttribute('role', 'status');
+            tip.textContent = copiedLabel;
+            link.appendChild(tip);
+          }
+
+          timer = setTimeout(() => {
+            link.classList.remove('is-copied');
+            link.setAttribute('title', copyLabel);
+            if (iconSpan) iconSpan.innerHTML = originalSvg;
+            tip?.remove();
+            timer = null;
+          }, 1600);
+        };
+
+        link.addEventListener('click', doCopy);
+        link.addEventListener('keydown', (e) => {
+          if (e.key === ' ') doCopy(e);
+        });
+      });
+    };
+
     initResizers();
+    initHeadingCopyLinks();
   })();
 </script>

@@ -1,0 +1,99 @@
+---
+import WikiSectionBox from './WikiSectionBox.astro';
+import announcementsData from '../../data/announcements.json';
+
+export interface Props {
+  locale?: 'zh-CN' | 'en';
+  limit?: number;
+}
+
+const { locale = 'zh-CN', limit = 5 } = Astro.props;
+const isEn = locale === 'en';
+const items = announcementsData.items.slice(0, limit);
+const archiveHref = announcementsData.archiveHref[locale];
+const activeIssue = isEn
+  ? {
+      text: 'Active known issue: Msafiri Co-op Expedition cancellation disabled (12-16).',
+      href: '/en/chronicle/launch-patches/',
+    }
+  : {
+      text: '持续已知问题：萨飞里「探险合作」暂关对话取消功能（12-16）。',
+      href: '/chronicle/launch-patches/',
+    };
+---
+
+<WikiSectionBox
+  title={isEn ? 'Latest Official Announcements' : '官方最新公告'}
+  icon="/icons/general/bell.svg"
+  count={isEn ? `Updated ${announcementsData.updatedAt}` : `更新于 ${announcementsData.updatedAt}`}
+  tone="sky"
+  moreLabel={isEn ? 'All Patches' : '全部公告'}
+  moreHref={archiveHref}
+>
+  <div class="nc-news-list">
+    {items.map((item) => {
+      const href = item.url[locale];
+      const isExternal = /^https?:\/\//i.test(href);
+      return (
+        <article class="nc-news-item">
+          <div class="nc-news-head">
+            <span class="nc-news-date">{item.date}</span>
+            <span class="nc-news-tag" data-type={item.type}>{item.tag[locale]}</span>
+            <a
+              class="nc-news-title"
+              href={href}
+              target={isExternal ? '_blank' : undefined}
+              rel={isExternal ? 'noopener noreferrer' : undefined}
+            >
+              <span>{item.title[locale]}</span>
+              {isExternal && (
+                <svg
+                  class="nc-news-ext"
+                  width="11"
+                  height="11"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M15 3h6v6" />
+                  <path d="M10 14 21 3" />
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                </svg>
+              )}
+            </a>
+            <span class="nc-news-source">{item.sourceLabel[locale]}</span>
+          </div>
+          <p class="nc-news-summary">{item.summary[locale]}</p>
+        </article>
+      );
+    })}
+  </div>
+
+  <footer class="nc-news-foot">
+    <a class="nc-news-issue" href={activeIssue.href}>
+      <svg
+        width="13"
+        height="13"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 8v4" />
+        <path d="M12 16h.01" />
+      </svg>
+      <span>{activeIssue.text}</span>
+    </a>
+    <a class="nc-news-archive-link" href={archiveHref}>
+      {isEn ? 'Full patch archive' : '查看 12 月全部热修与公示'}
+    </a>
+  </footer>
+</WikiSectionBox>

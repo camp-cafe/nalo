@@ -3,13 +3,14 @@ import starlight from '@astrojs/starlight';
 import preact from '@astrojs/preact';
 import { unified } from '@astrojs/markdown-remark';
 import rehypeWikiFootnotes from './src/plugins/rehype-wiki-footnotes.mjs';
+import rehypeTableWrap from './src/plugins/rehype-table-wrap.mjs';
 import buildGuard from './src/plugins/astro-build-guard.mjs';
 
 export default defineConfig({
   site: 'https://nalo.cafe',
   markdown: {
     processor: unified({
-      rehypePlugins: [[rehypeWikiFootnotes, { mode: 'alpha' }]],
+      rehypePlugins: [[rehypeWikiFootnotes, { mode: 'alpha' }], rehypeTableWrap],
     }),
   },
   integrations: [

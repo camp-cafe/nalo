@@ -438,49 +438,112 @@ main:has(.nc-home-wiki) .content-panel:first-child {
   border-color: rgba(255, 248, 236, 0.22);
 }
 
-/* Anchor copy-link icon sits OUTSIDE the cocoa H2 pill on the sheet background */
-.sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-link {
+/* Anchor copy-link icon sits OUTSIDE heading text/pill cleanly across ALL levels */
+.sl-markdown-content > .sl-heading-wrapper:has(> :is(h3, h4, h5, h6)) {
+  display: flex !important;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.sl-markdown-content > .sl-heading-wrapper:has(> h3) {
+  margin: 1.45rem 0 0.6rem !important;
+}
+
+.sl-markdown-content > .sl-heading-wrapper:has(> h4) {
+  margin: 1.2rem 0 0.45rem !important;
+}
+
+.sl-markdown-content > .sl-heading-wrapper:has(> :is(h5, h6)) {
+  margin: 1rem 0 0.35rem !important;
+}
+
+.sl-markdown-content > .sl-heading-wrapper > :is(h3, h4, h5, h6) {
+  margin: 0 !important;
+  padding-inline-end: 0 !important;
+}
+
+.sl-markdown-content .sl-heading-wrapper .sl-anchor-link {
+  position: relative;
   color: #8C7057 !important;
-  margin-inline-start: -0.25rem;
-  display: inline-flex;
+  margin-inline-start: 0 !important;
+  display: inline-flex !important;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
   line-height: 1;
   opacity: 0;
-  transition: opacity 0.15s ease, color 0.15s ease;
+  cursor: pointer;
+  transition: opacity 0.15s ease, color 0.15s ease, background-color 0.15s ease;
 }
 
-:root[data-theme='dark'] .sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-link {
+.sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-link {
+  margin-inline-start: -0.25rem !important;
+}
+
+:root[data-theme='dark'] .sl-markdown-content .sl-heading-wrapper .sl-anchor-link {
   color: #CBBAA6 !important;
 }
 
-.sl-markdown-content > .sl-heading-wrapper:has(> h2):hover .sl-anchor-link,
-.sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-link:focus-visible {
-  opacity: 0.9;
+.sl-markdown-content .sl-heading-wrapper:hover .sl-anchor-link,
+.sl-markdown-content .sl-heading-wrapper .sl-anchor-link:focus-visible,
+.sl-markdown-content .sl-heading-wrapper .sl-anchor-link.is-copied {
+  opacity: 0.92;
 }
 
-.sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-link:hover {
+.sl-markdown-content .sl-heading-wrapper .sl-anchor-link:hover {
   color: var(--wk-link-hover) !important;
+  background-color: var(--nc-accent-bg, rgba(201, 118, 46, 0.1));
   opacity: 1;
 }
 
-.sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-icon {
+.sl-markdown-content .sl-heading-wrapper .sl-anchor-link.is-copied {
+  color: var(--nc-ev-official-fg, #1E6B3A) !important;
+  background-color: var(--nc-ev-official-bg, #E6F4EA);
+  opacity: 1;
+}
+
+:root[data-theme='dark'] .sl-markdown-content .sl-heading-wrapper .sl-anchor-link.is-copied {
+  color: #A8E68F !important;
+  background-color: rgba(107, 203, 119, 0.2);
+}
+
+.sl-markdown-content .sl-heading-wrapper .sl-anchor-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 
-.sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-icon > svg {
+.sl-markdown-content .sl-heading-wrapper .sl-anchor-icon > svg {
   width: 14px !important;
   height: 14px !important;
   transform: none !important;
   display: block;
 }
 
-.sl-markdown-content .sl-heading-wrapper:has(> :is(h3, h4)) .sl-anchor-icon > svg {
-  width: 14px !important;
-  height: 14px !important;
+/* Remove oversized pseudo-hit-area offset from Starlight */
+.sl-markdown-content .sl-heading-wrapper .sl-anchor-link::after {
+  content: none !important;
+}
+
+.nc-anchor-copied-tip {
+  position: absolute;
+  inset-inline-start: calc(100% + 6px);
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 0.16rem 0.48rem;
+  border-radius: 6px;
+  background-color: var(--wk-nav-bg, #6F513B);
+  color: var(--wk-nav-fg, #FFF8EC);
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 2px 8px rgba(42, 28, 18, 0.18);
+  z-index: 5;
 }
 
 /* Code blocks: rounded corners & subtle theme border */
@@ -524,14 +587,37 @@ main:has(.nc-home-wiki) .content-panel:first-child {
   color: var(--nc-text, var(--sl-color-text));
 }
 
-/* 8. Signature BWIKI Tables (cocoa header + zebra rows + PROPER horizontal scroll!) */
-.sl-markdown-content table:not(:where(.not-content *)) {
-  display: block;
-  width: fit-content;
-  min-width: 100%;
+/* 8. Signature BWIKI Tables (cocoa header + zebra rows + full-width short tables + scrollable wide tables) */
+.sl-markdown-content .nc-table-scroll {
+  width: 100%;
   max-width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+  border: 1.5px solid var(--wk-tbl-border);
+  border-radius: 10px;
+  background-color: var(--wk-tbl-row-odd);
+  margin-block: 0.9rem;
+}
+
+.sl-markdown-content .nc-table-scroll > table:not(:where(.not-content *)) {
+  display: table !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: none !important;
+  overflow: visible !important;
+  border: none !important;
+  border-radius: 0 !important;
+  margin: 0 !important;
+  border-collapse: separate;
+  border-spacing: 0;
+  background-color: var(--wk-tbl-row-odd);
+  font-size: 0.91rem;
+}
+
+/* Fallback if any standalone markdown table sits outside .nc-table-scroll */
+.sl-markdown-content table:not(:where(.not-content *)):not(:where(.nc-table-scroll > *)) {
+  display: table;
+  width: 100%;
   border-collapse: separate;
   border-spacing: 0;
   border: 1.5px solid var(--wk-tbl-border);
@@ -594,6 +680,14 @@ main:has(.nc-home-wiki) .content-panel:first-child {
   background-color: var(--wk-nav-active-bg) !important;
   color: var(--wk-nav-active-fg) !important;
   border-color: var(--wk-nav-active-bg) !important;
+}
+
+.nc-fab:disabled,
+.nc-fab[aria-disabled='true'] {
+  opacity: 0.36 !important;
+  cursor: not-allowed !important;
+  pointer-events: none;
+  box-shadow: none !important;
 }
 
 html[data-theme='dark'] .nc-fab {

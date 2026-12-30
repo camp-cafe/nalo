@@ -1,0 +1,107 @@
+/**
+ * Shared UI design token contract for nalo.cafe.
+ * Phase 1 uses clean, semantic, readable defaults so layout & UX align first.
+ * Final Phase (UI Stylization & Beautification) will tune textures, rounded borders,
+ * cocoa-brown clay outlines, and cozy micro-interactions right here without breaking logic.
+ */
+
+:root {
+  /* Palette (aligned with icons/README.md design spec) */
+  --nc-cocoa: #5A3E36;
+  --nc-cream: #FFFDF7;
+  --nc-cream-warm: #FFECC2;
+  --nc-sun: #FFD56B;
+  --nc-apricot: #FFA94D;
+  --nc-peach: #FF9E9E;
+  --nc-coral: #FF758F;
+  --nc-sprout: #A8E68F;
+  --nc-leaf: #6BCB77;
+  --nc-sky: #A6E9FF;
+  --nc-lake: #5AB9EA;
+  --nc-caramel: #D99B66;
+
+  /* Semantic UI tokens — Light */
+  --nc-surface: #FFFDF9;
+  --nc-surface-muted: #F5EDE0;
+  --nc-surface-elevated: #FFFFFF;
+  --nc-border: rgba(90, 62, 54, 0.16);
+  --nc-border-strong: rgba(90, 62, 54, 0.28);
+  --nc-text: #4A3730;
+  --nc-text-muted: #765F55;
+  --nc-accent: #C9762E;
+  --nc-accent-bg: #FBE9C8;
+  --nc-radius-sm: 8px;
+  --nc-radius-md: 12px;
+  --nc-radius-lg: 16px;
+  --nc-radius-pill: 999px;
+  --nc-shadow-sm: 0 2px 6px rgba(74, 55, 48, 0.08);
+  --nc-shadow-md: 0 6px 18px rgba(74, 55, 48, 0.10);
+
+  /* Evidence badge colors — Light */
+  --nc-ev-official-bg: #E6F4EA;
+  --nc-ev-official-fg: #1E6B3A;
+  --nc-ev-verified-bg: #E3F2FD;
+  --nc-ev-verified-fg: #15588A;
+  --nc-ev-consensus-bg: #F1F8E9;
+  --nc-ev-consensus-fg: #3B6E22;
+  --nc-ev-conflicting-bg: #FFF3E0;
+  --nc-ev-conflicting-fg: #9A4D00;
+  --nc-ev-single-bg: #F3E5F5;
+  --nc-ev-single-fg: #6A2C70;
+  --nc-ev-beta-bg: #EFEBE9;
+  --nc-ev-beta-fg: #5D4037;
+
+  /* Item rarity tiers — Light */
+  --nc-tier-common-bg: #EFEAE0;
+  --nc-tier-common-fg: #5A4B44;
+  --nc-tier-uncommon-bg: #E0F3E8;
+  --nc-tier-uncommon-fg: #246A43;
+  --nc-tier-rare-bg: #E1EEFB;
+  --nc-tier-rare-fg: #1F5B94;
+  --nc-tier-stellar-bg: #FFF0CC;
+  --nc-tier-stellar-fg: #8C5800;
+
+  /* Touch & layout */
+  --nc-tap-min: 40px;
+  --nc-space-1: 0.25rem;
+  --nc-space-2: 0.5rem;
+  --nc-space-3: 0.75rem;
+  --nc-space-4: 1rem;
+  --nc-space-6: 1.5rem;
+}
+
+:root[data-theme='dark'] {
+  --nc-surface: #222B42;
+  --nc-surface-muted: #181F30;
+  --nc-surface-elevated: #28334E;
+  --nc-border: rgba(235, 240, 255, 0.14);
+  --nc-border-strong: rgba(235, 240, 255, 0.24);
+  --nc-text: #F2EDE4;
+  --nc-text-muted: #B2BDD6;
+  --nc-accent: #FFD56B;
+  --nc-accent-bg: rgba(255, 213, 107, 0.16);
+  --nc-shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.28);
+  --nc-shadow-md: 0 6px 20px rgba(0, 0, 0, 0.36);
+
+  --nc-ev-official-bg: rgba(107, 203, 119, 0.2);
+  --nc-ev-official-fg: #A8E68F;
+  --nc-ev-verified-bg: rgba(90, 185, 234, 0.2);
+  --nc-ev-verified-fg: #A6E9FF;
+  --nc-ev-consensus-bg: rgba(168, 230, 143, 0.16);
+  --nc-ev-consensus-fg: #C3F0B1;
+  --nc-ev-conflicting-bg: rgba(255, 169, 77, 0.2);
+  --nc-ev-conflicting-fg: #FFD56B;
+  --nc-ev-single-bg: rgba(213, 137, 184, 0.2);
+  --nc-ev-single-fg: #F0C2DE;
+  --nc-ev-beta-bg: rgba(217, 155, 102, 0.18);
+  --nc-ev-beta-fg: #E8C5A5;
+
+  --nc-tier-common-bg: rgba(235, 240, 255, 0.12);
+  --nc-tier-common-fg: #D4CEC3;
+  --nc-tier-uncommon-bg: rgba(107, 203, 119, 0.2);
+  --nc-tier-uncommon-fg: #A8E68F;
+  --nc-tier-rare-bg: rgba(120, 178, 223, 0.22);
+  --nc-tier-rare-fg: #A6E9FF;
+  --nc-tier-stellar-bg: rgba(255, 213, 107, 0.22);
+  --nc-tier-stellar-fg: #FFD56B;
+}

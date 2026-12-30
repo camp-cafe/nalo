@@ -1,0 +1,131 @@
+---
+export interface Props {
+  speaker: string;
+  role?: string;
+  avatar?: string;
+  side?: 'left' | 'right';
+}
+
+const { speaker, role, avatar, side = 'left' } = Astro.props;
+const initial = Array.from(speaker.trim())[0] ?? '·';
+---
+
+<figure class="nc-dialogue not-content" data-side={side}>
+  <figcaption class="nc-dialogue-header">
+    {avatar ? (
+      <img
+        class="nc-dialogue-avatar"
+        src={avatar}
+        alt={speaker}
+        loading="lazy"
+        decoding="async"
+      />
+    ) : (
+      <span class="nc-dialogue-monogram" aria-hidden="true">{initial}</span>
+    )}
+    <div class="nc-dialogue-meta">
+      <span class="nc-dialogue-speaker">{speaker}</span>
+      {role && <span class="nc-dialogue-role">{role}</span>}
+    </div>
+  </figcaption>
+  <blockquote class="nc-dialogue-body">
+    <slot />
+  </blockquote>
+</figure>
+
+<style>
+  .nc-dialogue {
+    margin: 1.25rem 0;
+    padding: 0.9rem 1.05rem;
+    background-color: var(--nc-surface-muted, var(--sl-color-gray-6));
+    border: 1px solid var(--nc-border, var(--sl-color-hairline));
+    border-inline-start: 4px solid var(--nc-accent, var(--sl-color-accent));
+    border-radius: var(--nc-radius-md, 12px);
+    color: var(--nc-text, var(--sl-color-text));
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .nc-dialogue[data-side='right'] {
+    border-inline-start: 1px solid var(--nc-border, var(--sl-color-hairline));
+    border-inline-end: 4px solid var(--nc-accent, var(--sl-color-accent));
+  }
+
+  .nc-dialogue-header {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .nc-dialogue[data-side='right'] .nc-dialogue-header {
+    flex-direction: row-reverse;
+    text-align: end;
+  }
+
+  .nc-dialogue-avatar,
+  .nc-dialogue-monogram {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .nc-dialogue-avatar {
+    object-fit: cover;
+    border: 1px solid var(--nc-border-strong, var(--sl-color-hairline));
+    background-color: var(--nc-surface-elevated, var(--sl-color-bg-nav));
+  }
+
+  .nc-dialogue-monogram {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--nc-accent-bg, var(--sl-color-accent-low));
+    color: var(--nc-accent, var(--sl-color-text-accent));
+    border: 1px solid var(--nc-border, var(--sl-color-hairline));
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+
+  .nc-dialogue-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.55rem;
+    min-width: 0;
+  }
+
+  .nc-dialogue[data-side='right'] .nc-dialogue-meta {
+    justify-content: flex-end;
+  }
+
+  .nc-dialogue-speaker {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--nc-text, var(--sl-color-text));
+  }
+
+  .nc-dialogue-role {
+    font-size: 0.8rem;
+    color: var(--nc-text-muted, var(--sl-color-gray-3));
+  }
+
+  .nc-dialogue-body {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: var(--nc-text, var(--sl-color-text));
+  }
+
+  .nc-dialogue-body :global(p) {
+    margin: 0;
+  }
+
+  .nc-dialogue-body :global(p + p) {
+    margin-top: 0.45rem;
+  }
+</style>

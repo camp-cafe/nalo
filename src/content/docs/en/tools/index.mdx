@@ -1,0 +1,211 @@
+---
+title: Tools Workshop
+description: Interactive Petit Planet tools hub on nalo.cafe — live Music Tile Sequencer and Flower Breeding Calculator, plus planned roadmap tools linked to verified archives.
+---
+
+import '../../../../components/wiki/wiki-portal.css';
+import CategoryPortal from '../../../../components/wiki/CategoryPortal.astro';
+import Navbox from '../../../../components/wiki/Navbox.astro';
+import WikiSectionBox from '../../../../components/wiki/WikiSectionBox.astro';
+
+<div class="nc-wiki-wide not-content">
+  <div class="nc-wiki-intro">
+    <div class="nc-wiki-intro-main">
+      <span class="nc-wiki-intro-icon" aria-hidden="true">
+        <img src="/icons/general/settings.svg" alt="" width="24" height="24" loading="eager" />
+      </span>
+      <p class="nc-wiki-intro-text">
+        Every tool reads from the same structured datasets as our encyclopedia archives. Designed for mobile touch comfort, keyboard access, and clean light/dark themes.
+      </p>
+    </div>
+    <div class="nc-wiki-intro-meta">
+      <a class="nc-wiki-chip-link" href="/en/wiki/">Wiki Portal</a>
+      <a class="nc-wiki-chip-link" href="/en/preface/roadmap/">Roadmap</a>
+    </div>
+  </div>
+
+  <nav class="nc-stats-ribbon" aria-label="Tools workshop overview">
+    <a class="nc-stat-cell" href="/en/tools/music-tiles/">
+      <span class="nc-stat-value">2</span>
+      <span class="nc-stat-label">Live Tools</span>
+      <span class="nc-stat-sub">Sequencer / Flowers</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/preface/roadmap/">
+      <span class="nc-stat-value">6</span>
+      <span class="nc-stat-label">Planned Tools</span>
+      <span class="nc-stat-sub">On roadmap</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/archive/music-tiles/">
+      <span class="nc-stat-value">8</span>
+      <span class="nc-stat-label">Music Tiles</span>
+      <span class="nc-stat-sub">Dough price verified</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/tools/flower-breeding/">
+      <span class="nc-stat-value">14 / 93</span>
+      <span class="nc-stat-label">Flowers / Colors</span>
+      <span class="nc-stat-sub">Recipe lookup</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/archive/creatures-overview/">
+      <span class="nc-stat-value">317+</span>
+      <span class="nc-stat-label">Creatures</span>
+      <span class="nc-stat-sub">Catch Now base</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/archive/vignettes/">
+      <span class="nc-stat-value">38</span>
+      <span class="nc-stat-label">Vignettes</span>
+      <span class="nc-stat-sub">11,500 Footprints</span>
+    </a>
+  </nav>
+
+  <WikiSectionBox
+    title="Live Interactive Tools"
+    icon="/icons/general/star.svg"
+    count="Ready"
+    tone="leaf"
+  >
+    <CategoryPortal
+      variant="compact"
+      columns={2}
+      items={[
+        {
+          icon: '/game-assets/items/music-tile-do.png',
+          title: 'Music Tile Composer',
+          description: 'Arrange 8-note Do–Re–Mi tiles visually with walk/run tempo conversion, dual-lane Web Audio playback, and 2× PNG blueprint export.',
+          href: '/en/tools/music-tiles/',
+          badge: 'Live',
+          count: '8 notes C4–C5',
+          status: 'live',
+        },
+        {
+          icon: '/icons/features/farming.svg',
+          title: 'Flower Breeding Lab',
+          description: 'Pick a species and target color to trace parent recipes and tiers, alongside optional community-inferred simulations and hair dye links.',
+          href: '/en/tools/flower-breeding/',
+          badge: 'Live',
+          count: '14 species · 93 colors',
+          status: 'live',
+        },
+        {
+          icon: '/icons/features/fishing.svg',
+          title: 'Catch Now',
+          description: 'Browse all 48 Snowfall H84 plus Rain/Snow-only creatures by region, weather, time, season, and local checklist progress.',
+          href: '/en/tools/catch-now/',
+          badge: 'Live',
+          count: '70 verified',
+          status: 'live',
+        },
+        {
+          icon: '/icons/features/luka-tree.svg',
+          title: 'Luca Arbor Planner',
+          description: 'Adjust current and target levels to inspect plot caps (35→90), neighbor slots (6→10), fruit slots, and key milestones.',
+          href: '/en/tools/luca-arbor/',
+          badge: 'Live',
+          count: 'Lv.1–40',
+          status: 'live',
+        },
+      ]}
+    />
+  </WikiSectionBox>
+
+  <WikiSectionBox
+    title="Planned Tools Roadmap"
+    icon="/icons/general/explore.svg"
+    count="4 items"
+    moreHref="/en/preface/roadmap/"
+    moreLabel="Roadmap"
+    tone="default"
+  >
+    <div class="nc-roadmap-grid">
+      <a class="nc-roadmap-item" href="/en/archive/farming-and-cooking/">
+        <span class="nc-tool-tile-icon" aria-hidden="true">
+          <img src="/icons/features/cafe.svg" alt="" width="22" height="22" loading="lazy" />
+        </span>
+        <span class="nc-roadmap-body">
+          <span class="nc-roadmap-head">
+            <span class="nc-roadmap-title">Recipe Finder</span>
+            <span class="nc-roadmap-status">Planned</span>
+          </span>
+          <p class="nc-roadmap-desc">Check off ingredients in your bag to see craftable dishes sorted by Dough value, buffs, or neighbor likes.</p>
+        </span>
+      </a>
+
+      <a class="nc-roadmap-item" href="/en/neighbors/villager-profiles/">
+        <span class="nc-tool-tile-icon" aria-hidden="true">
+          <img src="/icons/general/heart.svg" alt="" width="22" height="22" loading="lazy" />
+        </span>
+        <span class="nc-roadmap-body">
+          <span class="nc-roadmap-head">
+            <span class="nc-roadmap-title">Gift & House Planner</span>
+            <span class="nc-roadmap-status">Planned</span>
+          </span>
+          <p class="nc-roadmap-desc">Track friendship progress, daily favorite gifts, and house unlock checklists for all 12 animal neighbors.</p>
+        </span>
+      </a>
+
+      <a class="nc-roadmap-item" href="/en/archive/vignettes/">
+        <span class="nc-tool-tile-icon" aria-hidden="true">
+          <img src="/icons/features/decor.svg" alt="" width="22" height="22" loading="lazy" />
+        </span>
+        <span class="nc-roadmap-body">
+          <span class="nc-roadmap-head">
+            <span class="nc-roadmap-title">Vignette Grid Checker</span>
+            <span class="nc-roadmap-status">Planned</span>
+          </span>
+          <p class="nc-roadmap-desc">Validate furniture layouts against all 38 star-rated vignette footprint caps and placement rules.</p>
+        </span>
+      </a>
+
+      <a class="nc-roadmap-item" href="/en/archive/hair-dye/">
+        <span class="nc-tool-tile-icon" aria-hidden="true">
+          <img src="/icons/features/wardrobe.svg" alt="" width="22" height="22" loading="lazy" />
+        </span>
+        <span class="nc-roadmap-body">
+          <span class="nc-roadmap-head">
+            <span class="nc-roadmap-title">Hair Dye Sim</span>
+            <span class="nc-roadmap-status">Planned</span>
+          </span>
+          <p class="nc-roadmap-desc">Preview flower-derived hair color families and plan how many petals to harvest before visiting Nimue.</p>
+        </span>
+      </a>
+
+    </div>
+  </WikiSectionBox>
+
+  <div class="nc-wiki-note">
+    <svg class="nc-wiki-note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="10" />
+      <path d="M12 16v-4" />
+      <path d="M12 8h.01" />
+    </svg>
+    <span>
+      Note: Planned tools currently link to their companion encyclopedia archives so you can browse verified static notes right away. See the <a href="/en/preface/editorial-guide/">Editorial & Citation Guide</a> and <a href="/en/preface/roadmap/">Content Roadmap</a>.
+    </span>
+  </div>
+
+  <Navbox
+    title="Tools & Companion Archives"
+    groups={[
+      {
+        label: 'Interactive Tools',
+        links: [
+          { text: 'Tools Workshop', href: '/en/tools/' },
+          { text: 'Music Tile Composer', href: '/en/tools/music-tiles/', badge: 'Live' },
+          { text: 'Flower Breeding Lab', href: '/en/tools/flower-breeding/', badge: 'Live' },
+          { text: 'Catch Now', href: '/en/tools/catch-now/', badge: 'Live' },
+          { text: 'Luca Arbor Planner', href: '/en/tools/luca-arbor/', badge: 'Live' },
+        ],
+      },
+      {
+        label: 'Companion Entries',
+        links: [
+          { text: 'Music Tiles Archive', href: '/en/archive/music-tiles/' },
+          { text: 'Vignettes Archive', href: '/en/archive/vignettes/' },
+          { text: 'Hair Dye Archive', href: '/en/archive/hair-dye/' },
+          { text: 'Creatures Overview', href: '/en/archive/creatures-overview/' },
+          { text: 'Farming & Cooking', href: '/en/archive/farming-and-cooking/' },
+          { text: 'Wiki Portal', href: '/en/wiki/' },
+        ],
+      },
+    ]}
+  />
+</div>

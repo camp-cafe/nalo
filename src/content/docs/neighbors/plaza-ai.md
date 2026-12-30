@@ -1,15 +1,27 @@
 ---
 title: 星空街市常驻伙伴
-description: 除娜洛之外，常驻在星空街市广场上的六位伙伴：谷多曼、瑞芙、阿莱、西维拉、菲拉与妮妙。
+description: 除娜洛之外，常驻在星空街市广场上的六位伙伴：谷多曼、瑞芙、阿莱、西薇、菲乐与妮妙。
 ---
 
-在星空街市的广场上，除了守在野咖啡吧台后的 [娜洛](/neighbors/nalo)，还有六位各自忙碌的常驻伙伴，撑起了街市的游戏、抽奖、登记与造型日常（其中 **娜洛、谷多曼、瑞芙** 为官方列名的 AI 对话角色，**阿莱** 的「梗力收购」同样由 AI 担任评审；其余三位为常规服务 NPC [^outputlag-chars]）。
+在星空街市的广场上，除了守在野咖啡吧台后的 [娜洛](/neighbors/nalo)，还有六位常驻伙伴，各自负责街市的小游戏、抽奖、寄售、采访与造型服务。
+
+| NPC | 职能 | 相关玩法 / 位置 |
+| :--- | :--- | :--- |
+| <span class="nc-npc-cell"><img class="nc-avatar" src="/game-assets/npcs/nalo.png" alt="娜洛" width="40" height="40" loading="lazy" /><strong>娜洛</strong></span> | [野咖啡](/neighbors/nalo)店主（AI 对话） | 咖啡点单、公共 / 私密房间聊天 |
+| <span class="nc-npc-cell"><img class="nc-avatar" src="/game-assets/npcs/aleo.png" alt="阿莱" width="40" height="40" loading="lazy" /><strong>阿莱</strong></span> | 舞台主持（AI 评审） | 节奏挑战（19:00–12:00）、梗力收购（12:00–19:00） |
+| <span class="nc-npc-cell"><img class="nc-avatar" src="/game-assets/npcs/civilla.png" alt="西薇" width="40" height="40" loading="lazy" /><strong>西薇</strong></span> | 魔术转盘主持 | 礼帽魔术大转盘（奖品含特饮与 8 种音乐地砖） |
+| <span class="nc-npc-cell"><img class="nc-avatar" src="/game-assets/npcs/gudoman.png" alt="谷多曼" width="40" height="40" loading="lazy" /><strong>谷多曼</strong></span> | 广场向导（AI 对话） | NPC 引路、工具识别、谷多曼采访拍照 |
+| <span class="nc-npc-cell"><img class="nc-avatar" src="/game-assets/npcs/fella.png" alt="菲乐" width="40" height="40" loading="lazy" /><strong>菲乐</strong></span> | 络米星联站务员 | 寄售架、星球站牌登记 |
+| <span class="nc-npc-cell"><img class="nc-avatar" src="/game-assets/npcs/rifu.png" alt="瑞芙" width="40" height="40" loading="lazy" /><strong>瑞芙</strong></span> | 文字游戏主持（AI 对话） | 篝火下故事游乐（故事汤 / 猜词汤 / 成语接龙） |
+| <span class="nc-npc-cell"><img class="nc-avatar" src="/game-assets/npcs/nimue.webp" alt="妮妙" width="40" height="40" loading="lazy" /><strong>妮妙</strong></span> | 发之魔法师 | [魔发小铺](/archive/hair-dye/)（鲜花全染、魔发泡泡挑染） |
+
+<p style="font-size: 0.78rem; opacity: 0.75;">角色头像素材著作权归 miHoYo / HoYoverse 所有，仅作资料展示（图源见站点 <code>/game-assets/CREDITS.json</code>）。</p>
 
 ## 1. 谷多曼（Goodman / 广场向导 · AI 对话）
 - **形象**：戴着鸭舌帽、总在广场溜圈的“呆兔”（首测时曾只存在于文字框中，二测起拥有了实体形象） [^chuapp-ai]。
 - **职能与特色**：
   - 会在玩家抵达星空街市入口时主动欢迎，并识别你手上的工具（例如：“*你是刚刚捕虫回来吗？*”） [^chuapp-ai]。
-  - 找不到其他 NPC 时会直接带路，也会在广场游戏名次靠前时跑来采访或随机拍照，回答采访可获得「街乐果凍」 [^chuapp-ai][^gamewith-bazaar]。
+  - 找不到其他 NPC 时会直接带路，也会在广场游戏名次靠前时跑来采访或随机拍照，回答采访可获得「街乐果冻」 [^chuapp-ai][^gamewith-bazaar]。
   - **忙久了也会歇脚**：广场人多忙碌时，谷多曼不会傻站在原地，而是会小声说自己有点累了，再慢慢走回休息区缓一缓 [^chuapp-ai]。
 
 ## 2. 瑞芙（Riffe / 文字游戏主持 · AI 对话）
@@ -23,22 +35,22 @@ description: 除娜洛之外，常驻在星空街市广场上的六位伙伴：�
 - **职能与特色**：
   - 在不同时间段举办 **梗力收购（12:00–19:00，由 AI 担任评审）** 与 **节奏挑战（19:00–12:00）**，负责为玩家的脑洞发言打分、调整收购价格或带领节奏模仿 [^chuapp-ai][^gamewith-bazaar][^outputlag-chars]。
 
-## 4. 西维拉（Civilla / 魔术转盘主持）
+## 4. 西薇（Civilla / 魔术转盘主持）
 - **常驻位置**：星空街市西侧紫色帐篷旁的「礼帽魔术大转盘」 [^petitplanet101-civilla][^gamewith-bazaar]。
 - **职能与特色**：
-  - 部分攻略站亦译作 **西薇**。负责主持礼帽魔术大转盘：玩家在兑换机用街乐果冻换取「礼帽魔术券」后，可找她选择 1–6 号参与开奖（30 秒公布结果），赢取金/银/铜奖饮品及 `Do / Mi / Si / 高音 Do` 等音乐地磚 [^petitplanet101-civilla][^gamewith-bazaar][^tooltip-civilla]。
-  - 每日街市交游任务中常出现「和西薇/西维拉自拍」的合影委托 [^petitplanet101-civilla]。
+  - 负责主持礼帽魔术大转盘：玩家在兑换处用街乐果冻换取「礼帽魔术券」后，可找她选择 1–6 号参与开奖（30 秒公布结果），赢取金/银/铜奖礼袋中的特饮及 8 种音乐地砖 [^petitplanet101-civilla][^gamewith-bazaar][^tooltip-civilla]。
+  - 每日街市交游任务中常出现「和西薇自拍」的合影委托 [^petitplanet101-civilla]。
 
-## 5. 菲拉（Fella / 络米星联站务员）
+## 5. 菲乐（Fella / 寄售架）
 - **常驻位置**：星空街市车站与接待区 [^gamewith-bazaar]。
 - **职能与特色**：
-  - 繁中攻略亦译作 **菲乐**，是络米星联（Loomix）派驻在星空街市的工作人员 [^gamewith-bazaar]。
+  - 络米星联（Loomix）派驻在星空街市的工作人员，负责寄售架相关服务 [^gamewith-bazaar]。
   - 首次造访星空街市时，由她负责替种星人登记星球信息并发放 **星球的站牌**（带回交给艾莎莎尼即可设立站点）；推进进度或累积市集交易后，还可从她这里兑换更高等级的小型售货架 [^gamewith-bazaar][^villagers]。
 
-## 6. 妮妙（Nimue / 咒语沙龙 · 发之魔法师）
-- **常驻位置**：星空街市「咒语沙龙」 [^gamewith-bazaar]。
+## 6. 妮妙（Nimue / 魔发小铺 · 发之魔法师）
+- **常驻位置**：星空街市「魔发小铺」 [^gamewith-bazaar]。
 - **职能与特色**：
-  - 通过笔记「星空街市的新店」解锁前往，负责提供全发色（鲜花染发）、更换发色以及挑染（染色心愿签）等造型服务 [^gamewith-bazaar]。
+  - 负责提供全发色（鲜花全染）、更换发色以及挑染（魔发泡泡）等造型服务；详见 [魔发小铺与染发机制指南](/archive/hair-dye/) [^gamewith-bazaar]。
 
 ---
 

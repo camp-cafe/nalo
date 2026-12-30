@@ -1,0 +1,23 @@
+---
+title: Flower Breeding Lab & Garden Plot Planner
+description: Look up Petit Planet flower hybrid recipes and breeding paths across 14 species, plan orthogonal garden layouts, and track harvest durability.
+---
+
+import FlowerBreedingLab from '../../../../components/tools/FlowerBreedingLab.tsx';
+import flowersData from '../../../../data/flowers.json';
+
+<div class="nc-tool-wide not-content">
+  <FlowerBreedingLab client:load data={flowersData} locale="en" />
+</div>
+
+## Related Guides
+
+- [Hybrids, Luca Arbor &amp; Recipes](/en/archive/farming-and-cooking/) — Crop mutations, Luca Arbor levels, and dishes
+- [Spellbound Salon &amp; Hair Dye](/en/archive/hair-dye/) — Flower dye color families and tag exchange
+
+## Data Notes
+
+- Recipes carry source tags (Consensus, Conflicting, Single Source, or Beta Data). Disputed pairs are listed side by side.
+- Official drop rates have not been published; the grid shows orthogonal (↑↓←→) candidate outcomes only (parents can also clone themselves).
+- The collapsed simulation drawer uses community-inferred working models (M1 / M3 / M0) for relative layout comparisons.
+- Owned colors and durability records are stored locally in your browser.

@@ -1,0 +1,694 @@
+/* ==========================================================================
+ * nalo.cafe · Unified BWIKI-Inspired Full-Site Theme
+ * Reference: https://wiki.biligame.com/xbgd (Warm cocoa-wood header,
+ * cream parchment main wiki sheet, capsule section headers with dotted line,
+ * rounded cocoa-header zebra tables — unified across Home, Wiki, Tools, Docs)
+ * ========================================================================== */
+
+/* 1. Palette Tokens (Light: Warm Parchment · Dark: Starsea Night) */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --wk-canvas: #EDE4D3;
+  --wk-canvas-dot: rgba(111, 81, 59, 0.06);
+  --wk-sheet: #FFFDF7;
+  --wk-sheet-alt: #F7EFE1;
+  --wk-sheet-border: #CDB696;
+  --wk-nav-bg: #6F513B;
+  --wk-nav-border: #553C2A;
+  --wk-nav-fg: #FFF8EC;
+  --wk-nav-fg-muted: #E9D9C5;
+  --wk-nav-hover: rgba(255, 248, 236, 0.14);
+  --wk-nav-active-bg: #F6CF69;
+  --wk-nav-active-fg: #4A311E;
+  --wk-sidebar-bg: #F5ECE0;
+  --wk-sidebar-border: #D9C5A8;
+  --wk-h2-bg: #6F513B;
+  --wk-h2-fg: #FFFDF7;
+  --wk-h2-rule: #CBB393;
+  --wk-tbl-head-bg: #7A5A42;
+  --wk-tbl-head-fg: #FFFDF7;
+  --wk-tbl-border: #B89872;
+  --wk-tbl-row-even: #F8F0E2;
+  --wk-tbl-row-odd: #FFFDF7;
+  --wk-tbl-row-line: #D4C1A6;
+  --wk-link: #3B5BA9;
+  --wk-link-hover: #C9762E;
+
+  /* Keep Starlight core variables aligned */
+  --sl-color-bg: var(--wk-canvas);
+  --sl-color-bg-nav: var(--wk-nav-bg);
+  --sl-color-bg-sidebar: var(--wk-sidebar-bg);
+  --sl-color-hairline-shade: var(--wk-nav-border);
+  --sl-color-hairline: var(--wk-sheet-border);
+  --sl-color-hairline-light: rgba(111, 81, 59, 0.16);
+  --sl-color-text-accent: var(--wk-link);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  /* Harmonized warm espresso / starlit walnut palette (matches light mode warmth!) */
+  --wk-canvas: #171310;
+  --wk-canvas-dot: rgba(232, 184, 91, 0.045);
+  --wk-sheet: #211C18;
+  --wk-sheet-alt: #2A231E;
+  --wk-sheet-border: rgba(240, 221, 190, 0.16);
+  --wk-nav-bg: #2E241C;
+  --wk-nav-border: rgba(232, 184, 91, 0.22);
+  --wk-nav-fg: #FAF2E6;
+  --wk-nav-fg-muted: #CFC1AF;
+  --wk-nav-hover: rgba(232, 184, 91, 0.14);
+  --wk-nav-active-bg: #E8B85B;
+  --wk-nav-active-fg: #2A1E13;
+  --wk-sidebar-bg: #1B1714;
+  --wk-sidebar-border: rgba(240, 221, 190, 0.12);
+  --wk-h2-bg: #4A3728;
+  --wk-h2-fg: #FCEFD9;
+  --wk-h2-rule: rgba(240, 221, 190, 0.26);
+  --wk-tbl-head-bg: #3D2E22;
+  --wk-tbl-head-fg: #FCEFD9;
+  --wk-tbl-border: rgba(240, 221, 190, 0.22);
+  --wk-tbl-row-even: #28221D;
+  --wk-tbl-row-odd: #211C18;
+  --wk-tbl-row-line: rgba(240, 221, 190, 0.12);
+  --wk-link: #8BC2EB;
+  --wk-link-hover: #F2C977;
+
+  /* Sync semantic tokens in dark mode so tools & cards harmonize seamlessly */
+  --nc-surface: #251F1B;
+  --nc-surface-muted: #1B1714;
+  --nc-surface-elevated: #2D2620;
+  --nc-border: rgba(240, 221, 190, 0.14);
+  --nc-border-strong: rgba(240, 221, 190, 0.26);
+  --nc-text: #F2E9DE;
+  --nc-text-muted: #BBAE9F;
+  --nc-accent: #E8B85B;
+  --nc-accent-bg: rgba(232, 184, 91, 0.16);
+
+  --sl-color-bg: var(--wk-canvas);
+  --sl-color-bg-nav: var(--wk-nav-bg);
+  --sl-color-bg-sidebar: var(--wk-sidebar-bg);
+  --sl-color-bg-inline-code: #322A23;
+  --sl-color-hairline-shade: var(--wk-nav-border);
+  --sl-color-hairline: var(--wk-sheet-border);
+  --sl-color-hairline-light: rgba(240, 221, 190, 0.14);
+  --sl-color-text: #F2E9DE;
+  --sl-color-text-accent: var(--wk-link);
+  --sl-color-accent: #E8B85B;
+  --sl-color-accent-low: rgba(232, 184, 91, 0.16);
+  --sl-color-accent-high: #FCEFD9;
+  --sl-color-gray-1: #EFE5D9;
+  --sl-color-gray-2: #D4C6B6;
+  --sl-color-gray-3: #B0A191;
+  --sl-color-gray-4: #8A7B6B;
+  --sl-color-gray-5: #3E352D;
+  --sl-color-gray-6: #2A231E;
+  --sl-color-white: #F7EFE4;
+  --sl-color-black: #211C18;
+}
+
+/* 2. Warm Paper Background Canvas */
+body {
+  background-color: var(--wk-canvas);
+  background-image: radial-gradient(var(--wk-canvas-dot) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* 3. Unified Warm Cocoa Top Header (matches BWIKI top bar) */
+header.header {
+  background-color: var(--wk-nav-bg) !important;
+  border-bottom: 2px solid var(--wk-nav-border) !important;
+  box-shadow: 0 2px 10px rgba(42, 28, 18, 0.18);
+}
+
+header.header .site-title {
+  color: var(--wk-nav-fg) !important;
+}
+
+header.header .site-title .title-main,
+header.header .site-title .title-rest,
+header.header .site-title .title-separator {
+  color: var(--wk-nav-fg) !important;
+}
+
+header.header .sec-link {
+  color: var(--wk-nav-fg-muted) !important;
+}
+
+header.header .sec-link:hover {
+  color: var(--wk-nav-fg) !important;
+  background-color: var(--wk-nav-hover) !important;
+}
+
+header.header .sec-link.active {
+  color: var(--wk-nav-active-fg) !important;
+  background-color: var(--wk-nav-active-bg) !important;
+}
+
+header.header button[data-open-modal],
+header.header site-search button {
+  background-color: rgba(255, 248, 236, 0.12) !important;
+  border-color: rgba(255, 248, 236, 0.25) !important;
+  color: var(--wk-nav-fg) !important;
+}
+
+/* Fix double-stacked background on Starlight's nested <kbd><kbd>Ctrl</kbd><kbd>K</kbd></kbd> */
+header.header button[data-open-modal] > kbd,
+header.header site-search button > kbd {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background-color: rgba(255, 248, 236, 0.14) !important;
+  color: var(--wk-nav-fg) !important;
+  border: 1px solid rgba(255, 248, 236, 0.22) !important;
+  border-radius: 5px;
+  padding: 0.1rem 0.38rem !important;
+}
+
+header.header button[data-open-modal] kbd kbd,
+header.header site-search button kbd kbd {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  color: inherit !important;
+}
+
+header.header .social-icons a,
+header.header starlight-theme-select,
+header.header starlight-lang-select,
+header.header label,
+header.header select {
+  color: var(--wk-nav-fg) !important;
+}
+
+header.header starlight-theme-select,
+header.header starlight-lang-select {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+header.header starlight-theme-select label,
+header.header starlight-lang-select label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0;
+  border: 1px solid rgba(255, 248, 236, 0.22);
+  border-radius: 8px;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+header.header starlight-theme-select label:hover,
+header.header starlight-lang-select label:hover {
+  background-color: var(--wk-nav-hover);
+  border-color: rgba(255, 248, 236, 0.44);
+}
+
+/* Keep icons clearly spaced from select text and caret chevron */
+header.header starlight-theme-select label > .label-icon,
+header.header starlight-lang-select label > .label-icon {
+  inset-inline-start: 0.6rem !important;
+  pointer-events: none;
+}
+
+header.header starlight-theme-select label > .caret,
+header.header starlight-lang-select label > .caret {
+  inset-inline-end: 0.55rem !important;
+  pointer-events: none;
+}
+
+header.header starlight-theme-select select,
+header.header starlight-lang-select select {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: 8px !important;
+  margin-inline: 0 !important;
+  height: 2.05rem !important;
+  line-height: 1.4 !important;
+  padding-block: 0.15rem !important;
+  padding-inline: 2.05rem 1.85rem !important;
+  white-space: nowrap !important;
+  width: auto !important;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+header.header starlight-theme-select select::picker-icon,
+header.header starlight-lang-select select::picker-icon,
+header.header select::-ms-expand {
+  display: none !important;
+}
+
+header.header starlight-theme-select select {
+  min-width: 6.3rem !important;
+}
+
+header.header starlight-lang-select select {
+  min-width: 8.1rem !important;
+}
+
+header.header starlight-theme-select select:focus-visible,
+header.header starlight-lang-select select:focus-visible {
+  outline: 2px solid var(--wk-nav-active-bg);
+  outline-offset: 2px;
+}
+
+header.header .right-group {
+  flex-wrap: nowrap;
+  gap: 0.7rem;
+}
+
+/* Global theme-matched dropdown menus (light parchment & dark espresso) */
+html[data-theme='light'] select {
+  color-scheme: light;
+}
+
+html[data-theme='dark'] select {
+  color-scheme: dark;
+}
+
+html[data-theme='light'] select option,
+html[data-theme='light'] select optgroup {
+  background-color: #FFFDF7;
+  color: #4A3730;
+}
+
+html[data-theme='dark'] select option,
+html[data-theme='dark'] select optgroup {
+  background-color: #2A231E;
+  color: #F2E9DE;
+}
+
+header.header .right-group svg,
+header.header starlight-menu-button button {
+  color: var(--wk-nav-fg) !important;
+}
+
+/* 4. Sidebar styling */
+#starlight__sidebar {
+  background-color: var(--wk-sidebar-bg) !important;
+  border-inline-end: 1px solid var(--wk-sidebar-border) !important;
+}
+
+#starlight__sidebar a[aria-current='page'] {
+  background-color: var(--wk-nav-active-bg) !important;
+  color: var(--wk-nav-active-fg) !important;
+  font-weight: 700;
+  border-radius: 8px;
+}
+
+/* 5. Unified Rounded Main Wiki Sheet (Home, Wiki, Tools & All Articles!) */
+.main-frame {
+  padding-bottom: 2.5rem;
+}
+
+.main-pane > main {
+  background-color: var(--wk-sheet);
+  border: 1.5px solid var(--wk-sheet-border);
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(74, 55, 48, 0.08);
+  margin: 1.15rem auto 1.5rem;
+  width: calc(100% - 1.5rem);
+  max-width: 68rem;
+  overflow-x: clip;
+}
+
+/* Wide Wiki sheet for Portal & Interactive Tool pages */
+.main-frame:has(.nc-wiki-wide, .nc-tool-wide) .main-pane > main {
+  max-width: 82rem;
+}
+
+/* Splash Home uses the exact same Wiki sheet (no floating bare hero) */
+[data-template='splash'] .main-pane > main,
+main[data-pagefind-body]:has(.nc-home-wiki) {
+  max-width: 78rem;
+}
+
+/* Hide redundant Starlight page title on custom Wiki homepage */
+main:has(.nc-home-wiki) .content-panel:first-child {
+  display: none;
+}
+
+.content-panel {
+  border-top: none !important;
+  padding: 1.25rem 1.75rem !important;
+}
+
+.content-panel + .content-panel {
+  padding-top: 0.25rem !important;
+}
+
+@media (max-width: 49.99rem) {
+  .main-pane > main {
+    margin: 0.65rem auto 1.25rem;
+    width: calc(100% - 0.75rem);
+    border-radius: 10px;
+  }
+
+  .content-panel {
+    padding: 0.95rem 0.95rem !important;
+  }
+}
+
+/* Right TOC panel sits gently against parchment canvas */
+.right-sidebar {
+  border-inline-start: none !important;
+  background: transparent !important;
+}
+
+/* 6. Page Title H1 */
+.content-panel h1#_top {
+  font-size: clamp(1.45rem, 2.6vw, 1.95rem);
+  font-weight: 800;
+  color: var(--nc-text, var(--sl-color-text));
+  border-bottom: 2px solid var(--wk-sheet-border);
+  padding-bottom: 0.55rem;
+  margin-bottom: 0.25rem;
+}
+
+/* 7. Signature BWIKI Section Headings (cocoa capsule + full-width dotted line!) */
+.sl-markdown-content > .sl-heading-wrapper:has(> h2),
+.sl-markdown-content > h2:not(:where(.not-content *)),
+.nc-wk-h2 {
+  display: flex !important;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 1.75rem 0 0.85rem !important;
+  padding: 0 !important;
+  width: 100%;
+  border: none !important;
+}
+
+.sl-markdown-content > .sl-heading-wrapper:has(> h2)::after,
+.sl-markdown-content > h2:not(:where(.not-content *))::after {
+  content: '';
+  flex: 1 1 auto;
+  height: 0;
+  border-bottom: 2px dotted var(--wk-h2-rule);
+  min-width: 2rem;
+}
+
+.sl-markdown-content > .sl-heading-wrapper > h2,
+.sl-markdown-content > h2:not(:where(.not-content *)) {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0.3rem 0.95rem !important;
+  background-color: var(--wk-h2-bg);
+  color: var(--wk-h2-fg) !important;
+  font-size: 1.02rem !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.sl-markdown-content > .sl-heading-wrapper > h2 a,
+.sl-markdown-content > h2:not(:where(.not-content *)) a {
+  color: var(--wk-h2-fg) !important;
+}
+
+/* Inline code nested inside cocoa H2 capsules (high contrast in both light & dark) */
+.sl-markdown-content > .sl-heading-wrapper > h2 code,
+.sl-markdown-content > h2:not(:where(.not-content *)) code {
+  background-color: rgba(255, 253, 247, 0.2) !important;
+  color: var(--wk-h2-fg) !important;
+  border: 1px solid rgba(255, 253, 247, 0.28);
+  border-radius: 5px;
+  padding: 0.05em 0.36em;
+  margin-inline: 0.12em;
+  font-size: 0.86em;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+:root[data-theme='dark'] .sl-markdown-content > .sl-heading-wrapper > h2 code,
+:root[data-theme='dark'] .sl-markdown-content > h2:not(:where(.not-content *)) code {
+  background-color: rgba(255, 248, 236, 0.14) !important;
+  border-color: rgba(255, 248, 236, 0.22);
+}
+
+/* Anchor copy-link icon sits OUTSIDE the cocoa H2 pill on the sheet background */
+.sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-link {
+  color: #8C7057 !important;
+  margin-inline-start: -0.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 1;
+  opacity: 0;
+  transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+:root[data-theme='dark'] .sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-link {
+  color: #CBBAA6 !important;
+}
+
+.sl-markdown-content > .sl-heading-wrapper:has(> h2):hover .sl-anchor-link,
+.sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-link:focus-visible {
+  opacity: 0.9;
+}
+
+.sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-link:hover {
+  color: var(--wk-link-hover) !important;
+  opacity: 1;
+}
+
+.sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sl-markdown-content > .sl-heading-wrapper:has(> h2) .sl-anchor-icon > svg {
+  width: 14px !important;
+  height: 14px !important;
+  transform: none !important;
+  display: block;
+}
+
+.sl-markdown-content .sl-heading-wrapper:has(> :is(h3, h4)) .sl-anchor-icon > svg {
+  width: 14px !important;
+  height: 14px !important;
+}
+
+/* Code blocks: rounded corners & subtle theme border */
+:root,
+.expressive-code {
+  --ec-brdRad: 10px !important;
+}
+
+.expressive-code .frame {
+  border-radius: 10px !important;
+  border: 1px solid var(--wk-sheet-border) !important;
+  box-shadow: 0 2px 8px rgba(74, 55, 48, 0.06);
+}
+
+.expressive-code .frame .header {
+  border-top-left-radius: 9px !important;
+  border-top-right-radius: 9px !important;
+}
+
+.expressive-code .frame pre {
+  border-radius: 9px !important;
+}
+
+.expressive-code .frame .header + pre {
+  border-top-left-radius: 0 !important;
+  border-top-right-radius: 0 !important;
+}
+
+.sl-markdown-content pre:not(:where(.expressive-code *)) {
+  border-radius: 10px;
+  border: 1px solid var(--wk-sheet-border);
+}
+
+/* Clean H3 headings */
+.sl-markdown-content > .sl-heading-wrapper > h3,
+.sl-markdown-content > h3:not(:where(.not-content *)) {
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding-inline-start: 0.6rem;
+  border-inline-start: 3.5px solid var(--wk-h2-bg);
+  color: var(--nc-text, var(--sl-color-text));
+}
+
+/* 8. Signature BWIKI Tables (cocoa header + zebra rows + PROPER horizontal scroll!) */
+.sl-markdown-content table:not(:where(.not-content *)) {
+  display: block;
+  width: fit-content;
+  min-width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1.5px solid var(--wk-tbl-border);
+  border-radius: 10px;
+  background-color: var(--wk-tbl-row-odd);
+  font-size: 0.91rem;
+  margin-block: 0.9rem;
+}
+
+.sl-markdown-content table:not(:where(.not-content *)) thead th {
+  background-color: var(--wk-tbl-head-bg);
+  color: var(--wk-tbl-head-fg);
+  font-weight: 700;
+  padding: 0.58rem 0.85rem;
+  border: none;
+  text-align: start;
+  white-space: nowrap;
+}
+
+.sl-markdown-content table:not(:where(.not-content *)) thead th:first-child {
+  border-top-left-radius: 8px;
+}
+
+.sl-markdown-content table:not(:where(.not-content *)) thead th:last-child {
+  border-top-right-radius: 8px;
+}
+
+.sl-markdown-content table:not(:where(.not-content *)) tbody tr:nth-child(odd) td {
+  background-color: var(--wk-tbl-row-odd);
+}
+
+.sl-markdown-content table:not(:where(.not-content *)) tbody tr:nth-child(even) td {
+  background-color: var(--wk-tbl-row-even);
+}
+
+.sl-markdown-content table:not(:where(.not-content *)) tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 8px;
+}
+
+.sl-markdown-content table:not(:where(.not-content *)) tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 8px;
+}
+
+.sl-markdown-content table:not(:where(.not-content *)) tbody td {
+  padding: 0.55rem 0.85rem;
+  border: none;
+  border-top: 1px dotted var(--wk-tbl-row-line);
+  vertical-align: middle;
+}
+
+/* 8b. Floating Action Buttons (fix dark-on-dark invisibility in light mode!) */
+.nc-fab {
+  background-color: var(--wk-sheet) !important;
+  color: #5A3E36 !important;
+  border: 1.5px solid var(--wk-sheet-border) !important;
+  box-shadow: 0 4px 14px rgba(74, 55, 48, 0.16) !important;
+}
+
+.nc-fab:hover {
+  background-color: var(--wk-nav-active-bg) !important;
+  color: var(--wk-nav-active-fg) !important;
+  border-color: var(--wk-nav-active-bg) !important;
+}
+
+html[data-theme='dark'] .nc-fab {
+  background-color: #2E261F !important;
+  color: #FAF2E6 !important;
+  border: 1.5px solid rgba(240, 221, 190, 0.28) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45) !important;
+}
+
+html[data-theme='dark'] .nc-fab:hover {
+  background-color: #E8B85B !important;
+  color: #2A1E13 !important;
+  border-color: #E8B85B !important;
+}
+
+/* Ensure dark-mode tool tiles & links stay warm and high-contrast */
+html[data-theme='dark'] .nc-tool-tile,
+html[data-theme='dark'] .nc-portal-card {
+  background-color: #2A231E !important;
+  border-color: rgba(240, 221, 190, 0.16) !important;
+  color: #F2E9DE !important;
+}
+
+html[data-theme='dark'] .nc-tool-tile:hover,
+html[data-theme='dark'] .nc-portal-card:hover {
+  background-color: #352B23 !important;
+  border-color: #E8B85B !important;
+}
+
+html[data-theme='dark'] .nc-wbox a:not(.nc-tool-tile):not(.nc-focus-card):not(.nc-portal-card):not(.nc-wbox-more) {
+  color: #E8B85B;
+}
+
+html[data-theme='dark'] .nc-wbox a:not(.nc-tool-tile):not(.nc-focus-card):not(.nc-portal-card):not(.nc-wbox-more):hover {
+  color: #FCEFD9;
+}
+
+/* Explicit full-width guarantee for tables inside custom tools */
+.lap-table-wrap > table.lap-table,
+.cnw-table-wrap > table.cnw-table {
+  display: table !important;
+  width: 100% !important;
+}
+
+.sl-markdown-content table:not(:where(.not-content *)) tbody tr:hover td {
+  background-color: var(--nc-accent-bg);
+}
+
+/* Classic readable Wiki links inside article prose & tables */
+.sl-markdown-content a:not(:where(.not-content *)) {
+  color: var(--wk-link);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.sl-markdown-content a:not(:where(.not-content *)):hover {
+  color: var(--wk-link-hover);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.nc-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--wk-sheet-border);
+  background-color: var(--wk-sheet-alt);
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+.nc-npc-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  white-space: nowrap;
+}
+
+.nc-focus-card img.nc-avatar-sm {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--wk-sheet-border);
+  background-color: var(--wk-sheet);
+}
+
+/* 9. Safety Lock: guarantee Starlight's sibling gap NEVER breaks custom UI rows */
+.sl-markdown-content .not-content :is(button, a, div, span, li, input, select, label, section, article, aside, details, summary, figure, svg) {
+  margin-top: revert-layer;
+}
+
+/* 10. Clean Page Title styling on splash pages too */
+.hero {
+  padding-block: 1.5rem 1rem !important;
+  gap: 1.5rem !important;
+}

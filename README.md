@@ -21,40 +21,48 @@ An unofficial, bilingual (ZH-CN / EN) fan almanac & lore archive for *Petit Plan
 
 ## 技术栈 / Tech Stack
 
-- **框架**：[Astro](https://astro.build/) + [Starlight](https://starlight.astro.build/)
-- **Markdown 扩展**：`@astrojs/markdown-remark` + 自定义 [`rehype-wiki-footnotes.mjs`](./src/plugins/rehype-wiki-footnotes.mjs) 动态角标插件
-- **搜索与部署**：内置 Pagefind 静态搜索索引，纯静态构建输出至 `dist/`，适配 Cloudflare Pages 部署
+- **框架**：[Astro](https://astro.build/) + [Starlight](https://starlight.astro.build/) + [Preact](https://preactjs.com/)（交互工具岛）
+- **Markdown 扩展**：`@astrojs/markdown-remark` + 自定义 [`rehype-wiki-footnotes.mjs`](./src/plugins/rehype-wiki-footnotes.mjs) 动态角标插件 + [`astro-build-guard.mjs`](./src/plugins/astro-build-guard.mjs) 静态产物防泄露校验
+- **数据层**：`src/data/*.json` 结构化双语游戏数据（统一契约见 `src/data/types.ts`）
+- **搜索与部署**：内置 Pagefind 静态搜索索引，纯静态构建输出至 `dist/`，通过 [`wrangler.jsonc`](./wrangler.jsonc) 部署至 Cloudflare Workers 静态资源
 
 ## 本地开发与构建 / Local Development
 
-环境要求：**Node.js >= 20**（推荐 Node 22）。
+环境要求：**Node.js >= 20**（推荐 Node 22/24）与 **pnpm**。
 
 ```bash
 # 安装依赖 / Install dependencies
-npm install
+pnpm install
 
 # 启动开发服务器 / Start dev server (http://localhost:4321)
-npm run dev
+pnpm dev
+
+# 对局域网开放调试 / Start dev server on 0.0.0.0
+pnpm dev -- --host 0.0.0.0
 
 # 构建生产静态版本 / Build production site (outputs to dist/)
-npm run build
+pnpm build
 
 # 预览生产构建产物 / Preview production build
-npm run preview
+pnpm preview
 ```
 
 ## 目录结构 / Project Structure
 
 ```text
 .
-├── astro.config.mjs              # Astro 与 Starlight 核心配置（i18n、侧边栏、组件覆写）
-├── public/                       # 静态资源（cafe.svg 等）
+├── astro.config.mjs              # Astro、Preact 与 Starlight 核心配置
+├── wrangler.jsonc                # Cloudflare Workers 静态资源部署配置
+├── public/                       # 静态资源（cafe.svg、public/icons/ 等）
 └── src/
     ├── assets/                   # 站点图标与媒体资源
-    ├── components/               # 自定义 Starlight 组件（Header、Footer、Sidebar、SiteTitle 等）
-    ├── content/docs/             # 中英文双语文档内容（中文位于根目录，英文位于 en/）
-    ├── plugins/                  # 自定义 Markdown / Rehype 插件
-    └── styles/                   # 自定义样式（starlight-custom.css）
+    ├── components/
+    │   ├── wiki/                 # 百科通用组件（Infobox、Navbox、EvidenceBadge、ResetCountdown 等）
+    │   └── tools/                # Preact 交互工具（音乐地砖编曲器、花卉杂交计算与沙盘等）
+    ├── content/docs/             # 中英文双语文档、百科与工具入口页（英文位于 en/）
+    ├── data/                     # 结构化双语 JSON 数据与 TypeScript 契约
+    ├── plugins/                  # 自定义 Markdown / 构建校验插件
+    └── styles/                   # tokens.css 设计令牌与 starlight-custom.css
 ```
 
 ## 参与共建与联系 / Contributing & Contact

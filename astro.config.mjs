@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import preact from '@astrojs/preact';
 import { unified } from '@astrojs/markdown-remark';
 import rehypeWikiFootnotes from './src/plugins/rehype-wiki-footnotes.mjs';
 import buildGuard from './src/plugins/astro-build-guard.mjs';
@@ -12,6 +13,7 @@ export default defineConfig({
     }),
   },
   integrations: [
+    preact(),
     buildGuard(),
     starlight({
       title: {
@@ -37,7 +39,11 @@ export default defineConfig({
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/camp-cafe/nalo' },
       ],
-      customCss: ['./src/styles/starlight-custom.css'],
+      customCss: [
+        './src/styles/tokens.css',
+        './src/styles/starlight-custom.css',
+        './src/styles/wiki-theme.css',
+      ],
       components: {
         SiteTitle: './src/components/SiteTitle.astro',
         PageFrame: './src/components/PageFrame.astro',
@@ -48,6 +54,18 @@ export default defineConfig({
       },
       sidebar: [
         {
+          label: '百科与工坊',
+          translations: { en: 'Wiki & Tools' },
+          items: [
+            { label: '百科总目录', translations: { en: 'Encyclopedia Portal' }, slug: 'wiki' },
+            { label: '实用工具工坊', translations: { en: 'Tools Workshop' }, slug: 'tools' },
+            { label: '音乐地砖编曲工坊', translations: { en: 'Music Tile Composer' }, slug: 'tools/music-tiles' },
+            { label: '花卉杂交计算与沙盘', translations: { en: 'Flower Breeding Lab' }, slug: 'tools/flower-breeding' },
+            { label: '生物图鉴筛选器', translations: { en: 'Catch Now' }, slug: 'tools/catch-now' },
+            { label: '露卡树成长规划器', translations: { en: 'Luca Arbor Planner' }, slug: 'tools/luca-arbor' },
+          ],
+        },
+        {
           label: '星海编年史',
           translations: { en: 'Starsea Chronicle' },
           items: [
@@ -57,13 +75,15 @@ export default defineConfig({
               items: [
                 { label: '测试至公测大事记', translations: { en: 'Beta to Launch Timeline' }, slug: 'chronicle/timeline' },
                 { label: '2026 公测开服档案', translations: { en: '2026 Launch Archive' }, slug: 'chronicle/launch-notes' },
+                { label: '官方公告与热修归档', translations: { en: 'Official Patches & Fixes' }, slug: 'chronicle/launch-patches' },
               ],
             },
             {
               label: '现实同步节日录',
               translations: { en: 'Real-Time Festivals' },
-              collapsed: true,
-              items: [],
+              items: [
+                { label: '沐雪季与冬日节庆档案', translations: { en: 'Season of Snowfall & Winter Festivals' }, slug: 'chronicle/festivals-snowfall' },
+              ],
             },
             {
               label: '幕后访谈与考据',
@@ -160,6 +180,7 @@ export default defineConfig({
             { label: '03 · 街市偶遇与社交破冰', translations: { en: '03 · Bazaar Encounters & Icebreakers' }, slug: 'stories/icebreaker' },
             { label: '04 · 整活、梗文化与边界测试', translations: { en: '04 · Shenanigans & AI Boundaries' }, slug: 'stories/shenanigans' },
             { label: '05 · 星海回响与真实争议', translations: { en: '05 · Echoes & Community Debates' }, slug: 'stories/echoes' },
+            { label: '06 · 公测满月与沐雪季手账', translations: { en: '06 · Launch Month & Snowfall Memories' }, slug: 'stories/snowfall-memories' },
           ],
         },
         {
@@ -179,6 +200,11 @@ export default defineConfig({
               translations: { en: 'Planet Ecology & Building' },
               items: [
                 { label: '星球生态与核心玩法', translations: { en: 'Planet Ecology & Core Loops' }, slug: 'archive/planet-life' },
+                { label: '万象馆生物与刷新机制总览', translations: { en: 'Omnidex Creatures & Spawn Mechanics' }, slug: 'archive/creatures-overview' },
+                { label: '小栖地百科与装饰等级', translations: { en: 'Vignettes & Decorating Skill' }, slug: 'archive/vignettes' },
+                { label: '音乐地砖图鉴与摆砖原理', translations: { en: 'Music Tiles Guide & Physics' }, slug: 'archive/music-tiles' },
+                { label: '魔发小铺与染发机制指南', translations: { en: 'Spellbound Salon & Hair Dye' }, slug: 'archive/hair-dye' },
+                { label: '商店与货币图鉴', translations: { en: 'Shops & Currencies' }, slug: 'archive/shops-and-currencies' },
               ],
             },
             {

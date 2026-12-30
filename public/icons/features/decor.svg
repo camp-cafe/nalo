@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sofa-grad" x1="12" y1="24" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#FFA94D"/>
+    </linearGradient>
+  </defs>
+  <!-- Sofa back -->
+  <path d="M15 24C15 19.5 18.5 16 23 16H41C45.5 16 49 19.5 49 24V34H15V24Z" fill="#FFD56B" stroke="#5A3E36" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cushion -->
+  <rect x="17" y="31" width="30" height="12" rx="4" fill="url(#sofa-grad)" stroke="#5A3E36" stroke-width="2.8"/>
+  <!-- Armrests -->
+  <rect x="10" y="28" width="8" height="18" rx="4" fill="#FF9E9E" stroke="#5A3E36" stroke-width="3"/>
+  <rect x="46" y="28" width="8" height="18" rx="4" fill="#FF9E9E" stroke="#5A3E36" stroke-width="3"/>
+  <!-- Wooden legs -->
+  <path d="M16 46V51M48 46V51" stroke="#5A3E36" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Cute star pillow -->
+  <path d="M26 22L27.5 25L30.8 25.5L28.4 27.8L29 31L26 29.4L23 31L23.6 27.8L21.2 25.5L24.5 25L26 22Z" fill="#FFFDF7" stroke="#5A3E36" stroke-width="2" stroke-linejoin="round"/>
+</svg>

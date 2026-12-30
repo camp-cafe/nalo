@@ -1,65 +1,233 @@
 ---
 title: 野咖啡 · 星布谷地志
-description: 以星空街市野咖啡馆为起点，记录《星布谷地》的星海编年、友邻人物志与风物手账。
+description: 以星空街市野咖啡馆为起点，记录《星布谷地》的友邻档案、图鉴数据、版本编年与实用工具。
 template: splash
-hero:
-  tagline: 从吧台的一杯热饮开始，记下这片星海的岁月。以店主娜洛的记忆为引，记录测试至公测版本变迁、动物友邻与生活手账。
-  image:
-    file: ../../assets/cafe-logo.svg
-  actions:
-    - text: 翻阅星海编年
-      link: /chronicle/timeline/
-      icon: right-arrow
-      variant: primary
-    - text: 关于这部志书
-      link: /preface/about/
-      icon: external
-      variant: minimal
 ---
 
-import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import CategoryPortal from '../../components/wiki/CategoryPortal.astro';
+import WikiSectionBox from '../../components/wiki/WikiSectionBox.astro';
+import ResetCountdown from '../../components/wiki/ResetCountdown.tsx';
+import Navbox from '../../components/wiki/Navbox.astro';
+import '../../components/wiki/wiki-portal.css';
+import eventsData from '../../data/events.json';
+import flowersData from '../../data/flowers.json';
+import vignettesData from '../../data/vignettes.json';
+import musicTilesData from '../../data/music-tiles.json';
+import neighborsData from '../../data/neighbors.json';
 
-## 馆藏卷目导引
+<div class="nc-home-wiki nc-wiki-wide not-content">
+  <section class="nc-wiki-intro" style="margin-top: 0;">
+    <img src="/cafe.svg" alt="" width="44" height="44" style="flex-shrink: 0;" />
+    <div style="flex: 1 1 auto; min-width: 0;">
+      <strong style="font-size: 1.2rem; display: block;">野咖啡 · 星布谷地志</strong>
+      <p style="margin: 0.2rem 0 0;">非官方《星布谷地》（Petit Planet）中英双语资料站，整理友邻档案、图鉴数据、版本编年、旅人故事与网页小工具。</p>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+      <a class="nc-wbox-more" href="/wiki/" style="padding: 0.45rem 0.9rem; border-radius: 999px; background: var(--wk-h2-bg); color: var(--wk-h2-fg); text-decoration: none; font-weight: 700;">进入百科目录</a>
+      <a class="nc-wbox-more" href="/tools/" style="padding: 0.45rem 0.9rem; border-radius: 999px; border: 1px solid var(--nc-border-strong); color: var(--nc-text); text-decoration: none; font-weight: 600;">实用工具工坊</a>
+    </div>
+  </section>
 
-<CardGrid stagger>
-  <Card title="卷一 · 星海编年史" icon="document">
-    收录自 2025 年宜居测试、星旅测试、连接测试至 2026 年 12 月全球公测的版本大事记、开服档案与幕后访谈。
-    <LinkCard title="进入编年史卷" href="/chronicle/timeline/" />
-  </Card>
+  <section class="nc-stats-ribbon" aria-label="站内收录概况">
+    <a class="nc-stat-cell" href="/tools/flower-breeding/">
+      <strong>{flowersData.totalSpecies} 种 · {flowersData.totalColors} 色</strong>
+      <span>花卉与杂交配方</span>
+    </a>
+    <a class="nc-stat-cell" href="/archive/creatures-overview/">
+      <strong>317+ 种</strong>
+      <span>鱼类 / 昆虫 / 赶海</span>
+    </a>
+    <a class="nc-stat-cell" href="/archive/farming-and-cooking/">
+      <strong>153 道</strong>
+      <span>料理食谱</span>
+    </a>
+    <a class="nc-stat-cell" href="/archive/vignettes/">
+      <strong>{vignettesData.totalCount} 座</strong>
+      <span>小栖地（{vignettesData.totalFootprints.toLocaleString()} 足迹）</span>
+    </a>
+    <a class="nc-stat-cell" href="/tools/music-tiles/">
+      <strong>{musicTilesData.tiles.length} 种</strong>
+      <span>音乐地砖</span>
+    </a>
+    <a class="nc-stat-cell" href="/neighbors/villagers/">
+      <strong>12 位 · {neighborsData.neighbors.length} 档</strong>
+      <span>动物友邻与 NPC</span>
+    </a>
+  </section>
 
-  <Card title="卷二 · 街市人物志" icon="star">
-    收录跨测保留记忆的野咖啡店主娜洛、中枢与街市伙伴、星球基地常驻伙伴，以及四大星系全部 12 位动物友邻档案。
-    <LinkCard title="进入人物志卷" href="/neighbors/nalo/" />
-  </Card>
+  <div class="nc-wiki-dashboard">
+    <div class="nc-wiki-col-main">
+      <ResetCountdown
+        client:load
+        locale="zh-CN"
+        servers={eventsData.servers}
+        events={eventsData.events}
+        updatedAt={eventsData.updatedAt}
+      />
 
-  <Card title="卷三 · 旅人故事集" icon="pencil">
-    记录来自各大星球旅人的真实经历：深夜吧台树洞、街市偶遇破冰、整活玩法与社区回响。
-    <LinkCard title="阅读故事集" href="/stories/preface/" />
-  </Card>
+      <WikiSectionBox
+        title="常用图鉴与系统导航"
+        icon="/icons/general/explore.svg"
+        tone="accent"
+        moreLabel="完整目录"
+        moreHref="/wiki/"
+        groups={[
+          {
+            label: '友邻与街市',
+            links: [
+              { text: '娜洛（野咖啡）', href: '/neighbors/nalo/' },
+              { text: '星空街市常驻伙伴', href: '/neighbors/plaza-ai/' },
+              { text: '动物友邻图鉴', href: '/neighbors/villagers/' },
+              { text: '好感与送礼指南', href: '/neighbors/villager-profiles/' },
+            ],
+          },
+          {
+            label: '图鉴与生活',
+            links: [
+              { text: '万象馆生物总览', href: '/archive/creatures-overview/' },
+              { text: '农作杂交与料理', href: '/archive/farming-and-cooking/' },
+              { text: '野咖啡菜单与店规', href: '/archive/cafe-menu/' },
+              { text: '小栖地图鉴', href: '/archive/vignettes/' },
+              { text: '音乐地砖图鉴', href: '/archive/music-tiles/' },
+              { text: '魔发小铺与染发', href: '/archive/hair-dye/' },
+              { text: '商店与货币图鉴', href: '/archive/shops-and-currencies/' },
+            ],
+          },
+          {
+            label: '星海与编年',
+            links: [
+              { text: '星球生态与核心玩法', href: '/archive/planet-life/' },
+              { text: '星海航行与星屿', href: '/archive/starsea-voyages/' },
+              { text: '测试至公测大事记', href: '/chronicle/timeline/' },
+              { text: '沐雪季与冬日节庆', href: '/chronicle/festivals-snowfall/' },
+              { text: '官方公告与热修', href: '/chronicle/launch-patches/' },
+              { text: '旅人故事集', href: '/stories/preface/' },
+              { text: '公测满月手账', href: '/stories/snowfall-memories/' },
+            ],
+          },
+        ]}
+      />
+    </div>
 
-  <Card title="卷四 · 风物与生活手账" icon="open-book">
-    野咖啡招牌饮品（火山灰翼、和煦花果茶）、露卡树杂交生态、料理图鉴与星海航行玩法考据。
-    <LinkCard title="翻阅风物手账" href="/archive/cafe-menu/" />
-  </Card>
-</CardGrid>
+    <div class="nc-wiki-col-side">
+      <WikiSectionBox
+        title="实用小工具"
+        icon="/icons/general/settings.svg"
+        tone="leaf"
+        moreLabel="全部工具"
+        moreHref="/tools/"
+      >
+        <div class="nc-tool-quick-list">
+          <CategoryPortal
+            variant="tiles"
+            columns={2}
+            items={[
+              {
+                icon: '/game-assets/items/music-tile-do.png',
+                title: '音乐地砖编曲工坊',
+                description: '8 音试听、双列双音、PNG 蓝图与碎钱清单。',
+                href: '/tools/music-tiles/',
+                badge: '可用',
+                status: 'live',
+              },
+              {
+                icon: '/icons/features/farming.svg',
+                title: '花卉杂交与花田沙盘',
+                description: '14 种 93 色配方路线、正交摆阵与耐久记录。',
+                href: '/tools/flower-breeding/',
+                badge: '可用',
+                status: 'live',
+              },
+              {
+                icon: '/icons/features/fishing.svg',
+                title: '生物图鉴筛选器',
+                description: '按地区/天气/时段/季节筛选与收集打卡。',
+                href: '/tools/catch-now/',
+                badge: '新上线',
+                status: 'live',
+              },
+              {
+                icon: '/icons/features/luka-tree.svg',
+                title: '露卡树成长规划器',
+                description: 'Lv.1–40 地块、友邻上限与节点规划。',
+                href: '/tools/luca-arbor/',
+                badge: '新上线',
+                status: 'live',
+              },
+            ]}
+          />
+        </div>
+      </WikiSectionBox>
 
-## 为什么以“娜洛”为切入点？
+      <WikiSectionBox
+        title="当期聚焦友邻"
+        icon="/icons/features/neighbors.svg"
+        moreLabel="全部"
+        moreHref="/neighbors/villagers/"
+      >
+        <div class="nc-focus-grid">
+          <a class="nc-focus-card" href="/neighbors/nalo/">
+            <img class="nc-avatar-sm" src="/game-assets/npcs/nalo.png" alt="娜洛" width="32" height="32" loading="lazy" />
+            <div><strong>娜洛</strong><span>野咖啡店主</span></div>
+          </a>
+          <a class="nc-focus-card" href="/neighbors/heyu/">
+            <img class="nc-avatar-sm" src="/game-assets/neighbors/heyu.png" alt="鹤玉" width="32" height="32" loading="lazy" />
+            <div><strong>鹤玉</strong><span>沐雪季 · 温泉馆</span></div>
+          </a>
+          <a class="nc-focus-card" href="/neighbors/medowlyn/">
+            <img class="nc-avatar-sm" src="/game-assets/neighbors/medowlyn.png" alt="绵朵莉" width="32" height="32" loading="lazy" />
+            <div><strong>绵朵莉</strong><span>沐雪季 · 玩偶设计</span></div>
+          </a>
+          <a class="nc-focus-card" href="/neighbors/rebella/">
+            <img class="nc-avatar-sm" src="/game-assets/neighbors/rebella.png" alt="热贝尔" width="32" height="32" loading="lazy" />
+            <div><strong>热贝尔</strong><span>沐雪季 · 宝石小匠</span></div>
+          </a>
+          <a class="nc-focus-card" href="/neighbors/yunguo/">
+            <img class="nc-avatar-sm" src="/game-assets/neighbors/yunguo.png" alt="云果" width="32" height="32" loading="lazy" />
+            <div><strong>云果</strong><span>禾夏 · 种植家</span></div>
+          </a>
+          <a class="nc-focus-card" href="/neighbors/tika/">
+            <img class="nc-avatar-sm" src="/game-assets/neighbors/tika.png" alt="缇卡" width="32" height="32" loading="lazy" />
+            <div><strong>缇卡</strong><span>塔法 · 农学生</span></div>
+          </a>
+        </div>
+      </WikiSectionBox>
 
-> **娜洛 · 野咖啡店主**  
-> （翻开吧台角落那本微黄的手账本，轻轻放下一杯热茶）  
-> “新来的旅人吗？不用急着赶路。先坐下来喝一口热饮吧——以前客人们留下的故事和星海传闻，我都好好记在这本志里了。”
+      <WikiSectionBox
+        title="关于野咖啡"
+        icon="/icons/features/cafe.svg"
+      >
+        <p style="margin: 0; font-size: 0.875rem; line-height: 1.65;">
+          在星空街市的东南角，娜洛每天替来往的种星人温着热饮、记下旅途故事。这座小站由玩家一起慢慢填满——收录友邻档案、图鉴工具与版本变迁，也留下一张欢迎你补充见闻与勘误的空椅子。<a href="/preface/about/">关于我们</a> · <a href="/preface/editorial-guide/">编纂凡例与投稿</a>
+        </p>
+      </WikiSectionBox>
+    </div>
+  </div>
 
-在《星布谷地》的星空街市中，野咖啡馆店主娜洛是极具代表性的人物。她每日在吧台倾听来自不同星球旅人的叙述。“记住并转述”，正是这部游戏志编纂的初衷。
-
-<CardGrid>
-  <LinkCard
-    title="动物友邻好感与送礼指南"
-    description="快速查询 12 位动物友邻的喜好礼物、厌恶物品与专属星海能力。"
-    href="/neighbors/villager-profiles/"
+  <Navbox
+    title="野咖啡 · 全站快速索引"
+    groups={[
+      {
+        label: '百科与工坊',
+        links: [
+          { text: '百科总目录', href: '/wiki/' },
+          { text: '实用工具工坊', href: '/tools/' },
+          { text: '音乐地砖编曲工坊', href: '/tools/music-tiles/' },
+          { text: '花卉杂交与沙盘', href: '/tools/flower-breeding/' },
+        ],
+      },
+      {
+        label: '核心档案',
+        links: [
+          { text: '编年史', href: '/chronicle/timeline/' },
+          { text: '沐雪季与节日', href: '/chronicle/festivals-snowfall/' },
+          { text: '动物友邻', href: '/neighbors/villagers/' },
+          { text: '生物总览', href: '/archive/creatures-overview/' },
+          { text: '小栖地图鉴', href: '/archive/vignettes/' },
+          { text: '魔发小铺', href: '/archive/hair-dye/' },
+          { text: '旅人故事集', href: '/stories/preface/' },
+        ],
+      },
+    ]}
   />
-  <LinkCard
-    title="编纂凡例与引用规范"
-    description="了解野咖啡档案馆的资料来源分类、版本标记与投稿说明。"
-    href="/preface/editorial-guide/"
-  />
-</CardGrid>
+</div>

@@ -1,0 +1,211 @@
+---
+title: 实用工具工坊
+description: 野咖啡 · 星布谷地志交互工具总览：已上线的音乐地砖排谱器与花卉杂交计算器，以及规划中的图鉴与规划工具路线图。
+---
+
+import '../../../components/wiki/wiki-portal.css';
+import CategoryPortal from '../../../components/wiki/CategoryPortal.astro';
+import Navbox from '../../../components/wiki/Navbox.astro';
+import WikiSectionBox from '../../../components/wiki/WikiSectionBox.astro';
+
+<div class="nc-wiki-wide not-content">
+  <div class="nc-wiki-intro">
+    <div class="nc-wiki-intro-main">
+      <span class="nc-wiki-intro-icon" aria-hidden="true">
+        <img src="/icons/general/settings.svg" alt="" width="24" height="24" loading="eager" />
+      </span>
+      <p class="nc-wiki-intro-text">
+        所有交互工具均直连百科数据，支持手机触控、键盘操作与深浅色主题切换。
+      </p>
+    </div>
+    <div class="nc-wiki-intro-meta">
+      <a class="nc-wiki-chip-link" href="/wiki/">返回百科门户</a>
+      <a class="nc-wiki-chip-link" href="/preface/roadmap/">扩展路线</a>
+    </div>
+  </div>
+
+  <nav class="nc-stats-ribbon" aria-label="工具工坊概览">
+    <a class="nc-stat-cell" href="/tools/music-tiles/">
+      <span class="nc-stat-value">2 款</span>
+      <span class="nc-stat-label">已上线工具</span>
+      <span class="nc-stat-sub">排谱 / 杂交</span>
+    </a>
+    <a class="nc-stat-cell" href="/preface/roadmap/">
+      <span class="nc-stat-value">6 款</span>
+      <span class="nc-stat-label">规划中工具</span>
+      <span class="nc-stat-sub">持续迭代</span>
+    </a>
+    <a class="nc-stat-cell" href="/archive/music-tiles/">
+      <span class="nc-stat-value">8 种</span>
+      <span class="nc-stat-label">音乐地砖</span>
+      <span class="nc-stat-sub">碎钱售价已核</span>
+    </a>
+    <a class="nc-stat-cell" href="/tools/flower-breeding/">
+      <span class="nc-stat-value">14 / 93</span>
+      <span class="nc-stat-label">花卉物种/色号</span>
+      <span class="nc-stat-sub">反查路径直连</span>
+    </a>
+    <a class="nc-stat-cell" href="/archive/creatures-overview/">
+      <span class="nc-stat-value">317+ 种</span>
+      <span class="nc-stat-label">生物底库</span>
+      <span class="nc-stat-sub">支持后续速查</span>
+    </a>
+    <a class="nc-stat-cell" href="/archive/vignettes/">
+      <span class="nc-stat-value">38 座</span>
+      <span class="nc-stat-label">小栖地底库</span>
+      <span class="nc-stat-sub">11,500 足迹</span>
+    </a>
+  </nav>
+
+  <WikiSectionBox
+    title="已上线工具"
+    icon="/icons/general/star.svg"
+    count="可直接使用"
+    tone="leaf"
+  >
+    <CategoryPortal
+      variant="compact"
+      columns={2}
+      items={[
+        {
+          icon: '/game-assets/items/music-tile-do.png',
+          title: '音乐地砖排谱器',
+          description: '可视化铺设八音地砖序列，支持步行（5.195 格/秒）与奔跑（7.407 格/秒）节奏换算、双排声部实时试听与 2× PNG 蓝图导出。',
+          href: '/tools/music-tiles/',
+          badge: '已上线',
+          count: '8 音 C4–C5',
+          status: 'live',
+        },
+        {
+          icon: '/icons/features/farming.svg',
+          title: '花卉杂交计算器',
+          description: '选择花种与目标花色，反查杂交路径与前置层级，附社区参考模型模拟、耐久与浇水说明及染发色系。',
+          href: '/tools/flower-breeding/',
+          badge: '已上线',
+          count: '14 种 · 93 色',
+          status: 'live',
+        },
+        {
+          icon: '/icons/features/fishing.svg',
+          title: '生物图鉴筛选器',
+          description: '收录沐雪季 H84 全 48 种与雨雪限定生物，支持地区、天气、时段、季节筛选与收集打卡。',
+          href: '/tools/catch-now/',
+          badge: '已上线',
+          count: '70 种已核验',
+          status: 'live',
+        },
+        {
+          icon: '/icons/features/luka-tree.svg',
+          title: '露卡树成长规划器',
+          description: '拖动当前与目标等级，查看地块上限（35→90）、友邻名额（6→10）、果实空位与关键解锁节点。',
+          href: '/tools/luca-arbor/',
+          badge: '已上线',
+          count: 'Lv.1–40',
+          status: 'live',
+        },
+      ]}
+    />
+  </WikiSectionBox>
+
+  <WikiSectionBox
+    title="规划中工具路线图"
+    icon="/icons/general/explore.svg"
+    count="4 项"
+    moreHref="/preface/roadmap/"
+    moreLabel="路线详述"
+    tone="default"
+  >
+    <div class="nc-roadmap-grid">
+      <a class="nc-roadmap-item" href="/archive/farming-and-cooking/">
+        <span class="nc-tool-tile-icon" aria-hidden="true">
+          <img src="/icons/features/cafe.svg" alt="" width="22" height="22" loading="lazy" />
+        </span>
+        <span class="nc-roadmap-body">
+          <span class="nc-roadmap-head">
+            <span class="nc-roadmap-title">食谱反查器</span>
+            <span class="nc-roadmap-status">规划中</span>
+          </span>
+          <p class="nc-roadmap-desc">勾选背包已有食材，匹配可制作料理并按碎钱收益、增益或友邻喜好排序。</p>
+        </span>
+      </a>
+
+      <a class="nc-roadmap-item" href="/neighbors/villager-profiles/">
+        <span class="nc-tool-tile-icon" aria-hidden="true">
+          <img src="/icons/general/heart.svg" alt="" width="22" height="22" loading="lazy" />
+        </span>
+        <span class="nc-roadmap-body">
+          <span class="nc-roadmap-head">
+            <span class="nc-roadmap-title">好感送礼与建房规划</span>
+            <span class="nc-roadmap-status">规划中</span>
+          </span>
+          <p class="nc-roadmap-desc">集中记录 12 位动物友邻好感度、每日赠礼偏好与专属小屋解锁进度。</p>
+        </span>
+      </a>
+
+      <a class="nc-roadmap-item" href="/archive/vignettes/">
+        <span class="nc-tool-tile-icon" aria-hidden="true">
+          <img src="/icons/features/decor.svg" alt="" width="22" height="22" loading="lazy" />
+        </span>
+        <span class="nc-roadmap-body">
+          <span class="nc-roadmap-head">
+            <span class="nc-roadmap-title">小栖地格子检查器</span>
+            <span class="nc-roadmap-status">规划中</span>
+          </span>
+          <p class="nc-roadmap-desc">对照 38 座星级小栖地占地尺寸与摆放规则，提前校验摆件组合与足迹奖励。</p>
+        </span>
+      </a>
+
+      <a class="nc-roadmap-item" href="/archive/hair-dye/">
+        <span class="nc-tool-tile-icon" aria-hidden="true">
+          <img src="/icons/features/wardrobe.svg" alt="" width="22" height="22" loading="lazy" />
+        </span>
+        <span class="nc-roadmap-body">
+          <span class="nc-roadmap-head">
+            <span class="nc-roadmap-title">染发调色模拟器</span>
+            <span class="nc-roadmap-status">规划中</span>
+          </span>
+          <p class="nc-roadmap-desc">按鲜花染料色系预览发色搭配，反查目标花色与采摘花朵数量。</p>
+        </span>
+      </a>
+
+    </div>
+  </WikiSectionBox>
+
+  <div class="nc-wiki-note">
+    <svg class="nc-wiki-note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="10" />
+      <path d="M12 16v-4" />
+      <path d="M12 8h.01" />
+    </svg>
+    <span>
+      说明：规划中工具目前直链至对应的百科档案页，方便先行查阅已核验的静态数据。数据核验规则与投稿方式见 <a href="/preface/editorial-guide/">编纂凡例与资料引用规范</a>，后续排期见 <a href="/preface/roadmap/">后续内容扩展架构</a>。
+    </span>
+  </div>
+
+  <Navbox
+    title="工具与相关图鉴快速导航"
+    groups={[
+      {
+        label: '交互工具',
+        links: [
+          { text: '工具工坊总览', href: '/tools/' },
+          { text: '音乐地砖排谱器', href: '/tools/music-tiles/', badge: '已上线' },
+          { text: '花卉杂交计算器', href: '/tools/flower-breeding/', badge: '已上线' },
+          { text: '生物图鉴筛选器', href: '/tools/catch-now/', badge: '已上线' },
+          { text: '露卡树成长规划器', href: '/tools/luca-arbor/', badge: '已上线' },
+        ],
+      },
+      {
+        label: '配套词条',
+        links: [
+          { text: '音乐地砖图鉴', href: '/archive/music-tiles/' },
+          { text: '小栖地图鉴', href: '/archive/vignettes/' },
+          { text: '魔发小铺与染发', href: '/archive/hair-dye/' },
+          { text: '万象馆生物总览', href: '/archive/creatures-overview/' },
+          { text: '农作杂交与料理', href: '/archive/farming-and-cooking/' },
+          { text: '百科总览', href: '/wiki/' },
+        ],
+      },
+    ]}
+  />
+</div>

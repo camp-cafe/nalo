@@ -51,6 +51,9 @@ In the official launch release, the maximum farm plot cap is expanded to **90 pl
 > **Key Rule**: Mutated crops **lose their mutation form once harvested** (this also applies to multi-harvest crops). To adjust field layouts, always use a shovel to **transplant the whole plant** intact. "Quality Fertilizer" unlocked at Farming Lv.3 boosts mutation odds.
 
 ### 2. Flower Crossbreeding Basics & 18 Native Recipes
+:::tip[Interactive Tool & Full 14-Species Expansion]
+The list below keeps the original 6 native starter flowers for quick reading. To explore all **14 species / 93 colors / 51 recipes** (including Starsea Islet flowers and Snowfall Winter Adonis), test layouts on a garden grid, track harvest durability, or compare community models, open the **[Flower Breeding Lab & Plot Planner](/en/tools/flower-breeding/)**. For flower hair dyeing, see **[Spellbound Salon & Hair Dye](/en/archive/hair-dye/)**.
+:::
 Flower hybridization also follows the core principles of **same flower genus, adjacent parents (within 8 neighboring tiles including diagonals), open adjacent space, and regular watering (visitor watering increases chances)**. A maximum of **10 new hybrid blooms** can spawn across your planet daily[^gamenavi-farm]:
 - **Harvest Durability (TBD)**: Uncommon tier yields 7 harvests, Rare tier 6 harvests, Stellar tier 5 harvests before reverting to standard base colors.
 - **Hexia Flower Recipes**:

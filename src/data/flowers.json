@@ -1,0 +1,1739 @@
+{
+  "updatedAt": "2026-12-30",
+  "totalSpecies": 14,
+  "totalColors": 93,
+  "rules": {
+    "dailyCapNote": {
+      "zh": "社区普遍反馈星球每日新出花存在品质名额上限（非官方公开公式）。常见工作模型假设白 10（暂估，有反例）、蓝 10、紫 8、金 6；另有攻略简写为每日新出约 10 株异色苗。",
+      "en": "Community reports indicate a planet-wide daily spawn cap by quality tier (not officially disclosed). Working models commonly use Common 10 (provisional, counterexamples noted), Uncommon 10, Rare 8, and Stellar 6; some guides summarize this as roughly 10 new hybrids per day."
+    },
+    "adjacencyNote": {
+      "zh": "相邻判定在社区存在分歧：petitplanetbreeding.com 仅将上下左右（正交 4 格）视为确认规则，斜角视为未证实弱信号；而 GameNavi 与社区排阵模型（SuiNa233）允许 8 邻域（含斜角）配对，并优先向正交空位落苗、其次四角与外围一圈。",
+      "en": "Adjacency rules are disputed across community guides: petitplanetbreeding.com treats only 4-way orthogonal pairs as confirmed and diagonal-only pairs as unconfirmed weak signals, whereas GameNavi and community layout models (SuiNa233) allow 8-way adjacency (including diagonals) with offspring sprouting preferentially orthogonally, then diagonally, then in the outer ring."
+    },
+    "wateringNote": {
+      "zh": "需同种花卉相邻并每日浇水，新芽在服务器时间每日 06:00 重置后长出（亚服 UTC+8 / 欧服 UTC+1 / 美服 UTC-5）。水壶单次可浇 6 格，料理增益后可浇 12 格；本人加友邻/好友每日最多可浇 4 次以提高出苗率。",
+      "en": "Plant two flowers of the same species adjacent to each other and water daily; new sprouts appear after the 06:00 server-time daily reset (Asia UTC+8 / EU UTC+1 / NA UTC-5). A watering can covers 6 tiles (12 with a dish buff). Up to 4 waterings per day (you plus friends or neighbors) raise breeding odds."
+    },
+    "durabilityNote": {
+      "zh": "反复采摘异色花朵会使其褪色回同种基础花色，且游戏内无剩余次数提示。多个社区攻略（GameNavi、Petit Planet Guide、LuckyWee、Petit Planet Calc）记录一阶蓝约 7 次、二阶紫约 6 次、三阶金约 5 次（基础白无限）。另请注意：askpetitplanet.com 记载客户端稀有度字段为 30/3/2/1（与染发用量数值一致，尚未实机确认为采摘上限），存在来源分歧，建议稀缺亲本始终保留不采摘的备份。",
+      "en": "Repeatedly picking a hybrid plant reverts it to a common color of the same species, with no in-game remaining-picks counter. Multiple guides (GameNavi, Petit Planet Guide, LuckyWee, Petit Planet Calc) report ~7 picks for Uncommon, ~6 for Rare, and ~5 for Stellar (Common does not revert). Note a discrepancy: askpetitplanet.com cites 30/3/2/1 client tier values, which match hair-dye bloom costs and are unconfirmed as harvest limits. Always keep unpicked spares of rare parents."
+    },
+    "hairDyeNote": {
+      "zh": "在集市妮缪（Nimue）或家园法阵染发时，单色需凑满 30 点染色灵感（双色需 30+30）：基础白 1 点（30 朵）、一阶蓝 10 点（3 朵）、二阶紫 15 点（2 朵）、三阶金 30 点（1 朵）。部分花卉染发色系与其花名不同（如粉紫罗兰染紫色系）。三阶金花另可按 10:1 向妮缪兑换魔力泡泡（每周限 2 个）。",
+      "en": "Hair dyeing at Nimue's Spellbound Salon (or the home Spellstream Floral Frame) uses a 30-point Dye Inspiration pool per color (30+30 for two-tone blends): Common = 1 pt (30 blooms), Uncommon = 10 pts (3 blooms), Rare = 15 pts (2 blooms), Stellar = 30 pts (1 bloom). Some flowers dye a different family than their name (e.g., Pink Stock dyes purple). Stellar blooms can also trade 10:1 for Spellbubbles (2 per week)."
+    }
+  },
+  "communityModels": [
+    {
+      "id": "m1",
+      "name": {
+        "zh": "M1 保守模型（非官方）",
+        "en": "M1 Conservative (Non-Official)"
+      },
+      "shortDesc": {
+        "zh": "从所有可用同种邻花中等概率选 1 株；失败或抽到同色邻居均锁定双方。参数来自 SuiNa233 / kazari-qwp 社区统计拟合，白品质上限 10 为暂估值。",
+        "en": "Selects 1 available same-species neighbor uniformly; failure or same-color draws lock both flowers. Community-fitted estimate from SuiNa233 / kazari-qwp (not official); Common cap 10 is provisional."
+      },
+      "pTarget": 0.604,
+      "qNew": 0.2971,
+      "lockOnFail": "both",
+      "validNeighborsOnly": false,
+      "defaultCaps": {
+        "common": 10,
+        "uncommon": 10,
+        "rare": 8,
+        "stellar": 6
+      },
+      "evidence": "single_source"
+    },
+    {
+      "id": "m3",
+      "name": {
+        "zh": "M3 后验模型（非官方）",
+        "en": "M3 Posterior (Non-Official)"
+      },
+      "shortDesc": {
+        "zh": "从所有可用同种邻花中等概率选 1 株；失败或抽到同色邻居仅锁定发起者，真正出苗才锁双方。统计后验较看好但尚未获官方证实，对样本密度敏感。",
+        "en": "Selects 1 available same-species neighbor uniformly; failure or same-color draws lock only the initiator, locking both only on a sprout. Favored in community posterior fits but unconfirmed and sensitive to sample density."
+      },
+      "pTarget": 0.406,
+      "qNew": 0.2971,
+      "lockOnFail": "initiator",
+      "validNeighborsOnly": false,
+      "defaultCaps": {
+        "common": 10,
+        "uncommon": 10,
+        "rare": 8,
+        "stellar": 6
+      },
+      "evidence": "single_source"
+    },
+    {
+      "id": "m0",
+      "name": {
+        "zh": "M0 仅有效邻居参考（非官方）",
+        "en": "M0 Valid Neighbors Only (Non-Official)"
+      },
+      "shortDesc": {
+        "zh": "简化参考模型：仅从配方合格的邻花中抽选 1 株，忽略同色无效遭遇；失败锁双方。用于与其他模型对比，非官方公式。",
+        "en": "Simplified reference model: selects 1 neighbor only from valid recipe partners, ignoring same-color draws; failure locks both. Used for cross-model stress-testing only; not an official formula."
+      },
+      "pTarget": 0.466,
+      "qNew": 0.2971,
+      "lockOnFail": "both",
+      "validNeighborsOnly": true,
+      "defaultCaps": {
+        "common": 10,
+        "uncommon": 10,
+        "rare": 8,
+        "stellar": 6
+      },
+      "evidence": "single_source"
+    }
+  ],
+  "species": [
+    {
+      "id": "lily",
+      "name": { "zh": "百合", "en": "Lily" },
+      "origin": "hexia",
+      "originLabel": { "zh": "禾夏原生 · 格连商店", "en": "Hexia Native · Glenn's Goods" },
+      "colors": [
+        {
+          "id": "lily_white",
+          "speciesId": "lily",
+          "name": { "zh": "白百合", "en": "White Lily" },
+          "colorLabel": { "zh": "白色", "en": "White" },
+          "hex": "#F5F3EE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "白色", "en": "White" }
+        },
+        {
+          "id": "lily_yellow",
+          "speciesId": "lily",
+          "name": { "zh": "黄百合", "en": "Yellow Lily" },
+          "colorLabel": { "zh": "黄色", "en": "Yellow" },
+          "hex": "#F2D24B",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "lily_teal",
+          "speciesId": "lily",
+          "name": { "zh": "青百合", "en": "Teal Lily" },
+          "colorLabel": { "zh": "青色", "en": "Teal" },
+          "hex": "#3FA7A3",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "青色", "en": "Teal" }
+        },
+        {
+          "id": "lily_golden_yellow",
+          "speciesId": "lily",
+          "name": { "zh": "灿黄百合", "en": "Golden Yellow Lily" },
+          "colorLabel": { "zh": "灿黄色", "en": "Golden Yellow" },
+          "hex": "#E6B82E",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "lily_mauve",
+          "speciesId": "lily",
+          "name": { "zh": "紫霞百合", "en": "Mauve Lily" },
+          "colorLabel": { "zh": "紫霞色", "en": "Mauve" },
+          "hex": "#A675A8",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "紫色", "en": "Purple" }
+        },
+        {
+          "id": "lily_black_velvet",
+          "speciesId": "lily",
+          "name": { "zh": "黑绒百合", "en": "Black Velvet Lily" },
+          "colorLabel": { "zh": "黑绒色", "en": "Black Velvet" },
+          "hex": "#3B2430",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "红色 / 黑色", "en": "Red / Black" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "lily_golden_yellow_r1",
+          "speciesId": "lily",
+          "parentA": "lily_white",
+          "parentB": "lily_yellow",
+          "result": "lily_golden_yellow",
+          "evidence": "consensus"
+        },
+        {
+          "id": "lily_mauve_r1",
+          "speciesId": "lily",
+          "parentA": "lily_teal",
+          "parentB": "lily_teal",
+          "result": "lily_mauve",
+          "evidence": "consensus"
+        },
+        {
+          "id": "lily_black_velvet_r1",
+          "speciesId": "lily",
+          "parentA": "lily_mauve",
+          "parentB": "lily_mauve",
+          "result": "lily_black_velvet",
+          "evidence": "consensus"
+        }
+      ]
+    },
+    {
+      "id": "daisy",
+      "name": { "zh": "雏菊", "en": "Daisy" },
+      "origin": "hexia",
+      "originLabel": { "zh": "禾夏原生 · 格连商店", "en": "Hexia Native · Glenn's Goods" },
+      "colors": [
+        {
+          "id": "daisy_white",
+          "speciesId": "daisy",
+          "name": { "zh": "白雏菊", "en": "White Daisy" },
+          "colorLabel": { "zh": "白色", "en": "White" },
+          "hex": "#F5F3EE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "白色", "en": "White" }
+        },
+        {
+          "id": "daisy_yellow",
+          "speciesId": "daisy",
+          "name": { "zh": "黄雏菊", "en": "Yellow Daisy" },
+          "colorLabel": { "zh": "黄色", "en": "Yellow" },
+          "hex": "#F2D24B",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "daisy_teal",
+          "speciesId": "daisy",
+          "name": { "zh": "青雏菊", "en": "Teal Daisy" },
+          "colorLabel": { "zh": "青色", "en": "Teal" },
+          "hex": "#3FA7A3",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "青色", "en": "Teal" }
+        },
+        {
+          "id": "daisy_pastel_pink",
+          "speciesId": "daisy",
+          "name": { "zh": "淡粉雏菊", "en": "Pastel Pink Daisy" },
+          "colorLabel": { "zh": "淡粉色", "en": "Pastel Pink" },
+          "hex": "#F5BFD0",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "粉色", "en": "Pink" }
+        },
+        {
+          "id": "daisy_lime",
+          "speciesId": "daisy",
+          "name": { "zh": "青夏雏菊", "en": "Lime Daisy" },
+          "colorLabel": { "zh": "青夏色", "en": "Lime" },
+          "hex": "#A9D159",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "绿色", "en": "Green" }
+        },
+        {
+          "id": "daisy_violet",
+          "speciesId": "daisy",
+          "name": { "zh": "堇紫雏菊", "en": "Violet Daisy" },
+          "colorLabel": { "zh": "堇紫色", "en": "Violet" },
+          "hex": "#7C5AC4",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "蓝色 / 紫色", "en": "Blue / Purple" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "daisy_pastel_pink_r1",
+          "speciesId": "daisy",
+          "parentA": "daisy_white",
+          "parentB": "daisy_yellow",
+          "result": "daisy_pastel_pink",
+          "evidence": "consensus",
+          "note": {
+            "zh": "测试期曾称「香槟雏菊 / Champagne Daisy」，公测正式名改为淡粉雏菊 / Pastel Pink Daisy。",
+            "en": "Called Champagne Daisy during beta; renamed Pastel Pink Daisy in the launch version."
+          }
+        },
+        {
+          "id": "daisy_lime_r1",
+          "speciesId": "daisy",
+          "parentA": "daisy_teal",
+          "parentB": "daisy_teal",
+          "result": "daisy_lime",
+          "evidence": "consensus"
+        },
+        {
+          "id": "daisy_violet_r1",
+          "speciesId": "daisy",
+          "parentA": "daisy_pastel_pink",
+          "parentB": "daisy_lime",
+          "result": "daisy_violet",
+          "evidence": "consensus"
+        }
+      ]
+    },
+    {
+      "id": "mooncycle_rose",
+      "name": { "zh": "月季", "en": "Mooncycle Rose" },
+      "origin": "hexia",
+      "originLabel": { "zh": "禾夏原生 · 格连商店", "en": "Hexia Native · Glenn's Goods" },
+      "colors": [
+        {
+          "id": "mooncycle_rose_pink",
+          "speciesId": "mooncycle_rose",
+          "name": { "zh": "粉月季", "en": "Pink Mooncycle Rose" },
+          "colorLabel": { "zh": "粉色", "en": "Pink" },
+          "hex": "#EE9EB5",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "粉色", "en": "Pink" }
+        },
+        {
+          "id": "mooncycle_rose_blue",
+          "speciesId": "mooncycle_rose",
+          "name": { "zh": "蓝月季", "en": "Blue Mooncycle Rose" },
+          "colorLabel": { "zh": "蓝色", "en": "Blue" },
+          "hex": "#5B92D6",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "蓝色", "en": "Blue" }
+        },
+        {
+          "id": "mooncycle_rose_teal",
+          "speciesId": "mooncycle_rose",
+          "name": { "zh": "青月季", "en": "Teal Mooncycle Rose" },
+          "colorLabel": { "zh": "青色", "en": "Teal" },
+          "hex": "#3FA7A3",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "青色", "en": "Teal" }
+        },
+        {
+          "id": "mooncycle_rose_mauve",
+          "speciesId": "mooncycle_rose",
+          "name": { "zh": "紫霞月季", "en": "Mauve Mooncycle Rose" },
+          "colorLabel": { "zh": "紫霞色", "en": "Mauve" },
+          "hex": "#A675A8",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "紫色", "en": "Purple" }
+        },
+        {
+          "id": "mooncycle_rose_cream",
+          "speciesId": "mooncycle_rose",
+          "name": { "zh": "奶黄月季", "en": "Cream Mooncycle Rose" },
+          "colorLabel": { "zh": "奶黄色", "en": "Cream" },
+          "hex": "#F3E7B3",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "mooncycle_rose_black_velvet",
+          "speciesId": "mooncycle_rose",
+          "name": { "zh": "黑绒月季", "en": "Black Velvet Mooncycle Rose" },
+          "colorLabel": { "zh": "黑绒色", "en": "Black Velvet" },
+          "hex": "#3B2430",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "红色 / 黑色", "en": "Red / Black" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "mooncycle_rose_mauve_r1",
+          "speciesId": "mooncycle_rose",
+          "parentA": "mooncycle_rose_pink",
+          "parentB": "mooncycle_rose_blue",
+          "result": "mooncycle_rose_mauve",
+          "evidence": "consensus"
+        },
+        {
+          "id": "mooncycle_rose_cream_r1",
+          "speciesId": "mooncycle_rose",
+          "parentA": "mooncycle_rose_teal",
+          "parentB": "mooncycle_rose_teal",
+          "result": "mooncycle_rose_cream",
+          "evidence": "consensus"
+        },
+        {
+          "id": "mooncycle_rose_black_velvet_r1",
+          "speciesId": "mooncycle_rose",
+          "parentA": "mooncycle_rose_mauve",
+          "parentB": "mooncycle_rose_mauve",
+          "result": "mooncycle_rose_black_velvet",
+          "evidence": "consensus"
+        }
+      ]
+    },
+    {
+      "id": "sunflower",
+      "name": { "zh": "向日葵", "en": "Sunflower" },
+      "origin": "taffeh",
+      "originLabel": { "zh": "塔法原生 · 格连商店", "en": "Taffeh Native · Glenn's Goods" },
+      "colors": [
+        {
+          "id": "sunflower_red",
+          "speciesId": "sunflower",
+          "name": { "zh": "红向日葵", "en": "Red Sunflower" },
+          "colorLabel": { "zh": "红色", "en": "Red" },
+          "hex": "#D94F54",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "红色", "en": "Red" }
+        },
+        {
+          "id": "sunflower_yellow",
+          "speciesId": "sunflower",
+          "name": { "zh": "黄向日葵", "en": "Yellow Sunflower" },
+          "colorLabel": { "zh": "黄色", "en": "Yellow" },
+          "hex": "#F2D24B",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "sunflower_green",
+          "speciesId": "sunflower",
+          "name": { "zh": "绿向日葵", "en": "Green Sunflower" },
+          "colorLabel": { "zh": "绿色", "en": "Green" },
+          "hex": "#69B36B",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "绿色", "en": "Green" }
+        },
+        {
+          "id": "sunflower_tangerine",
+          "speciesId": "sunflower",
+          "name": { "zh": "炽橙向日葵", "en": "Tangerine Sunflower" },
+          "colorLabel": { "zh": "炽橙色", "en": "Tangerine" },
+          "hex": "#F27A2E",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "橙色", "en": "Orange" }
+        },
+        {
+          "id": "sunflower_cream",
+          "speciesId": "sunflower",
+          "name": { "zh": "奶黄向日葵", "en": "Cream Sunflower" },
+          "colorLabel": { "zh": "奶黄色", "en": "Cream" },
+          "hex": "#F3E7B3",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "sunflower_pastel_pink",
+          "speciesId": "sunflower",
+          "name": { "zh": "淡粉向日葵", "en": "Pastel Pink Sunflower" },
+          "colorLabel": { "zh": "淡粉色", "en": "Pastel Pink" },
+          "hex": "#F5BFD0",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "白色 / 粉色", "en": "White / Pink" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "sunflower_tangerine_r1",
+          "speciesId": "sunflower",
+          "parentA": "sunflower_red",
+          "parentB": "sunflower_yellow",
+          "result": "sunflower_tangerine",
+          "evidence": "consensus"
+        },
+        {
+          "id": "sunflower_cream_r1",
+          "speciesId": "sunflower",
+          "parentA": "sunflower_green",
+          "parentB": "sunflower_green",
+          "result": "sunflower_cream",
+          "evidence": "consensus"
+        },
+        {
+          "id": "sunflower_pastel_pink_r1",
+          "speciesId": "sunflower",
+          "parentA": "sunflower_tangerine",
+          "parentB": "sunflower_cream",
+          "result": "sunflower_pastel_pink",
+          "evidence": "consensus"
+        }
+      ]
+    },
+    {
+      "id": "king_protea",
+      "name": { "zh": "帝王花", "en": "King Protea" },
+      "origin": "taffeh",
+      "originLabel": { "zh": "塔法原生 · 格连商店", "en": "Taffeh Native · Glenn's Goods" },
+      "colors": [
+        {
+          "id": "king_protea_purple",
+          "speciesId": "king_protea",
+          "name": { "zh": "紫帝王花", "en": "Purple King Protea" },
+          "colorLabel": { "zh": "紫色", "en": "Purple" },
+          "hex": "#8E63BE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "紫色", "en": "Purple" }
+        },
+        {
+          "id": "king_protea_white",
+          "speciesId": "king_protea",
+          "name": { "zh": "白帝王花", "en": "White King Protea" },
+          "colorLabel": { "zh": "白色", "en": "White" },
+          "hex": "#F5F3EE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "白色", "en": "White" }
+        },
+        {
+          "id": "king_protea_red",
+          "speciesId": "king_protea",
+          "name": { "zh": "红帝王花", "en": "Red King Protea" },
+          "colorLabel": { "zh": "红色", "en": "Red" },
+          "hex": "#D94F54",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "红色", "en": "Red" }
+        },
+        {
+          "id": "king_protea_blush",
+          "speciesId": "king_protea",
+          "name": { "zh": "奶桃帝王花", "en": "Blush King Protea" },
+          "colorLabel": { "zh": "奶桃色", "en": "Blush" },
+          "hex": "#F2BAC3",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "粉色", "en": "Pink" }
+        },
+        {
+          "id": "king_protea_russet",
+          "speciesId": "king_protea",
+          "name": { "zh": "瑰茶帝王花", "en": "Russet King Protea" },
+          "colorLabel": { "zh": "瑰茶色", "en": "Russet" },
+          "hex": "#A64E38",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "红色", "en": "Red" }
+        },
+        {
+          "id": "king_protea_sunset",
+          "speciesId": "king_protea",
+          "name": { "zh": "炽霞帝王花", "en": "Sunset King Protea" },
+          "colorLabel": { "zh": "炽霞色", "en": "Sunset" },
+          "hex": "#E86F45",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "黄色 / 红色", "en": "Yellow / Red" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "king_protea_blush_r1",
+          "speciesId": "king_protea",
+          "parentA": "king_protea_purple",
+          "parentB": "king_protea_white",
+          "result": "king_protea_blush",
+          "evidence": "consensus"
+        },
+        {
+          "id": "king_protea_russet_r1",
+          "speciesId": "king_protea",
+          "parentA": "king_protea_red",
+          "parentB": "king_protea_red",
+          "result": "king_protea_russet",
+          "evidence": "consensus"
+        },
+        {
+          "id": "king_protea_sunset_r1",
+          "speciesId": "king_protea",
+          "parentA": "king_protea_russet",
+          "parentB": "king_protea_russet",
+          "result": "king_protea_sunset",
+          "evidence": "consensus"
+        }
+      ]
+    },
+    {
+      "id": "amaryllis",
+      "name": { "zh": "朱顶红", "en": "Amaryllis" },
+      "origin": "taffeh",
+      "originLabel": { "zh": "塔法原生 · 格连商店", "en": "Taffeh Native · Glenn's Goods" },
+      "colors": [
+        {
+          "id": "amaryllis_orange",
+          "speciesId": "amaryllis",
+          "name": { "zh": "橘朱顶红", "en": "Orange Amaryllis" },
+          "colorLabel": { "zh": "橘色", "en": "Orange" },
+          "hex": "#EE8B3E",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "橙色", "en": "Orange" }
+        },
+        {
+          "id": "amaryllis_red",
+          "speciesId": "amaryllis",
+          "name": { "zh": "红朱顶红", "en": "Red Amaryllis" },
+          "colorLabel": { "zh": "红色", "en": "Red" },
+          "hex": "#D94F54",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "红色", "en": "Red" }
+        },
+        {
+          "id": "amaryllis_white",
+          "speciesId": "amaryllis",
+          "name": { "zh": "白朱顶红", "en": "White Amaryllis" },
+          "colorLabel": { "zh": "白色", "en": "White" },
+          "hex": "#F5F3EE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "白色", "en": "White" }
+        },
+        {
+          "id": "amaryllis_canary",
+          "speciesId": "amaryllis",
+          "name": { "zh": "雀黄朱顶红", "en": "Canary Amaryllis" },
+          "colorLabel": { "zh": "雀黄色", "en": "Canary" },
+          "hex": "#F7DA4E",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "amaryllis_blush",
+          "speciesId": "amaryllis",
+          "name": { "zh": "奶桃朱顶红", "en": "Blush Amaryllis" },
+          "colorLabel": { "zh": "奶桃色", "en": "Blush" },
+          "hex": "#F2BAC3",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "粉色", "en": "Pink" }
+        },
+        {
+          "id": "amaryllis_lime",
+          "speciesId": "amaryllis",
+          "name": { "zh": "青夏朱顶红", "en": "Lime Amaryllis" },
+          "colorLabel": { "zh": "青夏色", "en": "Lime" },
+          "hex": "#A9D159",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "白色 / 绿色", "en": "White / Green" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "amaryllis_blush_r1",
+          "speciesId": "amaryllis",
+          "parentA": "amaryllis_red",
+          "parentB": "amaryllis_white",
+          "result": "amaryllis_blush",
+          "evidence": "consensus"
+        },
+        {
+          "id": "amaryllis_canary_r1",
+          "speciesId": "amaryllis",
+          "parentA": "amaryllis_orange",
+          "parentB": "amaryllis_orange",
+          "result": "amaryllis_canary",
+          "evidence": "consensus"
+        },
+        {
+          "id": "amaryllis_lime_r1",
+          "speciesId": "amaryllis",
+          "parentA": "amaryllis_canary",
+          "parentB": "amaryllis_canary",
+          "result": "amaryllis_lime",
+          "evidence": "consensus"
+        }
+      ]
+    },
+    {
+      "id": "canna",
+      "name": { "zh": "美人蕉", "en": "Canna" },
+      "origin": "islet",
+      "originLabel": { "zh": "塔法星屿 · 星海探索", "en": "Taffeh Islets · Starsea Voyage" },
+      "colors": [
+        {
+          "id": "canna_orange",
+          "speciesId": "canna",
+          "name": { "zh": "橙美人蕉", "en": "Orange Canna" },
+          "colorLabel": { "zh": "橙色", "en": "Orange" },
+          "hex": "#EE8B3E",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "橙色", "en": "Orange" }
+        },
+        {
+          "id": "canna_yellow",
+          "speciesId": "canna",
+          "name": { "zh": "黄美人蕉", "en": "Yellow Canna" },
+          "colorLabel": { "zh": "黄色", "en": "Yellow" },
+          "hex": "#F2D24B",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "canna_red",
+          "speciesId": "canna",
+          "name": { "zh": "红美人蕉", "en": "Red Canna" },
+          "colorLabel": { "zh": "红色", "en": "Red" },
+          "hex": "#D94F54",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "红色", "en": "Red" }
+        },
+        {
+          "id": "canna_saffron",
+          "speciesId": "canna",
+          "name": { "zh": "炽金美人蕉", "en": "Saffron Canna" },
+          "colorLabel": { "zh": "炽金色", "en": "Saffron" },
+          "hex": "#E8A825",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "canna_blush",
+          "speciesId": "canna",
+          "name": { "zh": "奶桃美人蕉", "en": "Blush Canna" },
+          "colorLabel": { "zh": "奶桃色", "en": "Blush" },
+          "hex": "#F2BAC3",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "粉色", "en": "Pink" }
+        },
+        {
+          "id": "canna_jade_gold",
+          "speciesId": "canna",
+          "name": { "zh": "玉金美人蕉", "en": "Jade Gold Canna" },
+          "colorLabel": { "zh": "玉金色", "en": "Jade Gold" },
+          "hex": "#D4C35B",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "白色 / 黄色", "en": "White / Yellow" }
+        },
+        {
+          "id": "canna_champagne",
+          "speciesId": "canna",
+          "name": { "zh": "香槟美人蕉", "en": "Champagne Canna" },
+          "colorLabel": { "zh": "香槟色", "en": "Champagne" },
+          "hex": "#EDE0C5",
+          "tier": "stellar",
+          "isBase": false,
+          "harvestDurability": 5,
+          "hairDyeFamily": { "zh": "白色 / 粉色", "en": "White / Pink" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "canna_blush_r1",
+          "speciesId": "canna",
+          "parentA": "canna_orange",
+          "parentB": "canna_red",
+          "result": "canna_blush",
+          "evidence": "consensus"
+        },
+        {
+          "id": "canna_saffron_r1",
+          "speciesId": "canna",
+          "parentA": "canna_yellow",
+          "parentB": "canna_yellow",
+          "result": "canna_saffron",
+          "evidence": "consensus"
+        },
+        {
+          "id": "canna_jade_gold_r1",
+          "speciesId": "canna",
+          "parentA": "canna_saffron",
+          "parentB": "canna_saffron",
+          "result": "canna_jade_gold",
+          "evidence": "consensus"
+        },
+        {
+          "id": "canna_champagne_r1",
+          "speciesId": "canna",
+          "parentA": "canna_jade_gold",
+          "parentB": "canna_blush",
+          "result": "canna_champagne",
+          "evidence": "consensus"
+        }
+      ]
+    },
+    {
+      "id": "bellflower",
+      "name": { "zh": "风铃草", "en": "Bellflower" },
+      "origin": "islet",
+      "originLabel": { "zh": "禾夏星屿 · 星海探索", "en": "Hexia Islets · Starsea Voyage" },
+      "colors": [
+        {
+          "id": "bellflower_white",
+          "speciesId": "bellflower",
+          "name": { "zh": "白风铃草", "en": "White Bellflower" },
+          "colorLabel": { "zh": "白色", "en": "White" },
+          "hex": "#F5F3EE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "白色", "en": "White" }
+        },
+        {
+          "id": "bellflower_teal",
+          "speciesId": "bellflower",
+          "name": { "zh": "青风铃草", "en": "Teal Bellflower" },
+          "colorLabel": { "zh": "青色", "en": "Teal" },
+          "hex": "#3FA7A3",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "青色", "en": "Teal" }
+        },
+        {
+          "id": "bellflower_yellow",
+          "speciesId": "bellflower",
+          "name": { "zh": "黄风铃草", "en": "Yellow Bellflower" },
+          "colorLabel": { "zh": "黄色", "en": "Yellow" },
+          "hex": "#F2D24B",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "bellflower_coral",
+          "speciesId": "bellflower",
+          "name": { "zh": "浅粉风铃草", "en": "Coral Bellflower" },
+          "colorLabel": { "zh": "浅粉色", "en": "Coral" },
+          "hex": "#EE8D80",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "粉色", "en": "Pink" }
+        },
+        {
+          "id": "bellflower_sky_blue",
+          "speciesId": "bellflower",
+          "name": { "zh": "淡蓝风铃草", "en": "Sky Blue Bellflower" },
+          "colorLabel": { "zh": "淡蓝色", "en": "Sky Blue" },
+          "hex": "#7CC2E8",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "蓝色", "en": "Blue" }
+        },
+        {
+          "id": "bellflower_rose_pink",
+          "speciesId": "bellflower",
+          "name": { "zh": "绯粉风铃草", "en": "Rose Pink Bellflower" },
+          "colorLabel": { "zh": "绯粉色", "en": "Rose Pink" },
+          "hex": "#E57EA0",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "白色 / 粉色", "en": "White / Pink" }
+        },
+        {
+          "id": "bellflower_starlace",
+          "speciesId": "bellflower",
+          "name": { "zh": "星漫风铃草", "en": "Starlace Bellflower" },
+          "colorLabel": { "zh": "星漫色", "en": "Starlace" },
+          "hex": "#C8BCEF",
+          "tier": "stellar",
+          "isBase": false,
+          "harvestDurability": 5,
+          "hairDyeFamily": { "zh": "白色 / 紫色", "en": "White / Purple" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "bellflower_coral_r1",
+          "speciesId": "bellflower",
+          "parentA": "bellflower_white",
+          "parentB": "bellflower_white",
+          "result": "bellflower_coral",
+          "evidence": "consensus"
+        },
+        {
+          "id": "bellflower_sky_blue_r1",
+          "speciesId": "bellflower",
+          "parentA": "bellflower_teal",
+          "parentB": "bellflower_yellow",
+          "result": "bellflower_sky_blue",
+          "evidence": "consensus"
+        },
+        {
+          "id": "bellflower_rose_pink_r1",
+          "speciesId": "bellflower",
+          "parentA": "bellflower_coral",
+          "parentB": "bellflower_yellow",
+          "result": "bellflower_rose_pink",
+          "evidence": "consensus"
+        },
+        {
+          "id": "bellflower_starlace_r1",
+          "speciesId": "bellflower",
+          "parentA": "bellflower_sky_blue",
+          "parentB": "bellflower_rose_pink",
+          "result": "bellflower_starlace",
+          "evidence": "consensus"
+        }
+      ]
+    },
+    {
+      "id": "dwarf_dahlia",
+      "name": { "zh": "小丽花", "en": "Dwarf Dahlia" },
+      "origin": "islet",
+      "originLabel": { "zh": "禾夏星屿 · 星海探索", "en": "Hexia Islets · Starsea Voyage" },
+      "colors": [
+        {
+          "id": "dwarf_dahlia_yellow",
+          "speciesId": "dwarf_dahlia",
+          "name": { "zh": "黄小丽花", "en": "Yellow Dwarf Dahlia" },
+          "colorLabel": { "zh": "黄色", "en": "Yellow" },
+          "hex": "#F2D24B",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "dwarf_dahlia_orange",
+          "speciesId": "dwarf_dahlia",
+          "name": { "zh": "橙小丽花", "en": "Orange Dwarf Dahlia" },
+          "colorLabel": { "zh": "橙色", "en": "Orange" },
+          "hex": "#EE8B3E",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "橙色", "en": "Orange" }
+        },
+        {
+          "id": "dwarf_dahlia_teal",
+          "speciesId": "dwarf_dahlia",
+          "name": { "zh": "青小丽花", "en": "Teal Dwarf Dahlia" },
+          "colorLabel": { "zh": "青色", "en": "Teal" },
+          "hex": "#3FA7A3",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "青色", "en": "Teal" }
+        },
+        {
+          "id": "dwarf_dahlia_cream",
+          "speciesId": "dwarf_dahlia",
+          "name": { "zh": "奶黄小丽花", "en": "Cream Dwarf Dahlia" },
+          "colorLabel": { "zh": "奶黄色", "en": "Cream" },
+          "hex": "#F3E7B3",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "dwarf_dahlia_pastel_pink",
+          "speciesId": "dwarf_dahlia",
+          "name": { "zh": "淡粉小丽花", "en": "Pastel Pink Dwarf Dahlia" },
+          "colorLabel": { "zh": "淡粉色", "en": "Pastel Pink" },
+          "hex": "#F5BFD0",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "粉色", "en": "Pink" }
+        },
+        {
+          "id": "dwarf_dahlia_amethyst",
+          "speciesId": "dwarf_dahlia",
+          "name": { "zh": "嫣紫小丽花", "en": "Amethyst Dwarf Dahlia" },
+          "colorLabel": { "zh": "嫣紫色", "en": "Amethyst" },
+          "hex": "#9966CC",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "红色 / 紫色", "en": "Red / Purple" }
+        },
+        {
+          "id": "dwarf_dahlia_blush",
+          "speciesId": "dwarf_dahlia",
+          "name": { "zh": "奶桃小丽花", "en": "Blush Dwarf Dahlia" },
+          "colorLabel": { "zh": "奶桃色", "en": "Blush" },
+          "hex": "#F2BAC3",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "白色 / 粉色", "en": "White / Pink" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "dwarf_dahlia_cream_r1",
+          "speciesId": "dwarf_dahlia",
+          "parentA": "dwarf_dahlia_yellow",
+          "parentB": "dwarf_dahlia_teal",
+          "result": "dwarf_dahlia_cream",
+          "evidence": "consensus"
+        },
+        {
+          "id": "dwarf_dahlia_pastel_pink_r1",
+          "speciesId": "dwarf_dahlia",
+          "parentA": "dwarf_dahlia_yellow",
+          "parentB": "dwarf_dahlia_orange",
+          "result": "dwarf_dahlia_pastel_pink",
+          "evidence": "consensus"
+        },
+        {
+          "id": "dwarf_dahlia_amethyst_r1",
+          "speciesId": "dwarf_dahlia",
+          "parentA": "dwarf_dahlia_pastel_pink",
+          "parentB": "dwarf_dahlia_pastel_pink",
+          "result": "dwarf_dahlia_amethyst",
+          "evidence": "consensus"
+        },
+        {
+          "id": "dwarf_dahlia_blush_r1",
+          "speciesId": "dwarf_dahlia",
+          "parentA": "dwarf_dahlia_cream",
+          "parentB": "dwarf_dahlia_pastel_pink",
+          "result": "dwarf_dahlia_blush",
+          "evidence": "consensus"
+        }
+      ]
+    },
+    {
+      "id": "stock",
+      "name": { "zh": "紫罗兰", "en": "Stock" },
+      "origin": "islet",
+      "originLabel": { "zh": "禾夏星屿 · 星海探索", "en": "Hexia Islets · Starsea Voyage" },
+      "colors": [
+        {
+          "id": "stock_purple",
+          "speciesId": "stock",
+          "name": { "zh": "紫罗兰", "en": "Purple Stock" },
+          "colorLabel": { "zh": "紫色", "en": "Purple" },
+          "hex": "#8E63BE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "紫色", "en": "Purple" }
+        },
+        {
+          "id": "stock_pink",
+          "speciesId": "stock",
+          "name": { "zh": "粉紫罗兰", "en": "Pink Stock" },
+          "colorLabel": { "zh": "粉色", "en": "Pink" },
+          "hex": "#EE9EB5",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "紫色", "en": "Purple" }
+        },
+        {
+          "id": "stock_teal",
+          "speciesId": "stock",
+          "name": { "zh": "青紫罗兰", "en": "Teal Stock" },
+          "colorLabel": { "zh": "青色", "en": "Teal" },
+          "hex": "#3FA7A3",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "青色", "en": "Teal" }
+        },
+        {
+          "id": "stock_fuchsia",
+          "speciesId": "stock",
+          "name": { "zh": "嫣红紫罗兰", "en": "Fuchsia Stock" },
+          "colorLabel": { "zh": "嫣红色", "en": "Fuchsia" },
+          "hex": "#CC3B8A",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "红色", "en": "Red" }
+        },
+        {
+          "id": "stock_primrose",
+          "speciesId": "stock",
+          "name": { "zh": "鹅黄紫罗兰", "en": "Primrose Stock" },
+          "colorLabel": { "zh": "鹅黄色", "en": "Primrose" },
+          "hex": "#EFE288",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "stock_twilight",
+          "speciesId": "stock",
+          "name": { "zh": "嫣夜紫罗兰", "en": "Twilight Stock" },
+          "colorLabel": { "zh": "嫣夜色", "en": "Twilight" },
+          "hex": "#5E548E",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "蓝色 / 紫色", "en": "Blue / Purple" }
+        },
+        {
+          "id": "stock_dusty",
+          "speciesId": "stock",
+          "name": { "zh": "雾绒紫罗兰", "en": "Dusty Stock" },
+          "colorLabel": { "zh": "雾绒色", "en": "Dusty" },
+          "hex": "#9C94A6",
+          "tier": "stellar",
+          "isBase": false,
+          "harvestDurability": 5,
+          "hairDyeFamily": { "zh": "白色 / 黑色", "en": "White / Black" }
+        },
+        {
+          "id": "stock_nightstar",
+          "speciesId": "stock",
+          "name": { "zh": "星什紫罗兰", "en": "Nightstar Stock" },
+          "colorLabel": { "zh": "星什色", "en": "Nightstar" },
+          "hex": "#7C73B8",
+          "tier": "stellar",
+          "isBase": false,
+          "harvestDurability": 5,
+          "hairDyeFamily": { "zh": "白色 / 紫色", "en": "White / Purple" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "stock_fuchsia_r1",
+          "speciesId": "stock",
+          "parentA": "stock_purple",
+          "parentB": "stock_pink",
+          "result": "stock_fuchsia",
+          "evidence": "consensus"
+        },
+        {
+          "id": "stock_primrose_r1",
+          "speciesId": "stock",
+          "parentA": "stock_pink",
+          "parentB": "stock_teal",
+          "result": "stock_primrose",
+          "evidence": "consensus"
+        },
+        {
+          "id": "stock_twilight_r1",
+          "speciesId": "stock",
+          "parentA": "stock_purple",
+          "parentB": "stock_fuchsia",
+          "result": "stock_twilight",
+          "evidence": "consensus"
+        },
+        {
+          "id": "stock_dusty_r1",
+          "speciesId": "stock",
+          "parentA": "stock_twilight",
+          "parentB": "stock_twilight",
+          "result": "stock_dusty",
+          "evidence": "consensus",
+          "note": {
+            "zh": "早期 GameNavi 清单未收录此条，petitplanet.tools 曾标「?」；现已由 GameWith、LuckyWee、petitplanetbreeding.com 及 SuiNa233 等多源一致确认。",
+            "en": "Omitted from earlier GameNavi snapshots (causing a '?' flag on petitplanet.tools); consistently listed across GameWith, LuckyWee, petitplanetbreeding.com, and SuiNa233."
+          }
+        },
+        {
+          "id": "stock_nightstar_r1",
+          "speciesId": "stock",
+          "parentA": "stock_primrose",
+          "parentB": "stock_twilight",
+          "result": "stock_nightstar",
+          "evidence": "consensus"
+        }
+      ]
+    },
+    {
+      "id": "moss_rose",
+      "name": { "zh": "大花马齿苋", "en": "Moss Rose" },
+      "origin": "islet",
+      "originLabel": { "zh": "塔法星屿 · 星海探索", "en": "Taffeh Islets · Starsea Voyage" },
+      "colors": [
+        {
+          "id": "moss_rose_white",
+          "speciesId": "moss_rose",
+          "name": { "zh": "白大花马齿苋", "en": "White Moss Rose" },
+          "colorLabel": { "zh": "白色", "en": "White" },
+          "hex": "#F5F3EE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "白色", "en": "White" }
+        },
+        {
+          "id": "moss_rose_purple",
+          "speciesId": "moss_rose",
+          "name": { "zh": "紫大花马齿苋", "en": "Purple Moss Rose" },
+          "colorLabel": { "zh": "紫色", "en": "Purple" },
+          "hex": "#8E63BE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "紫色", "en": "Purple" }
+        },
+        {
+          "id": "moss_rose_yellow",
+          "speciesId": "moss_rose",
+          "name": { "zh": "黄大花马齿苋", "en": "Yellow Moss Rose" },
+          "colorLabel": { "zh": "黄色", "en": "Yellow" },
+          "hex": "#F2D24B",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "moss_rose_fuchsia",
+          "speciesId": "moss_rose",
+          "name": { "zh": "嫣红大花马齿苋", "en": "Fuchsia Moss Rose" },
+          "colorLabel": { "zh": "嫣红色", "en": "Fuchsia" },
+          "hex": "#CC3B8A",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "红色", "en": "Red" }
+        },
+        {
+          "id": "moss_rose_tangerine",
+          "speciesId": "moss_rose",
+          "name": { "zh": "炽橙大花马齿苋", "en": "Tangerine Moss Rose" },
+          "colorLabel": { "zh": "炽橙色", "en": "Tangerine" },
+          "hex": "#F27A2E",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "橙色", "en": "Orange" }
+        },
+        {
+          "id": "moss_rose_blush",
+          "speciesId": "moss_rose",
+          "name": { "zh": "奶桃大花马齿苋", "en": "Blush Moss Rose" },
+          "colorLabel": { "zh": "奶桃色", "en": "Blush" },
+          "hex": "#F2BAC3",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "白色 / 粉色", "en": "White / Pink" }
+        },
+        {
+          "id": "moss_rose_alpenglow",
+          "speciesId": "moss_rose",
+          "name": { "zh": "霞粉大花马齿苋", "en": "Alpenglow Moss Rose" },
+          "colorLabel": { "zh": "霞粉色", "en": "Alpenglow" },
+          "hex": "#F2A7BA",
+          "tier": "stellar",
+          "isBase": false,
+          "harvestDurability": 5,
+          "hairDyeFamily": { "zh": "白色 / 粉色", "en": "White / Pink" }
+        },
+        {
+          "id": "moss_rose_amberglow",
+          "speciesId": "moss_rose",
+          "name": { "zh": "绮霞大花马齿苋", "en": "Amberglow Moss Rose" },
+          "colorLabel": { "zh": "绮霞色", "en": "Amberglow" },
+          "hex": "#E8924C",
+          "tier": "stellar",
+          "isBase": false,
+          "harvestDurability": 5,
+          "hairDyeFamily": { "zh": "黄色 / 红色", "en": "Yellow / Red" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "moss_rose_fuchsia_r1",
+          "speciesId": "moss_rose",
+          "parentA": "moss_rose_white",
+          "parentB": "moss_rose_purple",
+          "result": "moss_rose_fuchsia",
+          "evidence": "consensus"
+        },
+        {
+          "id": "moss_rose_tangerine_r1",
+          "speciesId": "moss_rose",
+          "parentA": "moss_rose_purple",
+          "parentB": "moss_rose_yellow",
+          "result": "moss_rose_tangerine",
+          "evidence": "consensus"
+        },
+        {
+          "id": "moss_rose_blush_r1",
+          "speciesId": "moss_rose",
+          "parentA": "moss_rose_white",
+          "parentB": "moss_rose_fuchsia",
+          "result": "moss_rose_blush",
+          "evidence": "consensus"
+        },
+        {
+          "id": "moss_rose_alpenglow_r1",
+          "speciesId": "moss_rose",
+          "parentA": "moss_rose_blush",
+          "parentB": "moss_rose_blush",
+          "result": "moss_rose_alpenglow",
+          "evidence": "consensus"
+        },
+        {
+          "id": "moss_rose_amberglow_r1",
+          "speciesId": "moss_rose",
+          "parentA": "moss_rose_blush",
+          "parentB": "moss_rose_yellow",
+          "result": "moss_rose_amberglow",
+          "evidence": "consensus",
+          "note": {
+            "zh": "早期 GameNavi 清单未收录此条，petitplanet.tools 曾标「?」；现已由 GameWith、LuckyWee、Petit Planet Guide、petitplanetbreeding.com 及 SuiNa233 等多源一致确认。",
+            "en": "Omitted from earlier GameNavi snapshots (causing a '?' flag on petitplanet.tools); consistently listed across GameWith, LuckyWee, Petit Planet Guide, petitplanetbreeding.com, and SuiNa233."
+          }
+        }
+      ]
+    },
+    {
+      "id": "agapanthus",
+      "name": { "zh": "百子莲", "en": "Agapanthus" },
+      "origin": "islet",
+      "originLabel": { "zh": "塔法星屿 · 星海探索", "en": "Taffeh Islets · Starsea Voyage" },
+      "colors": [
+        {
+          "id": "agapanthus_blue",
+          "speciesId": "agapanthus",
+          "name": { "zh": "蓝百子莲", "en": "Blue Agapanthus" },
+          "colorLabel": { "zh": "蓝色", "en": "Blue" },
+          "hex": "#5B92D6",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "蓝色", "en": "Blue" }
+        },
+        {
+          "id": "agapanthus_purple",
+          "speciesId": "agapanthus",
+          "name": { "zh": "紫百子莲", "en": "Purple Agapanthus" },
+          "colorLabel": { "zh": "紫色", "en": "Purple" },
+          "hex": "#8E63BE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "紫色", "en": "Purple" }
+        },
+        {
+          "id": "agapanthus_white",
+          "speciesId": "agapanthus",
+          "name": { "zh": "白百子莲", "en": "White Agapanthus" },
+          "colorLabel": { "zh": "白色", "en": "White" },
+          "hex": "#F5F3EE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "白色", "en": "White" }
+        },
+        {
+          "id": "agapanthus_blue_ice",
+          "speciesId": "agapanthus",
+          "name": { "zh": "蓝白百子莲", "en": "Blue Ice Agapanthus" },
+          "colorLabel": { "zh": "蓝白色", "en": "Blue Ice" },
+          "hex": "#A6D4EC",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "蓝色", "en": "Blue" }
+        },
+        {
+          "id": "agapanthus_blush",
+          "speciesId": "agapanthus",
+          "name": { "zh": "奶桃百子莲", "en": "Blush Agapanthus" },
+          "colorLabel": { "zh": "奶桃色", "en": "Blush" },
+          "hex": "#F2BAC3",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "粉色", "en": "Pink" }
+        },
+        {
+          "id": "agapanthus_baby_blue",
+          "speciesId": "agapanthus",
+          "name": { "zh": "摇蓝百子莲", "en": "Baby Blue Agapanthus" },
+          "colorLabel": { "zh": "摇蓝色", "en": "Baby Blue" },
+          "hex": "#9CC7E8",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "白色 / 蓝色", "en": "White / Blue" }
+        },
+        {
+          "id": "agapanthus_black_velvet",
+          "speciesId": "agapanthus",
+          "name": { "zh": "黑绒百子莲", "en": "Black Velvet Agapanthus" },
+          "colorLabel": { "zh": "黑绒色", "en": "Black Velvet" },
+          "hex": "#34232E",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "紫色 / 黑色", "en": "Purple / Black" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "agapanthus_blue_ice_r1",
+          "speciesId": "agapanthus",
+          "parentA": "agapanthus_blue",
+          "parentB": "agapanthus_white",
+          "result": "agapanthus_blue_ice",
+          "evidence": "consensus"
+        },
+        {
+          "id": "agapanthus_blush_r1",
+          "speciesId": "agapanthus",
+          "parentA": "agapanthus_purple",
+          "parentB": "agapanthus_white",
+          "result": "agapanthus_blush",
+          "evidence": "consensus"
+        },
+        {
+          "id": "agapanthus_baby_blue_r1",
+          "speciesId": "agapanthus",
+          "parentA": "agapanthus_blue_ice",
+          "parentB": "agapanthus_white",
+          "result": "agapanthus_baby_blue",
+          "evidence": "consensus"
+        },
+        {
+          "id": "agapanthus_black_velvet_r1",
+          "speciesId": "agapanthus",
+          "parentA": "agapanthus_blush",
+          "parentB": "agapanthus_purple",
+          "result": "agapanthus_black_velvet",
+          "evidence": "consensus"
+        }
+      ]
+    },
+    {
+      "id": "winter_adonis",
+      "name": { "zh": "冰凌花", "en": "Winter Adonis" },
+      "origin": "seasonal",
+      "originLabel": { "zh": "沐雪季星屿 · H84 限定", "en": "Season of Snowfall · H84 Islets" },
+      "colors": [
+        {
+          "id": "winter_adonis_orange",
+          "speciesId": "winter_adonis",
+          "name": { "zh": "橙冰凌花", "en": "Orange Winter Adonis" },
+          "colorLabel": { "zh": "橙色", "en": "Orange" },
+          "hex": "#EE8B3E",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "橙色", "en": "Orange" }
+        },
+        {
+          "id": "winter_adonis_red",
+          "speciesId": "winter_adonis",
+          "name": { "zh": "红冰凌花", "en": "Red Winter Adonis" },
+          "colorLabel": { "zh": "红色", "en": "Red" },
+          "hex": "#D94F54",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "红色", "en": "Red" }
+        },
+        {
+          "id": "winter_adonis_white",
+          "speciesId": "winter_adonis",
+          "name": { "zh": "白冰凌花", "en": "White Winter Adonis" },
+          "colorLabel": { "zh": "白色", "en": "White" },
+          "hex": "#F5F3EE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "白色", "en": "White" }
+        },
+        {
+          "id": "winter_adonis_cream",
+          "speciesId": "winter_adonis",
+          "name": { "zh": "奶黄冰凌花", "en": "Cream Winter Adonis" },
+          "colorLabel": { "zh": "奶黄色", "en": "Cream" },
+          "hex": "#F3E7B3",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "黄色", "en": "Yellow" }
+        },
+        {
+          "id": "winter_adonis_blush",
+          "speciesId": "winter_adonis",
+          "name": { "zh": "奶桃冰凌花", "en": "Blush Winter Adonis" },
+          "colorLabel": { "zh": "奶桃色", "en": "Blush" },
+          "hex": "#F2BAC3",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "粉色", "en": "Pink" }
+        },
+        {
+          "id": "winter_adonis_sky_blue",
+          "speciesId": "winter_adonis",
+          "name": { "zh": "浅蓝冰凌花", "en": "Sky Blue Winter Adonis" },
+          "colorLabel": { "zh": "浅蓝色", "en": "Sky Blue" },
+          "hex": "#7CC2E8",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "蓝色", "en": "Blue" }
+        },
+        {
+          "id": "winter_adonis_frostwhite",
+          "speciesId": "winter_adonis",
+          "name": { "zh": "寒霜冰凌花", "en": "Frostwhite Winter Adonis" },
+          "colorLabel": { "zh": "寒霜色", "en": "Frostwhite" },
+          "hex": "#DCEEF7",
+          "tier": "stellar",
+          "isBase": false,
+          "harvestDurability": 5,
+          "hairDyeFamily": { "zh": "白色 / 蓝色", "en": "White / Blue" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "winter_adonis_cream_r1",
+          "speciesId": "winter_adonis",
+          "parentA": "winter_adonis_orange",
+          "parentB": "winter_adonis_white",
+          "result": "winter_adonis_cream",
+          "evidence": "consensus"
+        },
+        {
+          "id": "winter_adonis_blush_r1",
+          "speciesId": "winter_adonis",
+          "parentA": "winter_adonis_red",
+          "parentB": "winter_adonis_white",
+          "result": "winter_adonis_blush",
+          "evidence": "consensus"
+        },
+        {
+          "id": "winter_adonis_sky_blue_r1",
+          "speciesId": "winter_adonis",
+          "parentA": "winter_adonis_cream",
+          "parentB": "winter_adonis_white",
+          "result": "winter_adonis_sky_blue",
+          "evidence": "consensus"
+        },
+        {
+          "id": "winter_adonis_frostwhite_r1",
+          "speciesId": "winter_adonis",
+          "parentA": "winter_adonis_sky_blue",
+          "parentB": "winter_adonis_white",
+          "result": "winter_adonis_frostwhite",
+          "evidence": "consensus",
+          "note": {
+            "zh": "早期 GameNavi 清单未收录此条，petitplanet.tools 曾标「?」；现已由 GameWith、LuckyWee、Petit Planet Guide、Petit Planet Calc、petitplanetbreeding.com 及 SuiNa233 等多源一致确认。",
+            "en": "Omitted from earlier GameNavi snapshots (causing a '?' flag on petitplanet.tools); consistently listed across GameWith, LuckyWee, Petit Planet Guide, Petit Planet Calc, petitplanetbreeding.com, and SuiNa233."
+          }
+        }
+      ]
+    },
+    {
+      "id": "petunia",
+      "name": { "zh": "矮牵牛", "en": "Petunia" },
+      "origin": "other",
+      "originLabel": { "zh": "缇卡友邻事件 · 格连商店（待核验）", "en": "Tika Bond Event · Glenn's Goods (Pending Check)" },
+      "colors": [
+        {
+          "id": "petunia_white",
+          "speciesId": "petunia",
+          "name": { "zh": "白矮牵牛", "en": "White Petunia" },
+          "colorLabel": { "zh": "白色", "en": "White" },
+          "hex": "#F5F3EE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "白色", "en": "White" }
+        },
+        {
+          "id": "petunia_red",
+          "speciesId": "petunia",
+          "name": { "zh": "红矮牵牛", "en": "Red Petunia" },
+          "colorLabel": { "zh": "红色", "en": "Red" },
+          "hex": "#D94F54",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "红色", "en": "Red" }
+        },
+        {
+          "id": "petunia_purple",
+          "speciesId": "petunia",
+          "name": { "zh": "紫矮牵牛", "en": "Purple Petunia" },
+          "colorLabel": { "zh": "紫色", "en": "Purple" },
+          "hex": "#8E63BE",
+          "tier": "common",
+          "isBase": true,
+          "hairDyeFamily": { "zh": "紫色", "en": "Purple" }
+        },
+        {
+          "id": "petunia_lavender",
+          "speciesId": "petunia",
+          "name": { "zh": "浅紫矮牵牛", "en": "Lavender Petunia" },
+          "colorLabel": { "zh": "浅紫色", "en": "Lavender" },
+          "hex": "#B59BE0",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "紫色", "en": "Purple" }
+        },
+        {
+          "id": "petunia_dawn",
+          "speciesId": "petunia",
+          "name": { "zh": "朝颜矮牵牛", "en": "Dawn Petunia" },
+          "colorLabel": { "zh": "朝颜粉", "en": "Dawn" },
+          "hex": "#F49D88",
+          "tier": "uncommon",
+          "isBase": false,
+          "harvestDurability": 7,
+          "hairDyeFamily": { "zh": "粉色", "en": "Pink" }
+        },
+        {
+          "id": "petunia_sky_blue",
+          "speciesId": "petunia",
+          "name": { "zh": "浅蓝矮牵牛", "en": "Sky Blue Petunia" },
+          "colorLabel": { "zh": "浅蓝色", "en": "Sky Blue" },
+          "hex": "#7CC2E8",
+          "tier": "rare",
+          "isBase": false,
+          "harvestDurability": 6,
+          "hairDyeFamily": { "zh": "白色 / 蓝色", "en": "White / Blue" }
+        }
+      ],
+      "recipes": [
+        {
+          "id": "petunia_dawn_r1",
+          "speciesId": "petunia",
+          "parentA": "petunia_white",
+          "parentB": "petunia_red",
+          "result": "petunia_dawn",
+          "evidence": "single_source",
+          "note": {
+            "zh": "单一来源（源自 GameWith 攻略），木木攻略、petitplanetbreeding.com 与 Petit Planet Guide 均标为待多源实机核验；格连商店解锁情况亦存在玩家反馈差异。",
+            "en": "Single-source report originating from GameWith; flagged as evidence-pending by Mumu, petitplanetbreeding.com, and Petit Planet Guide. Glenn's Goods unlock availability after Tika's bond event is also still being verified."
+          }
+        },
+        {
+          "id": "petunia_lavender_r1",
+          "speciesId": "petunia",
+          "parentA": "petunia_purple",
+          "parentB": "petunia_purple",
+          "result": "petunia_lavender",
+          "evidence": "single_source",
+          "note": {
+            "zh": "单一来源（源自 GameWith 攻略），尚待多源实机核验。",
+            "en": "Single-source report originating from GameWith; awaits multi-player live verification."
+          }
+        },
+        {
+          "id": "petunia_sky_blue_r1",
+          "speciesId": "petunia",
+          "parentA": "petunia_dawn",
+          "parentB": "petunia_lavender",
+          "result": "petunia_sky_blue",
+          "evidence": "single_source",
+          "note": {
+            "zh": "单一来源（源自 GameWith 攻略），尚待多源实机核验。",
+            "en": "Single-source report originating from GameWith; awaits multi-player live verification."
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "GameNavi · 星布谷地花卉杂交计算器",
+      "url": "https://gamenavi.net/zh/petit-planet/tools/flower-breeding/",
+      "kind": "guide",
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "label": "GameNavi · Petit Planet Farming Guide",
+      "url": "https://gamenavi.net/petit-planet/guides/farming/",
+      "kind": "guide",
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "label": "PetitPlanet.tools · Flower Breeding Calculator",
+      "url": "https://petitplanet.tools/flower-breeding",
+      "kind": "guide",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "label": "PetitPlanetKit · 花卉杂交图鉴（全93种）",
+      "url": "https://petitplanetkit.com/zh/flowers/",
+      "kind": "wiki"
+    },
+    {
+      "label": "PetitPlanetKit · Hair Dye Color Finder",
+      "url": "https://petitplanetkit.com/tools/hair-dye/",
+      "kind": "wiki"
+    },
+    {
+      "label": "PetitPlanetBreeding · Chart, Planner & Layouts",
+      "url": "https://petitplanetbreeding.com/",
+      "kind": "guide"
+    },
+    {
+      "label": "SuiNa233 / petit-planet-flower-layout",
+      "url": "https://github.com/SuiNa233/petit-planet-flower-layout",
+      "kind": "repo"
+    },
+    {
+      "label": "kazari-qwp / petit-planet-flower-breeding",
+      "url": "https://github.com/kazari-qwp/petit-planet-flower-breeding",
+      "kind": "repo"
+    },
+    {
+      "label": "Petit Planet Guide · Flower Breeding & Winter Adonis",
+      "url": "https://petitplanet.guide/guides/flower-breeding",
+      "kind": "guide",
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "label": "Petit Planet Guide · Hair Dye Inspiration Guide",
+      "url": "https://petitplanet.guide/guides/how-to-dye-hair-with-flowers",
+      "kind": "guide",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "label": "AskPetitPlanet · Flower Breeding Wiki (1.0 Client Tiers)",
+      "url": "https://askpetitplanet.com/wiki/crops/flower-breeding",
+      "kind": "wiki",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "label": "GameWith · Flower Breeding and Color Combinations",
+      "url": "https://gamewith.ai/petitplanet/en/articles/flower-guide",
+      "kind": "guide",
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "label": "Mumu · Petunia Colors & Breeding Recipes",
+      "url": "https://mumu-petitplanet.com/en/planting/flowers/f5854/",
+      "kind": "wiki"
+    },
+    {
+      "label": "LuckyWee · Petit Planet Flower Breeding",
+      "url": "https://luckywee-stuff.com/petit-planet/en/flowers",
+      "kind": "guide"
+    },
+    {
+      "label": "Petit Planet Guide Net · Rare Flowers & Reversion",
+      "url": "https://petitplanetguide.net/news/petit-planet-rare-flowers",
+      "kind": "guide",
+      "updatedAt": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "updatedAt": "2026-12-30",
+  "evidence": "verified",
+  "walkSpeedTilesPerSec": 5.195,
+  "runSpeedTilesPerSec": 7.407,
+  "walkSecondsPer20Tiles": 3.85,
+  "runSecondsPer20Tiles": 2.7,
+  "acquisition": {
+    "beatBoogie": {
+      "window": {
+        "zh": "每日 19:00–12:00（服务器时间）",
+        "en": "Daily 19:00–12:00 (Server Time)"
+      },
+      "jellyCap": 80,
+      "description": {
+        "zh": "星空街市阿莱舞台分时段轮换：12:00–19:00 为梗力收购，19:00–12:00 为节奏挑战（最多 4 人同台）。街市所有活动共享每日 80 枚街乐果冻上限；达上限后继续游玩节奏挑战即可获赠音乐地砖。",
+        "en": "Aleo's Stage at the Galactic Bazaar rotates daily between Pitch & Profit (12:00–19:00) and Beat Boogie (19:00–12:00, up to 4 players). All Bazaar activities share a daily cap of 80 Bazaar Jellies; continuing to play Beat Boogie after hitting the cap awards Music Tiles."
+      }
+    },
+    "magicWheel": {
+      "npc": {
+        "zh": "西薇",
+        "en": "Civilla (Hat-Trick Magician)"
+      },
+      "description": {
+        "zh": "在舞台旁的奖品兑换处用街乐果冻兑换礼帽魔术券（持有 0 张时首张免费，随后按持有数阶梯涨价，每日限 10 张）。找西薇选 1–6 号开奖（30 秒一轮），银奖礼包（×3）与铜奖礼包（×2）均会随机掉落 8 种音乐地砖。",
+        "en": "Exchange Bazaar Jellies for Hat-Trick Magic Tickets at the Prize Kiosk beside the stage (the first ticket of the day is free while holding 0, scaling up to 10 tickets daily). Pick a number from 1 to 6 with Civilla (30-second rounds); Silver (×3) and Bronze (×2) Prize bundles randomly drop all 8 Music Tiles."
+      }
+    }
+  },
+  "vignette": {
+    "name": {
+      "zh": "踩踩音符地",
+      "en": "Musical Steps"
+    },
+    "stars": 2,
+    "maxArea": "3 × 3",
+    "requiredIds": [
+      "do",
+      "re",
+      "mi"
+    ],
+    "rewardFootprints": 300
+  },
+  "tiles": [
+    {
+      "id": "do",
+      "index": 1,
+      "solfege": {
+        "zh": "哆",
+        "en": "Do"
+      },
+      "jianpu": "1",
+      "pitch": "C4",
+      "frequencyHz": 261.63,
+      "colorName": {
+        "zh": "粉色",
+        "en": "Pink"
+      },
+      "hex": "#D589B8",
+      "textHex": "#1B1720",
+      "buyDough": 80,
+      "sellDough": 16,
+      "betaSellDough": 70,
+      "size": "1.0 × 1.0",
+      "material": {
+        "zh": "石制",
+        "en": "Stone"
+      },
+      "type": {
+        "zh": "游乐装饰",
+        "en": "Playground Decor"
+      },
+      "quality": "common",
+      "wikiSlug": "music-tile-do"
+    },
+    {
+      "id": "re",
+      "index": 2,
+      "solfege": {
+        "zh": "唻",
+        "en": "Re"
+      },
+      "jianpu": "2",
+      "pitch": "D4",
+      "frequencyHz": 293.66,
+      "colorName": {
+        "zh": "紫色",
+        "en": "Purple"
+      },
+      "hex": "#9586C9",
+      "textHex": "#1B1720",
+      "buyDough": 80,
+      "sellDough": 16,
+      "betaSellDough": 70,
+      "size": "1.0 × 1.0",
+      "material": {
+        "zh": "石制",
+        "en": "Stone"
+      },
+      "type": {
+        "zh": "游乐装饰",
+        "en": "Playground Decor"
+      },
+      "quality": "common",
+      "wikiSlug": "music-tile-re"
+    },
+    {
+      "id": "mi",
+      "index": 3,
+      "solfege": {
+        "zh": "咪",
+        "en": "Mi"
+      },
+      "jianpu": "3",
+      "pitch": "E4",
+      "frequencyHz": 329.63,
+      "colorName": {
+        "zh": "蓝色",
+        "en": "Blue"
+      },
+      "hex": "#78B2DF",
+      "textHex": "#1B1720",
+      "buyDough": 80,
+      "sellDough": 16,
+      "betaSellDough": 70,
+      "size": "1.0 × 1.0",
+      "material": {
+        "zh": "石制",
+        "en": "Stone"
+      },
+      "type": {
+        "zh": "游乐装饰",
+        "en": "Playground Decor"
+      },
+      "quality": "common",
+      "wikiSlug": "music-tile-mi"
+    },
+    {
+      "id": "fa",
+      "index": 4,
+      "solfege": {
+        "zh": "发",
+        "en": "Fa"
+      },
+      "jianpu": "4",
+      "pitch": "F4",
+      "frequencyHz": 349.23,
+      "colorName": {
+        "zh": "青色",
+        "en": "Teal"
+      },
+      "hex": "#74B88A",
+      "textHex": "#1B1720",
+      "buyDough": 80,
+      "sellDough": 16,
+      "betaSellDough": 70,
+      "size": "1.0 × 1.0",
+      "material": {
+        "zh": "石制",
+        "en": "Stone"
+      },
+      "type": {
+        "zh": "游乐装饰",
+        "en": "Playground Decor"
+      },
+      "quality": "common",
+      "wikiSlug": "music-tile-fa"
+    },
+    {
+      "id": "so",
+      "index": 5,
+      "solfege": {
+        "zh": "嗦",
+        "en": "So"
+      },
+      "jianpu": "5",
+      "pitch": "G4",
+      "frequencyHz": 392.0,
+      "colorName": {
+        "zh": "绿色",
+        "en": "Green"
+      },
+      "hex": "#C7CE6B",
+      "textHex": "#1B1720",
+      "buyDough": 80,
+      "sellDough": 16,
+      "betaSellDough": 70,
+      "size": "1.0 × 1.0",
+      "material": {
+        "zh": "石制",
+        "en": "Stone"
+      },
+      "type": {
+        "zh": "游乐装饰",
+        "en": "Playground Decor"
+      },
+      "quality": "common",
+      "wikiSlug": "music-tile-so"
+    },
+    {
+      "id": "la",
+      "index": 6,
+      "solfege": {
+        "zh": "啦",
+        "en": "La"
+      },
+      "jianpu": "6",
+      "pitch": "A4",
+      "frequencyHz": 440.0,
+      "colorName": {
+        "zh": "黄色",
+        "en": "Yellow"
+      },
+      "hex": "#DFD7A6",
+      "textHex": "#1B1720",
+      "buyDough": 80,
+      "sellDough": 16,
+      "betaSellDough": 70,
+      "size": "1.0 × 1.0",
+      "material": {
+        "zh": "石制",
+        "en": "Stone"
+      },
+      "type": {
+        "zh": "游乐装饰",
+        "en": "Playground Decor"
+      },
+      "quality": "common",
+      "wikiSlug": "music-tile-la"
+    },
+    {
+      "id": "ti",
+      "index": 7,
+      "solfege": {
+        "zh": "西",
+        "en": "Ti"
+      },
+      "jianpu": "7",
+      "pitch": "B4",
+      "frequencyHz": 493.88,
+      "colorName": {
+        "zh": "橙色",
+        "en": "Orange"
+      },
+      "hex": "#F5CE62",
+      "textHex": "#1B1720",
+      "buyDough": 80,
+      "sellDough": 16,
+      "betaSellDough": 70,
+      "size": "1.0 × 1.0",
+      "material": {
+        "zh": "石制",
+        "en": "Stone"
+      },
+      "type": {
+        "zh": "游乐装饰",
+        "en": "Playground Decor"
+      },
+      "quality": "common",
+      "wikiSlug": "music-tile-ti"
+    },
+    {
+      "id": "do_high",
+      "index": 8,
+      "solfege": {
+        "zh": "高音哆",
+        "en": "Do (High)"
+      },
+      "jianpu": "1̇",
+      "pitch": "C5",
+      "frequencyHz": 523.25,
+      "colorName": {
+        "zh": "红色",
+        "en": "Red"
+      },
+      "hex": "#E58B8B",
+      "textHex": "#1B1720",
+      "buyDough": 80,
+      "sellDough": 16,
+      "betaSellDough": 70,
+      "size": "1.0 × 1.0",
+      "material": {
+        "zh": "石制",
+        "en": "Stone"
+      },
+      "type": {
+        "zh": "游乐装饰",
+        "en": "Playground Decor"
+      },
+      "quality": "common",
+      "wikiSlug": "music-tile-do-high"
+    }
+  ],
+  "presets": [
+    {
+      "id": "ascending_scale",
+      "name": {
+        "zh": "C 大调音阶往返",
+        "en": "C Major Scale"
+      },
+      "description": {
+        "zh": "从哆（C4）逐级上行至高音哆（C5），停顿一拍后再顺阶回到低音哆，最适合测音与迎宾通道。",
+        "en": "A clean octave run from Do (C4) up to Do (High) (C5) and back down—ideal for testing tile spacing and welcome paths."
+      },
+      "bpm": 112,
+      "mode": "walk",
+      "stepsPerBeat": 1,
+      "notes": [
+        { "pos": 0, "primary": "do" },
+        { "pos": 1, "primary": "re" },
+        { "pos": 2, "primary": "mi" },
+        { "pos": 3, "primary": "fa" },
+        { "pos": 4, "primary": "so" },
+        { "pos": 5, "primary": "la" },
+        { "pos": 6, "primary": "ti" },
+        { "pos": 7, "primary": "do_high" },
+        { "pos": 9, "primary": "do_high" },
+        { "pos": 10, "primary": "ti" },
+        { "pos": 11, "primary": "la" },
+        { "pos": 12, "primary": "so" },
+        { "pos": 13, "primary": "fa" },
+        { "pos": 14, "primary": "mi" },
+        { "pos": 15, "primary": "re" },
+        { "pos": 16, "primary": "do" }
+      ]
+    },
+    {
+      "id": "twinkle_star",
+      "name": {
+        "zh": "小星星（开篇）",
+        "en": "Twinkle Twinkle Little Star"
+      },
+      "description": {
+        "zh": "完整落在 C4–A4 白键音域内，只需 14 块地砖（不含高音哆与西）即可拼出最经典的两句主旋律。",
+        "en": "Fits comfortably within C4–A4 using 14 tiles—no Ti or Do (High) required for the iconic opening two phrases."
+      },
+      "bpm": 104,
+      "mode": "walk",
+      "stepsPerBeat": 1,
+      "notes": [
+        { "pos": 0, "primary": "do" },
+        { "pos": 1, "primary": "do" },
+        { "pos": 2, "primary": "so" },
+        { "pos": 3, "primary": "so" },
+        { "pos": 4, "primary": "la" },
+        { "pos": 5, "primary": "la" },
+        { "pos": 6, "primary": "so" },
+        { "pos": 8, "primary": "fa" },
+        { "pos": 9, "primary": "fa" },
+        { "pos": 10, "primary": "mi" },
+        { "pos": 11, "primary": "mi" },
+        { "pos": 12, "primary": "re" },
+        { "pos": 13, "primary": "re" },
+        { "pos": 14, "primary": "do" }
+      ]
+    },
+    {
+      "id": "ode_to_joy",
+      "name": {
+        "zh": "欢乐颂（开篇）",
+        "en": "Ode to Joy"
+      },
+      "description": {
+        "zh": "纯白键 C4–G4 即可演奏；结尾处以半格错位还原「咪·—唻 唻」的附点节奏。",
+        "en": "Uses only C4–G4 white-key notes and demonstrates half-tile spacing for the dotted 'Mi . Re Re' cadence."
+      },
+      "bpm": 120,
+      "mode": "run",
+      "stepsPerBeat": 1,
+      "notes": [
+        { "pos": 0, "primary": "mi" },
+        { "pos": 1, "primary": "mi" },
+        { "pos": 2, "primary": "fa" },
+        { "pos": 3, "primary": "so" },
+        { "pos": 4, "primary": "so" },
+        { "pos": 5, "primary": "fa" },
+        { "pos": 6, "primary": "mi" },
+        { "pos": 7, "primary": "re" },
+        { "pos": 8, "primary": "do" },
+        { "pos": 9, "primary": "do" },
+        { "pos": 10, "primary": "re" },
+        { "pos": 11, "primary": "mi" },
+        { "pos": 12, "primary": "mi" },
+        { "pos": 13.5, "primary": "re" },
+        { "pos": 14, "primary": "re" }
+      ]
+    },
+    {
+      "id": "frere_jacques",
+      "name": {
+        "zh": "两只老虎（开篇）",
+        "en": "Frère Jacques (Are You Sleeping)"
+      },
+      "description": {
+        "zh": "替代无法落入单八度 C4–C5 纯白键的《生日快乐》（需低音 G3 或降 B），全曲仅用 Do–So 五音，节奏匀称好踩。",
+        "en": "Replaces Happy Birthday (which requires G3 or B♭4 outside one C4–C5 white-key octave). Uses only Do–So with crisp even steps."
+      },
+      "bpm": 116,
+      "mode": "walk",
+      "stepsPerBeat": 1,
+      "notes": [
+        { "pos": 0, "primary": "do" },
+        { "pos": 1, "primary": "re" },
+        { "pos": 2, "primary": "mi" },
+        { "pos": 3, "primary": "do" },
+        { "pos": 4, "primary": "do" },
+        { "pos": 5, "primary": "re" },
+        { "pos": 6, "primary": "mi" },
+        { "pos": 7, "primary": "do" },
+        { "pos": 8, "primary": "mi" },
+        { "pos": 9, "primary": "fa" },
+        { "pos": 10, "primary": "so" },
+        { "pos": 12, "primary": "mi" },
+        { "pos": 13, "primary": "fa" },
+        { "pos": 14, "primary": "so" }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Petit Planet Recipes Wiki — All 8 Music Tiles, How to Get & Layout",
+      "url": "https://petitplanetrecipes.wiki/guides/music-tiles/",
+      "kind": "wiki",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "label": "星布谷地 BWIKI — 音乐地砖哆 / 啦",
+      "url": "https://wiki.biligame.com/xbgd/%E9%9F%B3%E4%B9%90%E5%9C%B0%E7%A0%96%E5%93%86",
+      "kind": "wiki",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "label": "Tooltip.gg — Civilla's Prize Wheel Rules & Prizes",
+      "url": "https://tooltip.gg/petit-planet/locations/civillas-prize-wheel/",
+      "kind": "wiki"
+    },
+    {
+      "label": "GameWith — 街乐果冻获取方法与用途",
+      "url": "https://gamewith.ai/petitplanet/zh-hans/articles/bazaar-jelly",
+      "kind": "guide",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "label": "TrendsMask — Final Beta Sell Price Reference (70 Dough)",
+      "url": "https://trendsmask.com/how-to-get-do-re-mi-tiles-petit-planet-9088210.html",
+      "kind": "community",
+      "updatedAt": "2026-12-09"
+    }
+  ]
+}

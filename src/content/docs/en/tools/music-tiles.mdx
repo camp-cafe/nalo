@@ -1,0 +1,28 @@
+---
+title: Music Tile Composer & Blueprint Planner
+description: Compose and preview Petit Planet melodies with all 8 Music Tiles (Do–Do'), simulate real walk/run speeds, plan dual-column seam chords, check shopping totals, and export crisp PNG blueprints.
+tableOfContents: false
+pagefind: true
+---
+
+import MusicTileComposer from '../../../../components/tools/MusicTileComposer.tsx';
+import musicTilesData from '../../../../data/music-tiles.json';
+
+Sketch your <em>Petit Planet</em> melodies with the 8 game-colored Music Tiles, audition them at real walking and running speeds, and export a ready-to-build blueprint PNG with your Dough shopping list. Drafts autosave safely in your browser and can be shared via a compact URL hash.
+
+<div class="nc-tool-wide not-content">
+  <MusicTileComposer client:load data={musicTilesData} locale="en" />
+</div>
+
+<details>
+  <summary><strong>Quick Tips & In-Game Mechanics</strong></summary>
+
+- <strong>Single Row vs. Dual Column (Seam Chords)</strong>: Switch to Dual Column mode to place two notes at the same step. In-game, walking straight down the seam between two columns triggers both tiles together.
+- <strong>Half-Tile (0.5) Overlap Check</strong>: Each physical Music Tile occupies <code>1.0 × 1.0</code>. When two notes sit <code>0.5</code> apart on the same row, the composer highlights them with an amber dashed border so you can move one to the second column.
+- <strong>Real Walk & Run Speeds</strong>: At <code>1.0×</code> tempo, playback matches measured game speeds (Walk: <code>3.85s / 20 tiles</code>, Run: <code>2.70s / 20 tiles</code>). Use the multiplier slider anytime to slow down or speed up.
+- <strong>How to Collect</strong>: Music Tiles have no DIY recipe. Earn them from Beat Boogie after hitting the daily 80 Bazaar Jellies cap, or from Civilla&apos;s Hat-Trick Magic Wheel prize bundles.
+- <strong>Offline Blueprint Export</strong>: Exporting a blueprint PNG renders entirely in your browser at 2× sharpness with no server uploads.
+
+</details>
+
+Looking for full price notes, acquisition details, and source references? Head back to the [Music Tiles Archive](/en/archive/music-tiles/).

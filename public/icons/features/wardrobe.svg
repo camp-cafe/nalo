@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="dress-grad" x1="16" y1="22" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFA8B8"/>
+      <stop offset="100%" stop-color="#FF758F"/>
+    </linearGradient>
+  </defs>
+  <!-- Hanger hook -->
+  <path d="M29 14C29 11.5 30.5 10 32.5 10C34.5 10 36 11.5 36 13.2C36 15 32 16 32 18.5" stroke="#5A3E36" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Hanger shoulders -->
+  <path d="M16 25L32 18.5L48 25" stroke="#D99B66" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 25L32 18.5L48 25" stroke="#5A3E36" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cozy dress/sweater -->
+  <path d="M23 23L16 32L21 35L24 31V51C24 52.5 28 53.5 32 53.5C36 53.5 40 52.5 40 51V31L43 35L48 32L41 23C38 24.5 35 25 32 25C29 25 26 24.5 23 23Z" fill="url(#dress-grad)" stroke="#5A3E36" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Collar bow -->
+  <circle cx="32" cy="27" r="2.5" fill="#FFF4D6" stroke="#5A3E36" stroke-width="2"/>
+  <!-- Sparkle -->
+  <path d="M49 14L50.2 17L53 18.2L50.2 19.4L49 22.5L47.8 19.4L45 18.2L47.8 17L49 14Z" fill="#FFD56B" stroke="#5A3E36" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

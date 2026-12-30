@@ -1,0 +1,746 @@
+{
+  "lily_white": {
+    "path": "/game-assets/flowers/lily_white.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/b/b8/351a6r35tx5n7l9eog7ijqhtngutd5m.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 26631
+  },
+  "lily_yellow": {
+    "path": "/game-assets/flowers/lily_yellow.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/e4/sxx9tevg8hq75myvwd30jv9t6wwd36n.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 27497
+  },
+  "lily_teal": {
+    "path": "/game-assets/flowers/lily_teal.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/42/h9ub7y54tpowjml07ktt2m2rp5ftadk.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 41917
+  },
+  "lily_golden_yellow": {
+    "path": "/game-assets/flowers/lily_golden_yellow.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/1d/186bsna7v6h07b1h7u7cte4v5t8k3gd.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 38091
+  },
+  "lily_mauve": {
+    "path": "/game-assets/flowers/lily_mauve.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/e3/0nvehj2o4ftx1ytwhhg18etjwixoweq.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 38718
+  },
+  "lily_black_velvet": {
+    "path": "/game-assets/flowers/lily_black_velvet.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/52/j7w2n9jhe4ct89ry927khuwn5ebdklf.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 39793
+  },
+  "daisy_white": {
+    "path": "/game-assets/flowers/daisy_white.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/7d/1r4mpp5w7q98ayss96rit76wloszlj4.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 29325
+  },
+  "daisy_yellow": {
+    "path": "/game-assets/flowers/daisy_yellow.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/ed/1vumgic7raqp08rfoqe60j10yb034l4.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 25747
+  },
+  "daisy_teal": {
+    "path": "/game-assets/flowers/daisy_teal.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/90/60666wk064uy28c7tg0qef6uo3tm6ly.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 37761
+  },
+  "daisy_pastel_pink": {
+    "path": "/game-assets/flowers/daisy_pastel_pink.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/40/nawdxb2rpavzvrdet2roonagel62lce.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 35417
+  },
+  "daisy_lime": {
+    "path": "/game-assets/flowers/daisy_lime.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/2d/jf8nuntdwi6z2rwy0ji8905xp4en5gk.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 33045
+  },
+  "daisy_violet": {
+    "path": "/game-assets/flowers/daisy_violet.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/4c/0nx1acp1nua9ba84te77ubdskjrvwni.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 36107
+  },
+  "mooncycle_rose_pink": {
+    "path": "/game-assets/flowers/mooncycle_rose_pink.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/c4/95hew0kridsxuqtvczwdqyffpqgzjxg.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 27726
+  },
+  "mooncycle_rose_blue": {
+    "path": "/game-assets/flowers/mooncycle_rose_blue.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/ad/4ctnmjuowbi4pi7z9rw80k85ix1fc1d.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 28143
+  },
+  "mooncycle_rose_teal": {
+    "path": "/game-assets/flowers/mooncycle_rose_teal.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/ef/ducn4yyj0x0idbx1s9hwzhhlthkf9b7.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 40660
+  },
+  "mooncycle_rose_mauve": {
+    "path": "/game-assets/flowers/mooncycle_rose_mauve.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/f/ff/90cuj4buxa2jfpl2ysb2gf7t5s4mkq4.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 36783
+  },
+  "mooncycle_rose_cream": {
+    "path": "/game-assets/flowers/mooncycle_rose_cream.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/d/d0/e0ocimeyjr7xxsx1ujac1hvn7upm54x.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 33624
+  },
+  "mooncycle_rose_black_velvet": {
+    "path": "/game-assets/flowers/mooncycle_rose_black_velvet.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/04/3d5p96r1beeoi95cb9m1dcg8ljd7q10.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 35950
+  },
+  "sunflower_red": {
+    "path": "/game-assets/flowers/sunflower_red.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/6/6c/6rpklq19wvmjnngd3pddge3ycgkg4aj.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 40820
+  },
+  "sunflower_yellow": {
+    "path": "/game-assets/flowers/sunflower_yellow.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/a9/sv1pp4uph1eym6dok8okcfyfx0r5izt.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 39731
+  },
+  "sunflower_green": {
+    "path": "/game-assets/flowers/sunflower_green.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/c4/e66lo698ychomjzuvizndh4pu6x7z8f.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 41461
+  },
+  "sunflower_tangerine": {
+    "path": "/game-assets/flowers/sunflower_tangerine.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3a/ohtbdkzvxmgo9jzzekov0m06yzrx087.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 50016
+  },
+  "sunflower_cream": {
+    "path": "/game-assets/flowers/sunflower_cream.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/46/bd9hhfeyga32n6d0l8m9gdolnnvny6i.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 49657
+  },
+  "sunflower_pastel_pink": {
+    "path": "/game-assets/flowers/sunflower_pastel_pink.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/0d/fll3e89ufidiiryjer2noguwvj1sp6o.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 50512
+  },
+  "king_protea_purple": {
+    "path": "/game-assets/flowers/king_protea_purple.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3b/4i9kbban5p2p4ma0wtz2i30b3re76cs.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 40688
+  },
+  "king_protea_white": {
+    "path": "/game-assets/flowers/king_protea_white.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/cc/iczxeroh0704cbh0wu5e6pbsiifji5x.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 40762
+  },
+  "king_protea_red": {
+    "path": "/game-assets/flowers/king_protea_red.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/19/64x0f5a2e83l1t3iv6zqty6ruofldg3.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 41096
+  },
+  "king_protea_blush": {
+    "path": "/game-assets/flowers/king_protea_blush.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/44/0d8afr1lmoo2lcn4ngvaw2o9qk5gyjf.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 48289
+  },
+  "king_protea_russet": {
+    "path": "/game-assets/flowers/king_protea_russet.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/39/e7643ud7m3hrhifvlwjpc6dre1kn89d.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 46521
+  },
+  "king_protea_sunset": {
+    "path": "/game-assets/flowers/king_protea_sunset.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/28/q4nrmcx5mmh938rotkhax0sxup9jur4.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 45937
+  },
+  "amaryllis_orange": {
+    "path": "/game-assets/flowers/amaryllis_orange.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3f/szrpf60jkfaoibyit3qsjek0n592trx.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 34664
+  },
+  "amaryllis_red": {
+    "path": "/game-assets/flowers/amaryllis_red.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/8a/t34hhoxqv7qj1zaymaxw8r7cgi324fu.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 36312
+  },
+  "amaryllis_white": {
+    "path": "/game-assets/flowers/amaryllis_white.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/cb/gg0fat9zajjqvigg42jo2irdv6bexq6.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 36617
+  },
+  "amaryllis_canary": {
+    "path": "/game-assets/flowers/amaryllis_canary.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/8d/k1sdlkxo5hpm5fz4ungasb83a3un52d.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 39837
+  },
+  "amaryllis_blush": {
+    "path": "/game-assets/flowers/amaryllis_blush.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/5b/agmm4p2yqaszmr2gif5nhyf8ajtm5xg.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 38039
+  },
+  "amaryllis_lime": {
+    "path": "/game-assets/flowers/amaryllis_lime.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/99/iteg7ofv62bp1b1sbl72wh7e3ngg8zu.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 43279
+  },
+  "canna_orange": {
+    "path": "/game-assets/flowers/canna_orange.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/e0/qcs6zygxwmxd391w98bswvg9py03qou.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 38415
+  },
+  "canna_yellow": {
+    "path": "/game-assets/flowers/canna_yellow.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/73/8h5wbf1ju4frrxee6q2jvctz58a0rn3.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 37937
+  },
+  "canna_red": {
+    "path": "/game-assets/flowers/canna_red.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/ab/ista5m7aqdch4zs3fj79hrve7gtska2.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 36436
+  },
+  "canna_saffron": {
+    "path": "/game-assets/flowers/canna_saffron.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/13/att4w7c8xfydksidd56gdnk43jw8y76.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 38249
+  },
+  "canna_blush": {
+    "path": "/game-assets/flowers/canna_blush.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/57/n70lscxkyv2046w1b0auz3jwofuf1wv.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 35669
+  },
+  "canna_jade_gold": {
+    "path": "/game-assets/flowers/canna_jade_gold.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3b/sxe0y5wp3038vu2iwd1fuzsynlzeewr.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 36684
+  },
+  "canna_champagne": {
+    "path": "/game-assets/flowers/canna_champagne.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3e/siqoqe4k01jllakxqhob685wkubnbzr.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 34149
+  },
+  "bellflower_white": {
+    "path": "/game-assets/flowers/bellflower_white.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/10/7ikxp19n540pytzcynqv9uw4kg2t2l4.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 21446
+  },
+  "bellflower_teal": {
+    "path": "/game-assets/flowers/bellflower_teal.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/16/7u37nomcgh4b61s6kube8zanioa7ukj.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 21253
+  },
+  "bellflower_yellow": {
+    "path": "/game-assets/flowers/bellflower_yellow.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/53/2y2yamnt2t5s3vc0oxbinu7busnx4bq.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 28503
+  },
+  "bellflower_coral": {
+    "path": "/game-assets/flowers/bellflower_coral.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/5c/83ihh8n3k8p8yr5puyebssidin79ggv.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 45060
+  },
+  "bellflower_sky_blue": {
+    "path": "/game-assets/flowers/bellflower_sky_blue.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/2f/7vgrm7xywhdqnxigocerkd5g8wf0tti.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 46246
+  },
+  "bellflower_rose_pink": {
+    "path": "/game-assets/flowers/bellflower_rose_pink.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/9f/6z8z8mx4if4crxm45ey1qm16zn7fx6n.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 46964
+  },
+  "bellflower_starlace": {
+    "path": "/game-assets/flowers/bellflower_starlace.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/11/bc8iuxxkrlgll89ldnvctuzstei1q8z.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 45646
+  },
+  "dwarf_dahlia_yellow": {
+    "path": "/game-assets/flowers/dwarf_dahlia_yellow.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/ae/aiyjj00jd2rmpgwsgfpe8fpmtgn77xb.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 34872
+  },
+  "dwarf_dahlia_orange": {
+    "path": "/game-assets/flowers/dwarf_dahlia_orange.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/d/d4/b1nzyn9c2vr441ounrea4lzuo10wjrb.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 34912
+  },
+  "dwarf_dahlia_teal": {
+    "path": "/game-assets/flowers/dwarf_dahlia_teal.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/8f/efa0lmvzbztz58oohab2wurn545rcfq.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 48439
+  },
+  "dwarf_dahlia_cream": {
+    "path": "/game-assets/flowers/dwarf_dahlia_cream.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/54/q58clx76vwte6cogy783yn2ikmq97it.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 41563
+  },
+  "dwarf_dahlia_pastel_pink": {
+    "path": "/game-assets/flowers/dwarf_dahlia_pastel_pink.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/00/rn37g3t13k1ahubg8wvtmutimsu56zs.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 40328
+  },
+  "dwarf_dahlia_amethyst": {
+    "path": "/game-assets/flowers/dwarf_dahlia_amethyst.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/1d/4lalhgvvg74niykzfi05hroqdic79be.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 44719
+  },
+  "dwarf_dahlia_blush": {
+    "path": "/game-assets/flowers/dwarf_dahlia_blush.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/a6/knc8ttkxo9baotxkaftdik6btcs2rrj.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 39549
+  },
+  "stock_purple": {
+    "path": "/game-assets/flowers/stock_purple.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/e0/rky773cwjcwtwy9xa7et9dt0pp0ko7m.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 27354
+  },
+  "stock_pink": {
+    "path": "/game-assets/flowers/stock_pink.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/6/6d/r43zasucqhf12k34yu65v3ffa3y5hh0.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 27181
+  },
+  "stock_teal": {
+    "path": "/game-assets/flowers/stock_teal.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/43/9n4r277kyk7dvjsp0cgm5cnzrc2jzi6.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 36045
+  },
+  "stock_fuchsia": {
+    "path": "/game-assets/flowers/stock_fuchsia.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/9a/k5xsyyciq3bul82vx0c7vejbxmadgoo.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 44843
+  },
+  "stock_primrose": {
+    "path": "/game-assets/flowers/stock_primrose.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/ce/bksouvmgp5z0xz50dovqs7tloti6viu.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 43537
+  },
+  "stock_twilight": {
+    "path": "/game-assets/flowers/stock_twilight.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/8c/83vdrlnfvnvpc7tagfqs66ujgvs1y6c.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 45471
+  },
+  "stock_dusty": {
+    "path": "/game-assets/flowers/stock_dusty.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/a0/4d7dnh2t5tvn8n1bysctwvj2sc5ef1j.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 45669
+  },
+  "stock_nightstar": {
+    "path": "/game-assets/flowers/stock_nightstar.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/1e/ghqgnroj3lywrh8yqkvbh8w41wqxvlk.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 33452
+  },
+  "moss_rose_white": {
+    "path": "/game-assets/flowers/moss_rose_white.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3e/q46ud1y1p5ab18ssja5dzmuxdbygyhn.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 36801
+  },
+  "moss_rose_purple": {
+    "path": "/game-assets/flowers/moss_rose_purple.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/54/2ci2cwthvorwa4760q1npys7cu3b290.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 36225
+  },
+  "moss_rose_yellow": {
+    "path": "/game-assets/flowers/moss_rose_yellow.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/2b/68kj9dvocii39wtir9yw5v8titz66xu.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 34789
+  },
+  "moss_rose_fuchsia": {
+    "path": "/game-assets/flowers/moss_rose_fuchsia.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/21/pbgg6af6vuq25fg0ko4n3ooolgdsapx.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 41672
+  },
+  "moss_rose_tangerine": {
+    "path": "/game-assets/flowers/moss_rose_tangerine.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/ad/8iasd5snqqcd2xbcg518jvimxyr8zcs.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 39721
+  },
+  "moss_rose_blush": {
+    "path": "/game-assets/flowers/moss_rose_blush.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/5a/0m2io6hgsw1ob1j8i3qc1gc6xdj713a.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 37677
+  },
+  "moss_rose_alpenglow": {
+    "path": "/game-assets/flowers/moss_rose_alpenglow.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/70/8leqolrm7vxeulbvapq0ni6kczcmdxd.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 41028
+  },
+  "moss_rose_amberglow": {
+    "path": "/game-assets/flowers/moss_rose_amberglow.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/d/d6/l745orkhvj2a6lm5r5st3710b4drpst.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 40231
+  },
+  "agapanthus_blue": {
+    "path": "/game-assets/flowers/agapanthus_blue.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/77/12frah301ombsiw6rfg5v9t1drcq48k.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 52937
+  },
+  "agapanthus_purple": {
+    "path": "/game-assets/flowers/agapanthus_purple.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/0d/dxg0atbqqa9rdkv9rxcia5691r5s28m.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 54075
+  },
+  "agapanthus_white": {
+    "path": "/game-assets/flowers/agapanthus_white.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/02/onc9dw7qg13i2o45hblpn87z7aqy3ek.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 54333
+  },
+  "agapanthus_blue_ice": {
+    "path": "/game-assets/flowers/agapanthus_blue_ice.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/52/fux4gsnxrdh00f1na6ky9abxjj06q4t.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 57526
+  },
+  "agapanthus_blush": {
+    "path": "/game-assets/flowers/agapanthus_blush.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/92/886x49l3z793x04bgzb7vtwu9qywlmr.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 57093
+  },
+  "agapanthus_baby_blue": {
+    "path": "/game-assets/flowers/agapanthus_baby_blue.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/10/3u8h3hf9iuth2g1gwwiem4qnw2whjhk.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 56238
+  },
+  "agapanthus_black_velvet": {
+    "path": "/game-assets/flowers/agapanthus_black_velvet.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/2b/87pn62n5gthywzjco01ajfvz3eqio9u.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 57160
+  },
+  "winter_adonis_orange": {
+    "path": "/game-assets/flowers/winter_adonis_orange.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/10/mbvme517f6tmoxzs2sb3fu25m6pbgj5.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 41353
+  },
+  "winter_adonis_red": {
+    "path": "/game-assets/flowers/winter_adonis_red.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/b/b4/9kg0w9hj1im0i94guk11wj8daily4iz.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 41006
+  },
+  "winter_adonis_white": {
+    "path": "/game-assets/flowers/winter_adonis_white.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/19/b2747iy86upq47us3r83549e33snn04.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 41434
+  },
+  "winter_adonis_cream": {
+    "path": "/game-assets/flowers/winter_adonis_cream.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/5a/kwhwgegflj9ttmko1jjlm7zvmd4tz6b.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 47696
+  },
+  "winter_adonis_blush": {
+    "path": "/game-assets/flowers/winter_adonis_blush.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/6/6d/l8d7t5ews8h8e0iycrp26yselet8jxk.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 47668
+  },
+  "winter_adonis_sky_blue": {
+    "path": "/game-assets/flowers/winter_adonis_sky_blue.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/f/f9/8w2ivq1rtkyjnhzqm7q4h1jqa49dh5b.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 48287
+  },
+  "winter_adonis_frostwhite": {
+    "path": "/game-assets/flowers/winter_adonis_frostwhite.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/84/7o96wm07m38aej75njifx8pdakm851l.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 48498
+  },
+  "petunia_white": {
+    "path": "/game-assets/flowers/petunia_white.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/52/6mpvx0ejddc2xlv5ribcs2mon9bajdy.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 33502
+  },
+  "petunia_red": {
+    "path": "/game-assets/flowers/petunia_red.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/49/6p6zoaevrmf0b8casxay6e2o8ip0gia.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 33924
+  },
+  "petunia_purple": {
+    "path": "/game-assets/flowers/petunia_purple.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/a3/ijobba0whgtlcpvat7oj5etmxn656k1.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 34692
+  },
+  "petunia_lavender": {
+    "path": "/game-assets/flowers/petunia_lavender.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/b/be/pxbvvgswp8gdoxg7dayc91gy5jnkv9j.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 35150
+  },
+  "petunia_dawn": {
+    "path": "/game-assets/flowers/petunia_dawn.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/5d/1k47fwdi9bxl0qri1ax57z3a2w4vl0c.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 34301
+  },
+  "petunia_sky_blue": {
+    "path": "/game-assets/flowers/petunia_sky_blue.png",
+    "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/6/6c/2a52h34nckzend8ka2ggxei401cqgvr.png",
+    "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+    "width": 256,
+    "height": 256,
+    "bytes": 37838
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="msg-bg" x1="10" y1="12" x2="54" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#FFE6B3"/>
+    </linearGradient>
+  </defs>
+  <!-- Speech bubble -->
+  <path d="M12 29C12 19.6112 20.9543 12 32 12C43.0457 12 52 19.6112 52 29C52 38.3888 43.0457 46 32 46C28.8 46 25.7 45.35 23 44.2L14.5 50.5C13.2 51.4 11.4 50.3 11.8 48.8L14.2 39.8C12.8 36.6 12 32.9 12 29Z" fill="url(#msg-bg)" stroke="#5A3E36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Highlight -->
+  <path d="M20 18.5C23.5 16.5 27.5 15.8 31.5 15.8" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.8"/>
+  <!-- Three warm dots -->
+  <circle cx="22.5" cy="29.5" r="3" fill="#FF8FA3" stroke="#5A3E36" stroke-width="2"/>
+  <circle cx="32" cy="29.5" r="3" fill="#FFD56B" stroke="#5A3E36" stroke-width="2"/>
+  <circle cx="41.5" cy="29.5" r="3" fill="#8CE0FF" stroke="#5A3E36" stroke-width="2"/>
+</svg>

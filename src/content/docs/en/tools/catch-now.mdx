@@ -1,0 +1,22 @@
+---
+title: Catch Now Creature Filter
+description: Filter Petit Planet fish, bugs, and shore-dwellers by region, weather, time, and season, track caught progress locally, and compare base Dough prices.
+---
+
+import CatchNow from '../../../../components/tools/CatchNow.tsx';
+import creaturesData from '../../../../data/creatures.json';
+
+<div class="nc-tool-wide not-content">
+  <CatchNow client:load data={creaturesData} locale="en" />
+</div>
+
+## Related Guide
+
+- [Creatures Overview &amp; Spawn Mechanics](/en/archive/creatures-overview/) — Database counts, five-factor spawn rules, rain/snow exclusives, and Snowfall Season H84 limited creatures
+
+## Notes
+
+- Checked items are saved locally in your browser and persist across reloads without being uploaded.
+- The Weather Clock only changes lighting visuals and does not affect creature spawns; day and night windows switch at 06:00 and 18:00 server time.
+- Base prices are shown in Dough. Entries with no confirmed price display a dash and sort to the bottom.
+- Some species also require cumulative capture milestones or matching Vignettes before they spawn. See the companion overview guide above for details.

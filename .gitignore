@@ -21,4 +21,4 @@ pnpm-debug.log*
 Thumbs.db
 
 # Local icon source files (not needed for site build)
-icons/
+/icons/

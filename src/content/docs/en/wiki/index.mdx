@@ -1,0 +1,532 @@
+---
+title: Petit Planet Encyclopedia Portal
+description: High-density BWIKI-style portal for Cafe Untamed — stats ribbon, current events and daily server reset countdown, boxed system directories, featured neighbors, interactive tools, and changelog.
+---
+
+import '../../../../components/wiki/wiki-portal.css';
+import EvidenceBadge from '../../../../components/wiki/EvidenceBadge.astro';
+import Navbox from '../../../../components/wiki/Navbox.astro';
+import ResetCountdown from '../../../../components/wiki/ResetCountdown.tsx';
+import WikiSectionBox from '../../../../components/wiki/WikiSectionBox.astro';
+import eventsData from '../../../../data/events.json';
+import flowersData from '../../../../data/flowers.json';
+import musicTilesData from '../../../../data/music-tiles.json';
+import neighborsData from '../../../../data/neighbors.json';
+import vignettesData from '../../../../data/vignettes.json';
+
+export const animalNeighborCount = neighborsData.neighbors.filter(
+  (n) => !['bazaar', 'planet'].includes(n.galaxy)
+).length;
+export const totalCharacterCount = neighborsData.neighbors.length;
+export const totalVignetteFootprints = vignettesData.totalFootprints.toLocaleString('en-US');
+
+<div class="nc-wiki-wide not-content">
+  <div class="nc-wiki-intro">
+    <div class="nc-wiki-intro-main">
+      <span class="nc-wiki-intro-icon" aria-hidden="true">
+        <img src="/icons/features/cafe.svg" alt="" width="24" height="24" loading="eager" />
+      </span>
+      <p class="nc-wiki-intro-text">
+        Nalo's Almanac Index: every system sorted by object type for fast lookup. Each claim carries a verification badge so official facts stay clearly separated from beta records.
+      </p>
+    </div>
+    <div class="nc-wiki-intro-meta">
+      <a class="nc-wiki-chip-link" href="/en/preface/editorial-guide/">Editorial Guide</a>
+      <a class="nc-wiki-chip-link" href="/en/preface/roadmap/">Roadmap</a>
+      <a class="nc-wiki-chip-link" href="/en/tools/">Tools Hub</a>
+    </div>
+  </div>
+
+  <nav class="nc-stats-ribbon" aria-label="Encyclopedia data stats">
+    <a class="nc-stat-cell" href="/en/tools/flower-breeding/">
+      <span class="nc-stat-value">{flowersData.totalSpecies} / {flowersData.totalColors}</span>
+      <span class="nc-stat-label">Flowers & Colors</span>
+      <span class="nc-stat-sub">Database verified</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/archive/creatures-overview/">
+      <span class="nc-stat-value">317+</span>
+      <span class="nc-stat-label">Creatures</span>
+      <span class="nc-stat-sub">269 Core + 48 Snowfall</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/archive/farming-and-cooking/">
+      <span class="nc-stat-value">153</span>
+      <span class="nc-stat-label">Dishes & Recipes</span>
+      <span class="nc-stat-sub">6 life buffs</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/archive/vignettes/">
+      <span class="nc-stat-value">{vignettesData.totalCount}</span>
+      <span class="nc-stat-label">Vignettes</span>
+      <span class="nc-stat-sub">{totalVignetteFootprints} Footprints</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/archive/music-tiles/">
+      <span class="nc-stat-value">{musicTilesData.tiles.length}</span>
+      <span class="nc-stat-label">Music Tiles</span>
+      <span class="nc-stat-sub">C4–C5 octave</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/neighbors/villagers/">
+      <span class="nc-stat-value">{animalNeighborCount}</span>
+      <span class="nc-stat-label">Animal Neighbors</span>
+      <span class="nc-stat-sub">{totalCharacterCount} total profiles</span>
+    </a>
+  </nav>
+
+  <div class="nc-wiki-dashboard">
+    <div class="nc-wiki-col-main">
+      <ResetCountdown
+        client:load
+        locale="en"
+        servers={eventsData.servers}
+        events={eventsData.events}
+        updatedAt={eventsData.updatedAt}
+      />
+
+      <WikiSectionBox
+        title="Neighbors & NPCs"
+        icon="/icons/features/neighbors.svg"
+        count={`${totalCharacterCount} profiles`}
+        moreHref="/en/neighbors/villagers/"
+        moreLabel="Directory"
+        tone="default"
+        groups={[
+          {
+            label: 'Quick Index',
+            links: [
+              { text: 'Animal Neighbors Overview', href: '/en/neighbors/villagers/' },
+              { text: 'Gift & Bond Guide', href: '/en/neighbors/villager-profiles/', badge: 'Top', badgeTone: 'tool' },
+            ],
+          },
+          {
+            label: 'Bazaar',
+            links: [
+              { text: 'Nalo (Cafe Untamed)', href: '/en/neighbors/nalo/' },
+              { text: 'Goodman / Riffe / Aleo / Civilla / Fella / Nimue', href: '/en/neighbors/plaza-ai/' },
+            ],
+          },
+          {
+            label: 'Planet Base',
+            links: [
+              { text: 'Mobai', href: '/en/neighbors/mobai/' },
+              { text: 'Elsasani', href: '/en/neighbors/elsasani/' },
+              { text: 'Glenn (Dough Shop)', href: '/en/neighbors/glenn/' },
+              { text: 'Mors', href: '/en/neighbors/mors/' },
+              { text: 'Trixie', href: '/en/neighbors/trixie/' },
+            ],
+          },
+          {
+            label: 'Hexia',
+            links: [
+              { text: 'Yunguo', href: '/en/neighbors/yunguo/' },
+              { text: 'Isaki', href: '/en/neighbors/isaki/' },
+              { text: 'Dorjelang', href: '/en/neighbors/dorjelang/' },
+              { text: 'Manna', href: '/en/neighbors/manna/' },
+              { text: 'Heyu', href: '/en/neighbors/heyu/', badge: 'Ltd', badgeTone: 'limited' },
+            ],
+          },
+          {
+            label: 'Taffeh',
+            links: [
+              { text: 'Safiri', href: '/en/neighbors/safiri/' },
+              { text: 'Harpeno', href: '/en/neighbors/harpeno/' },
+              { text: 'Tika', href: '/en/neighbors/tika/' },
+            ],
+          },
+          {
+            label: 'Norvan',
+            links: [
+              { text: 'Medowlyn', href: '/en/neighbors/medowlyn/', badge: 'Ltd', badgeTone: 'limited' },
+              { text: 'Rebella', href: '/en/neighbors/rebella/', badge: 'Ltd', badgeTone: 'limited' },
+              { text: 'Frostia', href: '/en/neighbors/frostia/', badge: 'Beta', badgeTone: 'beta' },
+            ],
+          },
+          {
+            label: 'Pashah',
+            links: [
+              { text: 'Nerina', href: '/en/neighbors/nerina/', badge: 'Beta', badgeTone: 'beta' },
+            ],
+          },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="Ecology & Creatures"
+        icon="/icons/features/fishing.svg"
+        count="317+ species"
+        moreHref="/en/archive/creatures-overview/"
+        moreLabel="Overview"
+        tone="sky"
+        links={[
+          { text: 'Creatures Overview & Spawn Rules', href: '/en/archive/creatures-overview/', badge: 'New', badgeTone: 'new' },
+          { text: 'Fish (139–140)', href: '/en/archive/creatures-overview/' },
+          { text: 'Bugs (96–98)', href: '/en/archive/creatures-overview/' },
+          { text: 'Shoreline (82–87)', href: '/en/archive/creatures-overview/' },
+          { text: 'Snowfall H84 Creatures (48)', href: '/en/chronicle/festivals-snowfall/', badge: 'Season', badgeTone: 'limited' },
+          { text: 'Planet Ecology & Biomes', href: '/en/archive/planet-life/' },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="Farming & Flowers"
+        icon="/icons/features/farming.svg"
+        count="14 / 93"
+        moreHref="/en/archive/farming-and-cooking/"
+        moreLabel="Archive"
+        tone="leaf"
+        links={[
+          { text: 'Hybrids & Luca Arbor Lv.1–40', href: '/en/archive/farming-and-cooking/' },
+          { text: 'Flower Breeding Calculator', href: '/en/tools/flower-breeding/', badge: 'Tool', badgeTone: 'tool' },
+          { text: '3×3 Mutations & Jumbo Crops', href: '/en/archive/farming-and-cooking/' },
+          { text: 'Flower Dye Color Families', href: '/en/archive/hair-dye/' },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="Cooking & Cafe Untamed"
+        icon="/icons/features/cafe.svg"
+        count="153 dishes"
+        moreHref="/en/archive/cafe-menu/"
+        moreLabel="Menu"
+        tone="accent"
+        links={[
+          { text: 'Cafe Untamed Menu & Rules', href: '/en/archive/cafe-menu/' },
+          { text: '153 Dishes & 6 Buff Families', href: '/en/archive/farming-and-cooking/' },
+          { text: 'Nalo Favorites & Counter Notes', href: '/en/neighbors/nalo/' },
+          { text: 'Gift-Ready Recipe Lookup', href: '/en/neighbors/villager-profiles/' },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="Decor, Vignettes & Hair Dye"
+        icon="/icons/features/decor.svg"
+        count="38 vignettes"
+        moreHref="/en/archive/vignettes/"
+        moreLabel="Vignettes"
+        tone="default"
+        links={[
+          { text: 'Music Tiles Archive (8 Notes · Dough)', href: '/en/archive/music-tiles/', badge: 'New', badgeTone: 'new' },
+          { text: 'Music Tile Sequencer', href: '/en/tools/music-tiles/', badge: 'Tool', badgeTone: 'tool' },
+          { text: 'Vignettes & Decorating Skill (38)', href: '/en/archive/vignettes/', badge: 'New', badgeTone: 'new' },
+          { text: 'Spellbound Salon & Hair Dye', href: '/en/archive/hair-dye/', badge: 'New', badgeTone: 'new' },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="Starsea Voyages & Planets"
+        icon="/icons/features/star-sea.svg"
+        moreHref="/en/archive/starsea-voyages/"
+        moreLabel="Voyages"
+        tone="sky"
+        links={[
+          { text: 'Starsea Voyages & Islets', href: '/en/archive/starsea-voyages/' },
+          { text: 'Shops & Currencies', href: '/en/archive/shops-and-currencies/' },
+          { text: 'Planet Life & Daily Loops', href: '/en/archive/planet-life/' },
+          { text: '2026 Global Launch Archive', href: '/en/chronicle/launch-notes/' },
+          { text: 'Glenn Shop & Dough Economy', href: '/en/neighbors/glenn/' },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="Chronicle & Traveler Stories"
+        icon="/icons/general/calendar.svg"
+        moreHref="/en/chronicle/timeline/"
+        moreLabel="Timeline"
+        tone="default"
+        groups={[
+          {
+            label: 'History & Events',
+            links: [
+              { text: 'Beta to Launch Timeline', href: '/en/chronicle/timeline/' },
+              { text: 'Season of Snowfall & Festivals', href: '/en/chronicle/festivals-snowfall/', badge: 'New', badgeTone: 'new' },
+              { text: '2026 Launch Archive', href: '/en/chronicle/launch-notes/' },
+              { text: 'Official Patches & Fixes', href: '/en/chronicle/launch-patches/' },
+              { text: 'Interviews & Tech Notes', href: '/en/chronicle/behind-the-scenes/' },
+              { text: 'Community Memes & Moments', href: '/en/chronicle/community-memes/' },
+            ],
+          },
+          {
+            label: 'Stories',
+            links: [
+              { text: 'Preface', href: '/en/stories/preface/' },
+              { text: 'Midnight Bar', href: '/en/stories/midnight-bar/' },
+              { text: 'Icebreaker', href: '/en/stories/icebreaker/' },
+              { text: 'Reunion', href: '/en/stories/reunion/' },
+              { text: 'Shenanigans', href: '/en/stories/shenanigans/' },
+              { text: 'Echoes', href: '/en/stories/echoes/' },
+              { text: 'Snowfall Memories', href: '/en/stories/snowfall-memories/' },
+            ],
+          },
+          {
+            label: 'Site Docs',
+            links: [
+              { text: 'About Cafe Untamed', href: '/en/preface/about/' },
+              { text: 'Editorial & Citation Guide', href: '/en/preface/editorial-guide/' },
+              { text: 'Content Roadmap', href: '/en/preface/roadmap/' },
+            ],
+          },
+        ]}
+      />
+    </div>
+
+    <aside class="nc-wiki-col-side">
+      <WikiSectionBox
+        title="Quick Tools"
+        icon="/icons/general/settings.svg"
+        moreHref="/en/tools/"
+        moreLabel="All Tools"
+        tone="accent"
+      >
+        <div class="nc-tool-stack">
+          <a class="nc-tool-tile" href="/en/tools/music-tiles/">
+            <span class="nc-tool-tile-icon" aria-hidden="true">
+              <img src="/icons/general/star.svg" alt="" width="22" height="22" loading="lazy" />
+            </span>
+            <span class="nc-tool-tile-body">
+              <span class="nc-tool-tile-top">
+                <span class="nc-tool-tile-title">Music Tile Sequencer</span>
+                <span class="nc-tool-tile-badge">Live</span>
+              </span>
+              <span class="nc-tool-tile-desc">8-note grid · walk/run tempo audio · preset songs</span>
+            </span>
+            <svg class="nc-tool-tile-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+          </a>
+
+          <a class="nc-tool-tile" href="/en/tools/flower-breeding/">
+            <span class="nc-tool-tile-icon" aria-hidden="true">
+              <img src="/icons/features/farming.svg" alt="" width="22" height="22" loading="lazy" />
+            </span>
+            <span class="nc-tool-tile-body">
+              <span class="nc-tool-tile-top">
+                <span class="nc-tool-tile-title">Flower Breeding Calculator</span>
+                <span class="nc-tool-tile-badge">Live</span>
+              </span>
+              <span class="nc-tool-tile-desc">14 species · 93 colors · watering & dye lookup</span>
+            </span>
+            <svg class="nc-tool-tile-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+          </a>
+
+          <a class="nc-tool-tile" href="/en/tools/">
+            <span class="nc-tool-tile-icon" aria-hidden="true">
+              <img src="/icons/general/explore.svg" alt="" width="22" height="22" loading="lazy" />
+            </span>
+            <span class="nc-tool-tile-body">
+              <span class="nc-tool-tile-top">
+                <span class="nc-tool-tile-title">Tools Workshop</span>
+                <span class="nc-tool-tile-badge" data-tone="hub">Roadmap</span>
+              </span>
+              <span class="nc-tool-tile-desc">Catch Now, Recipe Finder, Vignette Grid & Hair Dye Sim</span>
+            </span>
+            <svg class="nc-tool-tile-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+          </a>
+        </div>
+      </WikiSectionBox>
+
+      <WikiSectionBox
+        title="Featured Neighbors"
+        icon="/icons/general/heart.svg"
+        count="7"
+        moreHref="/en/neighbors/villagers/"
+        moreLabel="All"
+        tone="default"
+      >
+        <div class="nc-focus-grid">
+          <a class="nc-focus-card" href="/en/neighbors/nalo/">
+            <span class="nc-focus-avatar" data-galaxy="bazaar" aria-hidden="true">N</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">Nalo</span>
+                <span class="nc-focus-tag" data-tone="host">Host</span>
+              </span>
+              <span class="nc-focus-role">Bazaar · Cafe Owner</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/en/neighbors/heyu/">
+            <span class="nc-focus-avatar" data-galaxy="hexia" aria-hidden="true">H</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">Heyu</span>
+                <span class="nc-focus-tag">Ltd</span>
+              </span>
+              <span class="nc-focus-role">Hexia · Innkeeper</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/en/neighbors/medowlyn/">
+            <span class="nc-focus-avatar" data-galaxy="norvan" aria-hidden="true">M</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">Medowlyn</span>
+                <span class="nc-focus-tag">Ltd</span>
+              </span>
+              <span class="nc-focus-role">Norvan · Plushies</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/en/neighbors/rebella/">
+            <span class="nc-focus-avatar" data-galaxy="norvan" aria-hidden="true">R</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">Rebella</span>
+                <span class="nc-focus-tag">Ltd</span>
+              </span>
+              <span class="nc-focus-role">Norvan · Gem Artisan</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/en/neighbors/yunguo/">
+            <span class="nc-focus-avatar" data-galaxy="hexia" aria-hidden="true">Y</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">Yunguo</span>
+              </span>
+              <span class="nc-focus-role">Hexia · Cultivator</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/en/neighbors/dorjelang/">
+            <span class="nc-focus-avatar" data-galaxy="hexia" aria-hidden="true">D</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">Dorjelang</span>
+              </span>
+              <span class="nc-focus-role">Hexia · Hatmaker</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/en/neighbors/tika/">
+            <span class="nc-focus-avatar" data-galaxy="taffeh" aria-hidden="true">T</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">Tika</span>
+              </span>
+              <span class="nc-focus-role">Taffeh · Agronomy</span>
+            </span>
+          </a>
+        </div>
+      </WikiSectionBox>
+
+      <WikiSectionBox
+        title="Recent Changelog"
+        icon="/icons/general/bell.svg"
+        moreHref="/en/chronicle/timeline/"
+        moreLabel="Timeline"
+        tone="default"
+      >
+        <div class="nc-changelog-list">
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">Add</span>
+            <a class="nc-changelog-link" href="/en/chronicle/festivals-snowfall/">Season of Snowfall & Winter Festivals</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">Add</span>
+            <a class="nc-changelog-link" href="/en/tools/music-tiles/">Music Tile Sequencer & Workshop</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">Add</span>
+            <a class="nc-changelog-link" href="/en/tools/flower-breeding/">Flower Breeding Calculator (14 / 93)</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">Add</span>
+            <a class="nc-changelog-link" href="/en/archive/vignettes/">Vignettes & Decorating Skill (38)</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">Add</span>
+            <a class="nc-changelog-link" href="/en/archive/creatures-overview/">Creatures Overview & Spawn Rules</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">Add</span>
+            <a class="nc-changelog-link" href="/en/archive/hair-dye/">Spellbound Salon & Hair Dye Guide</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type" data-kind="update">Edit</span>
+            <a class="nc-changelog-link" href="/en/archive/music-tiles/">Music Tiles Archive (Dough price check)</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type" data-kind="update">Edit</span>
+            <a class="nc-changelog-link" href="/en/neighbors/villagers/">24 Character & Neighbor Profiles</a>
+          </div>
+        </div>
+      </WikiSectionBox>
+
+      <WikiSectionBox
+        title="Verification Legend"
+        icon="/icons/general/search.svg"
+        moreHref="/en/preface/editorial-guide/"
+        moreLabel="Standards"
+        tone="default"
+      >
+        <div class="nc-ev-legend-wrap">
+          <div class="nc-ev-legend-badges">
+            <EvidenceBadge status="official" locale="en" compact={true} />
+            <EvidenceBadge status="verified" locale="en" compact={true} />
+            <EvidenceBadge status="consensus" locale="en" compact={true} />
+            <EvidenceBadge status="conflicting" locale="en" compact={true} />
+            <EvidenceBadge status="single_source" locale="en" compact={true} />
+            <EvidenceBadge status="beta" locale="en" compact={true} />
+          </div>
+          <p class="nc-ev-legend-note">
+            Hover any badge for full criteria. For citations and corrections, see the <a href="/en/preface/editorial-guide/">Editorial & Citation Guide</a>.
+          </p>
+        </div>
+      </WikiSectionBox>
+    </aside>
+  </div>
+
+  <Navbox
+    title="Cafe Untamed · Encyclopedia Index"
+    groups={[
+      {
+        label: 'Portal & Tools',
+        links: [
+          { text: 'Wiki Portal', href: '/en/wiki/' },
+          { text: 'Tools Workshop', href: '/en/tools/' },
+          { text: 'Music Tile Sequencer', href: '/en/tools/music-tiles/' },
+          { text: 'Flower Breeding Calculator', href: '/en/tools/flower-breeding/' },
+        ],
+      },
+      {
+        label: 'Characters',
+        links: [
+          { text: 'Nalo', href: '/en/neighbors/nalo/' },
+          { text: 'Bazaar Staff', href: '/en/neighbors/plaza-ai/' },
+          { text: 'Mobai', href: '/en/neighbors/mobai/' },
+          { text: 'Glenn', href: '/en/neighbors/glenn/' },
+          { text: 'Neighbors Overview', href: '/en/neighbors/villagers/' },
+          { text: 'Gift & Bond Guide', href: '/en/neighbors/villager-profiles/' },
+        ],
+      },
+      {
+        label: 'Almanac Archives',
+        links: [
+          { text: 'Creatures Overview', href: '/en/archive/creatures-overview/' },
+          { text: 'Farming & Cooking', href: '/en/archive/farming-and-cooking/' },
+          { text: 'Cafe Menu', href: '/en/archive/cafe-menu/' },
+          { text: 'Music Tiles', href: '/en/archive/music-tiles/' },
+          { text: 'Vignettes', href: '/en/archive/vignettes/' },
+          { text: 'Hair Dye', href: '/en/archive/hair-dye/' },
+          { text: 'Planet Ecology', href: '/en/archive/planet-life/' },
+          { text: 'Starsea Voyages', href: '/en/archive/starsea-voyages/' },
+        ],
+      },
+      {
+        label: 'Chronicle & Stories',
+        links: [
+          { text: 'Timeline', href: '/en/chronicle/timeline/' },
+          { text: 'Snowfall & Festivals', href: '/en/chronicle/festivals-snowfall/' },
+          { text: 'Launch Archive', href: '/en/chronicle/launch-notes/' },
+          { text: 'Behind the Scenes', href: '/en/chronicle/behind-the-scenes/' },
+          { text: 'Community Memes', href: '/en/chronicle/community-memes/' },
+          { text: 'Traveler Stories', href: '/en/stories/preface/' },
+          { text: 'Editorial Guide', href: '/en/preface/editorial-guide/' },
+        ],
+      },
+    ]}
+  />
+</div>

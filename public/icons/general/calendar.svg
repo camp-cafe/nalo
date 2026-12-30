@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cal-top" x1="12" y1="14" x2="52" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF9E9E"/>
+      <stop offset="100%" stop-color="#FF758F"/>
+    </linearGradient>
+    <linearGradient id="cal-body" x1="12" y1="24" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#FFECC2"/>
+    </linearGradient>
+  </defs>
+  <!-- Calendar body -->
+  <rect x="11" y="15" width="42" height="38" rx="8" fill="url(#cal-body)" stroke="#5A3E36" stroke-width="3"/>
+  <!-- Top header -->
+  <path d="M11 23C11 18.5817 14.5817 15 19 15H45C49.4183 15 53 18.5817 53 23V27H11V23Z" fill="url(#cal-top)" stroke="#5A3E36" stroke-width="3"/>
+  <!-- Binding rings -->
+  <rect x="20" y="9" width="5" height="10" rx="2.5" fill="#FFD56B" stroke="#5A3E36" stroke-width="2.5"/>
+  <rect x="39" y="9" width="5" height="10" rx="2.5" fill="#FFD56B" stroke="#5A3E36" stroke-width="2.5"/>
+  <!-- Star date mark -->
+  <path d="M32 33L34.2 37.5L39.2 38.2L35.6 41.7L36.5 46.7L32 44.3L27.5 46.7L28.4 41.7L24.8 38.2L29.8 37.5L32 33Z" fill="#FFD56B" stroke="#5A3E36" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

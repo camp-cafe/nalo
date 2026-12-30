@@ -1,0 +1,2459 @@
+{
+  "updatedAt": "2026-12-30",
+  "copyrightNotice": "© miHoYo / HoYoverse — Official game assets archived locally for non-commercial fan wiki reference only.",
+  "summary": {
+    "npcs": 7,
+    "planetNpcs": 5,
+    "neighbors": 12,
+    "musicTiles": 8,
+    "flowers": 93,
+    "creatures": 70,
+    "currencies": 19,
+    "tools": 15,
+    "crops": 17,
+    "cafe": 4,
+    "total": 250
+  },
+  "originalAssets": [
+    {
+      "localPath": "/game-assets/npcs/nalo.png",
+      "category": "npc",
+      "id": "nalo",
+      "entity": {
+        "zh": "娜洛",
+        "en": "Nalo"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/0f/q0szb44rd9r3wxxl9xau27cj6arw0wv.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E5%A8%9C%E6%B4%9B.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 34836,
+      "sha256": "50e5d7e0f74304103c56f2ed503a81354495ca08bf1a027cc57ee5920ac71f6e",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/npcs/aleo.png",
+      "category": "npc",
+      "id": "aleo",
+      "entity": {
+        "zh": "阿莱",
+        "en": "Aleo"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/25/jortivygptwnfxptfx531ntr7faws72.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E9%98%BF%E8%8E%B1.png",
+      "mime": "image/png",
+      "width": 189,
+      "height": 172,
+      "bytes": 25795,
+      "sha256": "ddba66acd93780fd444ebf2172850c2260e14e58f3a45170831280bb92ec06f3",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/npcs/civilla.png",
+      "category": "npc",
+      "id": "civilla",
+      "entity": {
+        "zh": "西薇",
+        "en": "Civilla"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/79/5fqwl5mba4kvc4jzrvrlrcwegfhinej.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E8%A5%BF%E8%96%87.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 33628,
+      "sha256": "26c748639c0d3258f894caaa84d6de9a6f71df99f66ce056ee0fc80ee587f3a5",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "note": "Cross-checked against tooltip.gg/petit-planet/characters/civilla/ (pointed purple wizard hat with yellow star)."
+    },
+    {
+      "localPath": "/game-assets/npcs/gudoman.png",
+      "category": "npc",
+      "id": "gudoman",
+      "entity": {
+        "zh": "谷多曼",
+        "en": "Goodman"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/10/ipcbxt8v6or42kpb9jrjtnsobjev5ml.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E8%B0%B7%E5%A4%9A%E6%9B%BC.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 31111,
+      "sha256": "e23a33075ec2a74bf7abf54f70d527ceb6b75ee293e3ff5d5af5e082a065a16e",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/npcs/fella.png",
+      "category": "npc",
+      "id": "fella",
+      "entity": {
+        "zh": "菲乐",
+        "en": "Fella"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/81/a2yg6st520db5do63cb4ufxm1b40ta8.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E8%8F%B2%E4%B9%90.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 38401,
+      "sha256": "8dc57f3fd3ec268548c940a51164f3f10199d0a6a1672a84608fa60626a0a810",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/npcs/rifu.png",
+      "category": "npc",
+      "id": "rifu",
+      "entity": {
+        "zh": "瑞芙",
+        "en": "Riffe"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/90/gd36ep169p19jduco59nm96s22uvz9p.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E7%91%9E%E8%8A%99.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 38949,
+      "sha256": "14f8975dc3a2d9813b1ced983992f09398375c1f24ca44c16f13e77c39aa4bd9",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/npcs/nimue.webp",
+      "category": "npc",
+      "id": "nimue",
+      "entity": {
+        "zh": "妮妙",
+        "en": "Nimue"
+      },
+      "sourceUrl": "https://cdn.miracleparade.com/icons/80012Npc_Nimue_s.webp",
+      "wikiPage": "https://miracleparade.com/cht/neighbors/nimue",
+      "mime": "image/webp",
+      "width": 210,
+      "height": 210,
+      "bytes": 9232,
+      "sha256": "61b475c5ceb132833b363b32ab5f16765fc74c9a2b067f4e8193e1268c3907be",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "note": "BWIKI file 妮妙.png is a duplicate of Civilla (西薇.png, SHA1 2e8c8284); replaced with verified Nimue sprite from Miracle Parade, cross-checked against tooltip.gg/img/pp/neighbors/nimue.webp."
+    },
+    {
+      "localPath": "/game-assets/neighbors/yunguo.png",
+      "category": "neighbor",
+      "id": "yunguo",
+      "entity": {
+        "zh": "云果",
+        "en": "Yunguo"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/ca/ejs9eooz7fl6v96kxuugwk3aqd5dytc.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E4%BA%91%E6%9E%9C.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 23252,
+      "sha256": "64f1c3970140bfa47f96daf19643930b83cec9623cf8d63d1c2972c54fb5d66e",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/neighbors/tika.png",
+      "category": "neighbor",
+      "id": "tika",
+      "entity": {
+        "zh": "缇卡",
+        "en": "Tika"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/0f/fdyjb2tmkzgwkjgz9mvrdelbgnouau6.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E7%BC%87%E5%8D%A1.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 42682,
+      "sha256": "791f4d4b48b826f27bcaab4bd84e1f3b1e7bfa13bc5aedb8aa4b4d2cddb89858",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/neighbors/safiri.png",
+      "category": "neighbor",
+      "id": "safiri",
+      "entity": {
+        "zh": "萨飞里",
+        "en": "Safiri"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/28/apnbv5xswpvo65xhd25gdgm1pzy73nd.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E8%90%A8%E9%A3%9E%E9%87%8C.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 37982,
+      "sha256": "73a4439975a8c1fcc3259a30d333c2eb41a1602b46d30dd5ea3d2e566e22663b",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/neighbors/harpeno.png",
+      "category": "neighbor",
+      "id": "harpeno",
+      "entity": {
+        "zh": "哈佩诺",
+        "en": "Harpeno"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3e/pymc3htxpbcs3k1uhnr6x1ujizca11q.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E5%93%88%E4%BD%A9%E8%AF%BA.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 32842,
+      "sha256": "8b12aa5c70d1473d1a43b53e7100afe26b3ae6d0444ed34019720ef5cec37d58",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/neighbors/manna.png",
+      "category": "neighbor",
+      "id": "manna",
+      "entity": {
+        "zh": "蛮蛮",
+        "en": "Manna"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/15/h77p2ssxjxpf66hz6jdnwgpe7cdip14.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E8%9B%AE%E8%9B%AE.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 35779,
+      "sha256": "3059e8fa70c412db5214cf86658f7ca2da63d80cf173ca55602de40b327b2486",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/neighbors/isaki.png",
+      "category": "neighbor",
+      "id": "isaki",
+      "entity": {
+        "zh": "伊佐奇",
+        "en": "Isaki"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/78/1b1rsckc6qzq3gdu8nqlgsrne70fyqv.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E4%BC%8A%E4%BD%90%E5%A5%87.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 24822,
+      "sha256": "a51c9747e94be06e9b5823099fbad59f336711c111201c743554425c98480be1",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/neighbors/dorjelang.png",
+      "category": "neighbor",
+      "id": "dorjelang",
+      "entity": {
+        "zh": "多杰朗",
+        "en": "Dorjelang"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/5b/ogj04rpsftubqr1o7zdgt5wdhlog5uf.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E5%A4%9A%E6%9D%B0%E6%9C%97.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 36229,
+      "sha256": "7e3e7e325666fcc6da3d64f09d4b88ae1a7a034c8c7c54bad1baa979e1df49ee",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/neighbors/medowlyn.png",
+      "category": "neighbor",
+      "id": "medowlyn",
+      "entity": {
+        "zh": "绵朵莉",
+        "en": "Medowlyn"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/75/dle51xb0h2unfp12nmc5dw9y07z1hki.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E7%BB%B5%E6%9C%B5%E8%8E%89.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 23947,
+      "sha256": "a52478df0c6b2c5991a08759cd6001c991cdd379363a8d3e9c324fe30be06b75",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/neighbors/heyu.png",
+      "category": "neighbor",
+      "id": "heyu",
+      "entity": {
+        "zh": "鹤玉",
+        "en": "Heyu"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/70/dkwuyygtaiakdtwc0p1fum5wcrlutz5.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E9%B9%A4%E7%8E%89.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 29648,
+      "sha256": "c20660971f523dc071665366da196951a8ae9f3b07b5b9e80a6240aac85a5eb1",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/neighbors/rebella.png",
+      "category": "neighbor",
+      "id": "rebella",
+      "entity": {
+        "zh": "热贝尔",
+        "en": "Rebella"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/c0/6mjzbyconyl7fw5tbn49arq6cqjmkjv.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E7%83%AD%E8%B4%9D%E5%B0%94.png",
+      "mime": "image/png",
+      "width": 210,
+      "height": 210,
+      "bytes": 31439,
+      "sha256": "082900ba7b85a708368903033fff104988a9f2fa131485fce271007c5fee8b7c",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/items/music-tile-do.png",
+      "category": "item",
+      "id": "music-tile-do",
+      "entity": {
+        "zh": "音乐地砖哆",
+        "en": "Music Tile: Do"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/f/f8/a29z0wc45lj9fmuhjfr6ecz5kkfolqg.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E9%9F%B3%E4%B9%90%E5%9C%B0%E7%A0%96%E5%93%86.png",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 42184,
+      "sha256": "c657bfe3d3469f1afcc581f592066473de3c4f8c04d1679c7e98b38e264e6eb5",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/items/music-tile-re.png",
+      "category": "item",
+      "id": "music-tile-re",
+      "entity": {
+        "zh": "音乐地砖唻",
+        "en": "Music Tile: Re"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/39/licrislbat2e6ct2i3dcv4bx1qfmkai.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E9%9F%B3%E4%B9%90%E5%9C%B0%E7%A0%96%E5%94%BB.png",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 41618,
+      "sha256": "71750b5e3d6a96ca687408ea48c1171c3d6412a750d84ae7b8d959834c29b8f2",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/items/music-tile-mi.png",
+      "category": "item",
+      "id": "music-tile-mi",
+      "entity": {
+        "zh": "音乐地砖咪",
+        "en": "Music Tile: Mi"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/35/0m63km9e1ifdtmst2js98x54xoa3211.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E9%9F%B3%E4%B9%90%E5%9C%B0%E7%A0%96%E5%92%AA.png",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 40888,
+      "sha256": "f992e1cc36b5cc3a3f6dde1cf8dfebf5643d2a0914b14fd6eea4e89982085980",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/items/music-tile-fa.png",
+      "category": "item",
+      "id": "music-tile-fa",
+      "entity": {
+        "zh": "音乐地砖发",
+        "en": "Music Tile: Fa"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/c8/elwwwrmkk3ia8agqhhns1l0dkydwjb4.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E9%9F%B3%E4%B9%90%E5%9C%B0%E7%A0%96%E5%8F%91.png",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 43362,
+      "sha256": "b29b258952fd0e475349d6f665c6c68c1e90122ffe39cd94796b7883474222df",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/items/music-tile-so.png",
+      "category": "item",
+      "id": "music-tile-so",
+      "entity": {
+        "zh": "音乐地砖嗦",
+        "en": "Music Tile: So"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/49/k013ndm8312utr6qdutjo0xuq54nigf.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E9%9F%B3%E4%B9%90%E5%9C%B0%E7%A0%96%E5%97%A6.png",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 33402,
+      "sha256": "503827859a290430555bdbcfb83fe731d65743e835323885d00dea28b308dcbd",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/items/music-tile-la.png",
+      "category": "item",
+      "id": "music-tile-la",
+      "entity": {
+        "zh": "音乐地砖啦",
+        "en": "Music Tile: La"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/88/jasfka93xdl6gp6lfuulp3o437t4a1d.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E9%9F%B3%E4%B9%90%E5%9C%B0%E7%A0%96%E5%95%A6.png",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 40180,
+      "sha256": "1899b29b9516bfbe63e144e697a454be7ea4b559b0b66e26b0ab79fa5dc630d6",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/items/music-tile-ti.png",
+      "category": "item",
+      "id": "music-tile-ti",
+      "entity": {
+        "zh": "音乐地砖西",
+        "en": "Music Tile: Ti"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/16/amx4aeg5fli9zqbmzhqyglz448n1ndr.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E9%9F%B3%E4%B9%90%E5%9C%B0%E7%A0%96%E8%A5%BF.png",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 32079,
+      "sha256": "127266d135152fe8e03e3ef03d3eea638b641bcad3b68cb7b8aac96f6ca6acce",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    },
+    {
+      "localPath": "/game-assets/items/music-tile-do-high.png",
+      "category": "item",
+      "id": "music-tile-do-high",
+      "entity": {
+        "zh": "音乐地砖高音哆",
+        "en": "Music Tile: Do (High)"
+      },
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/71/5wqa86ovctw8pu9g2wyt5ailrxjgo96.png",
+      "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6:%E9%9F%B3%E4%B9%90%E5%9C%B0%E7%A0%96%E9%AB%98%E9%9F%B3%E5%93%86.png",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 42185,
+      "sha256": "0298cec54f8b1c8d77cf3a55a8c9d0f31d688cec668c8854fddaf8eb0f9581a8",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI"
+    }
+  ],
+  "planetNpcsAndExtras": {
+    "updatedAt": "2026-12-30",
+    "disclaimer": {
+      "zh": "本清单记录星球常驻伙伴（5 位）及测试/未实装友邻（幻雪、纳蕾娜）的角色头像素材，均来自公开可访问的《星布谷地》BWIKI 资料库，素材版权归米哈游 / HoYoverse（COGNOSPHERE）所有，仅作非营利玩家资料站展示与归属标注。",
+      "en": "This manifest records portrait assets for the 5 planet-base partners and Frostia/Nerina sourced from the publicly accessible Petit Planet BWIKI archive. All game asset copyrights belong to miHoYo / HoYoverse (COGNOSPHERE) and are used solely for non-commercial fan almanac attribution."
+    },
+    "totalCount": 7,
+    "counts": {
+      "planet-npcs": 5,
+      "neighbors": 2
+    },
+    "inspectedSources": [
+      "https://wiki.biligame.com/xbgd/api.php",
+      "https://wiki.biligame.com/xbgd/%E5%85%B6%E4%BB%96NPC",
+      "https://wiki.biligame.com/xbgd/%E9%B9%8A%E5%8F%AF",
+      "https://wiki.biligame.com/xbgd/%E8%8E%AB%E7%99%BD",
+      "https://wiki.biligame.com/xbgd/%E8%89%BE%E8%8E%8E%E8%8E%8E%E5%B0%BC",
+      "https://wiki.biligame.com/xbgd/%E6%A0%BC%E8%BF%9E",
+      "https://wiki.biligame.com/xbgd/%E5%A2%A8%E5%B0%94%E6%96%AF",
+      "https://wiki.biligame.com/xbgd/%E5%B9%BB%E9%9B%AA",
+      "https://miracleparade.com/chs/neighbors/trixie",
+      "https://miracleparade.com/neighbors/frostia",
+      "https://askpetitplanet.com/zh-hans/wiki/partners/trixie",
+      "https://starnook.ccslemon.com/neighbors/trixie?lang=cn",
+      "https://petitplanetcalc.com/zh-tw/neighbors/trixie/",
+      "https://tooltip.gg/petit-planet/characters/",
+      "https://tooltip.gg/petit-planet/characters/elsasani/",
+      "https://tooltip.gg/petit-planet/characters/mobai/",
+      "https://tooltip.gg/petit-planet/characters/frostia/"
+    ],
+    "discrepancies": [
+      {
+        "id": "trixie",
+        "field": "name.zh",
+        "currentInRepo": "崔西（鹊可）",
+        "verifiedOfficial": {
+          "zh": "鹊可",
+          "zhHant": "鵲可",
+          "en": "Trixie",
+          "ja": "トリクシー",
+          "ko": "트릭시"
+        },
+        "evidence": "conflicting",
+        "note": "Official CN Launch 1.0 client (verified by BWIKI, askpetitplanet.com, miracleparade.com/chs, starnook.ccslemon.com, gameta.gg, petitplanet101.com, petitplanetkit.com, petitplanetrecipes.wiki) uses 鹊可 (Trad: 鵲可). '崔西' only appears on unofficial third-party fan guides such as petitplanetcalc.com (likely a phonetic transliteration of 'Trixie'), which also misstates her as a giftable Galactic Bazaar NPC; BWIKI & askpetitplanet confirm she is a non-giftable planet-based story/broadcast anchor for 《超短波趣闻》 with partner 咕咕 (birthday April 1). Note: src/data/neighbors.json was NOT modified by this task."
+      }
+    ],
+    "notes": [
+      "All 7 downloaded files are 210x210 transparent PNGs matching existing neighbors/*.png sizing, with verified PNG magic bytes, >1KB file size, exact BWIKI API SHA-1 match, unique SHA-256 across all 32 assets in public/game-assets/ (25 existing + 7 new), and manual visual inspection.",
+      "BWIKI also hosts 624x164 horizontal illustration banners for Frostia and Nerina (listed in alternateIllustrations below; not downloaded into public/game-assets/ to keep avatars consistent).",
+      "BWIKI has NO standalone page for 崔西 or 纳蕾娜 (both return missing in MediaWiki API), though File:纳蕾娜.png and File:插画_纳蕾娜.png exist. File:立绘_*.png does not exist on BWIKI for any of these 7 characters."
+    ],
+    "alternateIllustrations": [
+      {
+        "title": "文件:插画 幻雪.png",
+        "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/b/bf/25cwilctq3famx57ec54tbb6qat4ex9.png",
+        "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E6%8F%92%E7%94%BB_%E5%B9%BB%E9%9B%AA.png",
+        "mime": "image/png",
+        "width": 624,
+        "height": 164,
+        "bytes": 137692,
+        "sha1": "126559024d551faf1c3200bd6cc5045acab8e98d"
+      },
+      {
+        "title": "文件:插画 纳蕾娜.png",
+        "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/90/diqf2cwzwh6efn4hoaaddknxl3ak0kz.png",
+        "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E6%8F%92%E7%94%BB_%E7%BA%B3%E8%95%BE%E5%A8%9C.png",
+        "mime": "image/png",
+        "width": 624,
+        "height": 164,
+        "bytes": 148298,
+        "sha1": "73bee3cdfe339bbb0c3c48ac2ddbb90331e805f3"
+      }
+    ],
+    "assets": [
+      {
+        "localPath": "/game-assets/planet-npcs/mobai.png",
+        "category": "planet-npc",
+        "id": "mobai",
+        "entity": {
+          "zh": "莫白",
+          "en": "Mobai"
+        },
+        "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/8c/lc89i6w9e2u09vb6t6b5bwvf5w3qeq0.png",
+        "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E8%8E%AB%E7%99%BD.png",
+        "mime": "image/png",
+        "width": 210,
+        "height": 210,
+        "bytes": 32182,
+        "sha1": "b6af801a8139ef7430628d7c8432097546c44008",
+        "sha1MatchesApi": true,
+        "sha256": "fc657363387196551027ceaa122b7ffe08961d9a75ad26d181449e012544620f",
+        "pngMagicVerified": true,
+        "visuallyVerified": true,
+        "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+        "note": "Visually verified: white shaggy dog with hair over eyes, brown beanie with yellow leaf badge."
+      },
+      {
+        "localPath": "/game-assets/planet-npcs/elsasani.png",
+        "category": "planet-npc",
+        "id": "elsasani",
+        "entity": {
+          "zh": "艾莎莎尼",
+          "en": "Elsasani"
+        },
+        "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/88/fov94ybw5q5ekxu46d8bc8i63c1w4cw.png",
+        "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E8%89%BE%E8%8E%8E%E8%8E%8E%E5%B0%BC.png",
+        "mime": "image/png",
+        "width": 210,
+        "height": 210,
+        "bytes": 22346,
+        "sha1": "865378b437be9ccde60fa81c190b3dff2314df10",
+        "sha1MatchesApi": true,
+        "sha256": "45d75519b6c02c0f5e70ee2d7b0eb78296780b604a601183366111abb389ac1d",
+        "pngMagicVerified": true,
+        "visuallyVerified": true,
+        "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+        "note": "Visually verified: pink fluffy rabbit with floppy ears and goggles; cross-checked with tooltip.gg."
+      },
+      {
+        "localPath": "/game-assets/planet-npcs/glenn.png",
+        "category": "planet-npc",
+        "id": "glenn",
+        "entity": {
+          "zh": "格连",
+          "en": "Glenn"
+        },
+        "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/27/jgkuyh0w30ol5v3760ne43ejpr3gyke.png",
+        "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E6%A0%BC%E8%BF%9E.png",
+        "mime": "image/png",
+        "width": 210,
+        "height": 210,
+        "bytes": 31748,
+        "sha1": "a6992a52957398edb091976250bad2dadf8991fe",
+        "sha1MatchesApi": true,
+        "sha256": "c9d5e27ee7657ead511d01575c479790b92c66c4a3810f087db908595f9e2763",
+        "pngMagicVerified": true,
+        "visuallyVerified": true,
+        "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+        "note": "Visually verified: brown/tan shopkeeper with cap, yellow feather, and bowtie."
+      },
+      {
+        "localPath": "/game-assets/planet-npcs/mors.png",
+        "category": "planet-npc",
+        "id": "mors",
+        "entity": {
+          "zh": "墨尔斯",
+          "en": "Mors"
+        },
+        "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/6/68/r2w9uz6owr1cypxlphl6egsw03x5uxp.png",
+        "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E5%A2%A8%E5%B0%94%E6%96%AF.png",
+        "mime": "image/png",
+        "width": 210,
+        "height": 210,
+        "bytes": 36261,
+        "sha1": "e7d4c2cf99a9aa1a204cffd3706c7f0134a5d8dd",
+        "sha1MatchesApi": true,
+        "sha256": "f0256022d71690c93e054549755a1b0a74c25ac3a36166cf3faca6fd8f6bbc4f",
+        "pngMagicVerified": true,
+        "visuallyVerified": true,
+        "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+        "note": "Visually verified: dark grey scholar/curator with peaked black cap, golden loupe badge, and yellow eyes."
+      },
+      {
+        "localPath": "/game-assets/planet-npcs/trixie.png",
+        "category": "planet-npc",
+        "id": "trixie",
+        "entity": {
+          "zh": "鹊可",
+          "en": "Trixie"
+        },
+        "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/11/925jhjz5xpj5au3p3rdn53yan8glau4.png",
+        "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E9%B9%8A%E5%8F%AF.png",
+        "mime": "image/png",
+        "width": 210,
+        "height": 210,
+        "bytes": 45250,
+        "sha1": "4d8f44a5bb7b29dea5f87ed21fa4d246f7754a1c",
+        "sha1MatchesApi": true,
+        "sha256": "6cc431b9f4873c16b8bde8909cec82d3035d53c1543b3663c3d3065156266e41",
+        "pngMagicVerified": true,
+        "visuallyVerified": true,
+        "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+        "note": "Official CN name in Launch 1.0 client & BWIKI is 鹊可 (Trixie; Trad: 鵲可), NOT 崔西. Visually verified: blue-grey & white magpie anchor with feather crest and earpiece mic."
+      },
+      {
+        "localPath": "/game-assets/neighbors/frostia.png",
+        "category": "neighbor",
+        "id": "frostia",
+        "entity": {
+          "zh": "幻雪",
+          "en": "Frostia"
+        },
+        "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/1d/61knwqlqmbnz89hhldp4euvedfmhxsk.png",
+        "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E5%B9%BB%E9%9B%AA.png",
+        "mime": "image/png",
+        "width": 210,
+        "height": 210,
+        "bytes": 37170,
+        "sha1": "33bd3fee724738a7a9b8a9ecc3f9224d7f228754",
+        "sha1MatchesApi": true,
+        "sha256": "a3089219ec6691bd694333770b1137b8254ff56e8f612cc03e24c8957ddbabe3",
+        "pngMagicVerified": true,
+        "visuallyVerified": true,
+        "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+        "note": "Beta/unreleased in Launch 1.0 BWIKI roster (实装版本=未实装). Visually verified: cream & orange fox with blue-tipped ears and mini top hat with purple flower."
+      },
+      {
+        "localPath": "/game-assets/neighbors/nerina.png",
+        "category": "neighbor",
+        "id": "nerina",
+        "entity": {
+          "zh": "纳蕾娜",
+          "en": "Nerina"
+        },
+        "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/c5/ozqn1mq24nnr5vhiyrevxin69k5t9yn.png",
+        "wikiPage": "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E7%BA%B3%E8%95%BE%E5%A8%9C.png",
+        "mime": "image/png",
+        "width": 210,
+        "height": 210,
+        "bytes": 44491,
+        "sha1": "d5f575cc9971b4de800a1a3513ac45aa5bc5dcaf",
+        "sha1MatchesApi": true,
+        "sha256": "e80883697dcdd597a404f8b5e537df275224f73fa653b1d0ed62a8a4a980a95e",
+        "pngMagicVerified": true,
+        "visuallyVerified": true,
+        "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+        "note": "Visually verified: pale jellyfish/sea-spirit composer with translucent wavy blue-white hair and pink musical note hairpin."
+      }
+    ]
+  },
+  "flowerIcons": {
+    "lily_white": {
+      "path": "/game-assets/flowers/lily_white.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/b/b8/351a6r35tx5n7l9eog7ijqhtngutd5m.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 26631
+    },
+    "lily_yellow": {
+      "path": "/game-assets/flowers/lily_yellow.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/e4/sxx9tevg8hq75myvwd30jv9t6wwd36n.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 27497
+    },
+    "lily_teal": {
+      "path": "/game-assets/flowers/lily_teal.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/42/h9ub7y54tpowjml07ktt2m2rp5ftadk.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 41917
+    },
+    "lily_golden_yellow": {
+      "path": "/game-assets/flowers/lily_golden_yellow.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/1d/186bsna7v6h07b1h7u7cte4v5t8k3gd.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 38091
+    },
+    "lily_mauve": {
+      "path": "/game-assets/flowers/lily_mauve.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/e3/0nvehj2o4ftx1ytwhhg18etjwixoweq.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 38718
+    },
+    "lily_black_velvet": {
+      "path": "/game-assets/flowers/lily_black_velvet.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/52/j7w2n9jhe4ct89ry927khuwn5ebdklf.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 39793
+    },
+    "daisy_white": {
+      "path": "/game-assets/flowers/daisy_white.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/7d/1r4mpp5w7q98ayss96rit76wloszlj4.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 29325
+    },
+    "daisy_yellow": {
+      "path": "/game-assets/flowers/daisy_yellow.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/ed/1vumgic7raqp08rfoqe60j10yb034l4.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 25747
+    },
+    "daisy_teal": {
+      "path": "/game-assets/flowers/daisy_teal.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/90/60666wk064uy28c7tg0qef6uo3tm6ly.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 37761
+    },
+    "daisy_pastel_pink": {
+      "path": "/game-assets/flowers/daisy_pastel_pink.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/40/nawdxb2rpavzvrdet2roonagel62lce.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 35417
+    },
+    "daisy_lime": {
+      "path": "/game-assets/flowers/daisy_lime.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/2d/jf8nuntdwi6z2rwy0ji8905xp4en5gk.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 33045
+    },
+    "daisy_violet": {
+      "path": "/game-assets/flowers/daisy_violet.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/4c/0nx1acp1nua9ba84te77ubdskjrvwni.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 36107
+    },
+    "mooncycle_rose_pink": {
+      "path": "/game-assets/flowers/mooncycle_rose_pink.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/c4/95hew0kridsxuqtvczwdqyffpqgzjxg.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 27726
+    },
+    "mooncycle_rose_blue": {
+      "path": "/game-assets/flowers/mooncycle_rose_blue.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/ad/4ctnmjuowbi4pi7z9rw80k85ix1fc1d.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 28143
+    },
+    "mooncycle_rose_teal": {
+      "path": "/game-assets/flowers/mooncycle_rose_teal.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/ef/ducn4yyj0x0idbx1s9hwzhhlthkf9b7.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 40660
+    },
+    "mooncycle_rose_mauve": {
+      "path": "/game-assets/flowers/mooncycle_rose_mauve.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/f/ff/90cuj4buxa2jfpl2ysb2gf7t5s4mkq4.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 36783
+    },
+    "mooncycle_rose_cream": {
+      "path": "/game-assets/flowers/mooncycle_rose_cream.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/d/d0/e0ocimeyjr7xxsx1ujac1hvn7upm54x.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 33624
+    },
+    "mooncycle_rose_black_velvet": {
+      "path": "/game-assets/flowers/mooncycle_rose_black_velvet.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/04/3d5p96r1beeoi95cb9m1dcg8ljd7q10.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 35950
+    },
+    "sunflower_red": {
+      "path": "/game-assets/flowers/sunflower_red.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/6/6c/6rpklq19wvmjnngd3pddge3ycgkg4aj.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 40820
+    },
+    "sunflower_yellow": {
+      "path": "/game-assets/flowers/sunflower_yellow.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/a9/sv1pp4uph1eym6dok8okcfyfx0r5izt.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 39731
+    },
+    "sunflower_green": {
+      "path": "/game-assets/flowers/sunflower_green.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/c4/e66lo698ychomjzuvizndh4pu6x7z8f.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 41461
+    },
+    "sunflower_tangerine": {
+      "path": "/game-assets/flowers/sunflower_tangerine.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3a/ohtbdkzvxmgo9jzzekov0m06yzrx087.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 50016
+    },
+    "sunflower_cream": {
+      "path": "/game-assets/flowers/sunflower_cream.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/46/bd9hhfeyga32n6d0l8m9gdolnnvny6i.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 49657
+    },
+    "sunflower_pastel_pink": {
+      "path": "/game-assets/flowers/sunflower_pastel_pink.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/0d/fll3e89ufidiiryjer2noguwvj1sp6o.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 50512
+    },
+    "king_protea_purple": {
+      "path": "/game-assets/flowers/king_protea_purple.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3b/4i9kbban5p2p4ma0wtz2i30b3re76cs.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 40688
+    },
+    "king_protea_white": {
+      "path": "/game-assets/flowers/king_protea_white.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/cc/iczxeroh0704cbh0wu5e6pbsiifji5x.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 40762
+    },
+    "king_protea_red": {
+      "path": "/game-assets/flowers/king_protea_red.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/19/64x0f5a2e83l1t3iv6zqty6ruofldg3.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 41096
+    },
+    "king_protea_blush": {
+      "path": "/game-assets/flowers/king_protea_blush.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/44/0d8afr1lmoo2lcn4ngvaw2o9qk5gyjf.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 48289
+    },
+    "king_protea_russet": {
+      "path": "/game-assets/flowers/king_protea_russet.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/39/e7643ud7m3hrhifvlwjpc6dre1kn89d.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 46521
+    },
+    "king_protea_sunset": {
+      "path": "/game-assets/flowers/king_protea_sunset.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/28/q4nrmcx5mmh938rotkhax0sxup9jur4.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 45937
+    },
+    "amaryllis_orange": {
+      "path": "/game-assets/flowers/amaryllis_orange.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3f/szrpf60jkfaoibyit3qsjek0n592trx.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 34664
+    },
+    "amaryllis_red": {
+      "path": "/game-assets/flowers/amaryllis_red.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/8a/t34hhoxqv7qj1zaymaxw8r7cgi324fu.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 36312
+    },
+    "amaryllis_white": {
+      "path": "/game-assets/flowers/amaryllis_white.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/cb/gg0fat9zajjqvigg42jo2irdv6bexq6.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 36617
+    },
+    "amaryllis_canary": {
+      "path": "/game-assets/flowers/amaryllis_canary.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/8d/k1sdlkxo5hpm5fz4ungasb83a3un52d.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 39837
+    },
+    "amaryllis_blush": {
+      "path": "/game-assets/flowers/amaryllis_blush.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/5b/agmm4p2yqaszmr2gif5nhyf8ajtm5xg.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 38039
+    },
+    "amaryllis_lime": {
+      "path": "/game-assets/flowers/amaryllis_lime.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/99/iteg7ofv62bp1b1sbl72wh7e3ngg8zu.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 43279
+    },
+    "canna_orange": {
+      "path": "/game-assets/flowers/canna_orange.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/e0/qcs6zygxwmxd391w98bswvg9py03qou.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 38415
+    },
+    "canna_yellow": {
+      "path": "/game-assets/flowers/canna_yellow.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/73/8h5wbf1ju4frrxee6q2jvctz58a0rn3.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 37937
+    },
+    "canna_red": {
+      "path": "/game-assets/flowers/canna_red.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/ab/ista5m7aqdch4zs3fj79hrve7gtska2.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 36436
+    },
+    "canna_saffron": {
+      "path": "/game-assets/flowers/canna_saffron.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/13/att4w7c8xfydksidd56gdnk43jw8y76.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 38249
+    },
+    "canna_blush": {
+      "path": "/game-assets/flowers/canna_blush.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/57/n70lscxkyv2046w1b0auz3jwofuf1wv.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 35669
+    },
+    "canna_jade_gold": {
+      "path": "/game-assets/flowers/canna_jade_gold.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3b/sxe0y5wp3038vu2iwd1fuzsynlzeewr.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 36684
+    },
+    "canna_champagne": {
+      "path": "/game-assets/flowers/canna_champagne.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3e/siqoqe4k01jllakxqhob685wkubnbzr.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 34149
+    },
+    "bellflower_white": {
+      "path": "/game-assets/flowers/bellflower_white.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/10/7ikxp19n540pytzcynqv9uw4kg2t2l4.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 21446
+    },
+    "bellflower_teal": {
+      "path": "/game-assets/flowers/bellflower_teal.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/16/7u37nomcgh4b61s6kube8zanioa7ukj.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 21253
+    },
+    "bellflower_yellow": {
+      "path": "/game-assets/flowers/bellflower_yellow.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/53/2y2yamnt2t5s3vc0oxbinu7busnx4bq.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 28503
+    },
+    "bellflower_coral": {
+      "path": "/game-assets/flowers/bellflower_coral.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/5c/83ihh8n3k8p8yr5puyebssidin79ggv.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 45060
+    },
+    "bellflower_sky_blue": {
+      "path": "/game-assets/flowers/bellflower_sky_blue.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/2f/7vgrm7xywhdqnxigocerkd5g8wf0tti.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 46246
+    },
+    "bellflower_rose_pink": {
+      "path": "/game-assets/flowers/bellflower_rose_pink.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/9f/6z8z8mx4if4crxm45ey1qm16zn7fx6n.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 46964
+    },
+    "bellflower_starlace": {
+      "path": "/game-assets/flowers/bellflower_starlace.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/11/bc8iuxxkrlgll89ldnvctuzstei1q8z.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 45646
+    },
+    "dwarf_dahlia_yellow": {
+      "path": "/game-assets/flowers/dwarf_dahlia_yellow.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/ae/aiyjj00jd2rmpgwsgfpe8fpmtgn77xb.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 34872
+    },
+    "dwarf_dahlia_orange": {
+      "path": "/game-assets/flowers/dwarf_dahlia_orange.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/d/d4/b1nzyn9c2vr441ounrea4lzuo10wjrb.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 34912
+    },
+    "dwarf_dahlia_teal": {
+      "path": "/game-assets/flowers/dwarf_dahlia_teal.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/8f/efa0lmvzbztz58oohab2wurn545rcfq.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 48439
+    },
+    "dwarf_dahlia_cream": {
+      "path": "/game-assets/flowers/dwarf_dahlia_cream.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/54/q58clx76vwte6cogy783yn2ikmq97it.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 41563
+    },
+    "dwarf_dahlia_pastel_pink": {
+      "path": "/game-assets/flowers/dwarf_dahlia_pastel_pink.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/00/rn37g3t13k1ahubg8wvtmutimsu56zs.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 40328
+    },
+    "dwarf_dahlia_amethyst": {
+      "path": "/game-assets/flowers/dwarf_dahlia_amethyst.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/1d/4lalhgvvg74niykzfi05hroqdic79be.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 44719
+    },
+    "dwarf_dahlia_blush": {
+      "path": "/game-assets/flowers/dwarf_dahlia_blush.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/a6/knc8ttkxo9baotxkaftdik6btcs2rrj.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 39549
+    },
+    "stock_purple": {
+      "path": "/game-assets/flowers/stock_purple.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/e/e0/rky773cwjcwtwy9xa7et9dt0pp0ko7m.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 27354
+    },
+    "stock_pink": {
+      "path": "/game-assets/flowers/stock_pink.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/6/6d/r43zasucqhf12k34yu65v3ffa3y5hh0.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 27181
+    },
+    "stock_teal": {
+      "path": "/game-assets/flowers/stock_teal.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/43/9n4r277kyk7dvjsp0cgm5cnzrc2jzi6.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 36045
+    },
+    "stock_fuchsia": {
+      "path": "/game-assets/flowers/stock_fuchsia.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/9a/k5xsyyciq3bul82vx0c7vejbxmadgoo.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 44843
+    },
+    "stock_primrose": {
+      "path": "/game-assets/flowers/stock_primrose.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/c/ce/bksouvmgp5z0xz50dovqs7tloti6viu.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 43537
+    },
+    "stock_twilight": {
+      "path": "/game-assets/flowers/stock_twilight.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/8c/83vdrlnfvnvpc7tagfqs66ujgvs1y6c.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 45471
+    },
+    "stock_dusty": {
+      "path": "/game-assets/flowers/stock_dusty.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/a0/4d7dnh2t5tvn8n1bysctwvj2sc5ef1j.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 45669
+    },
+    "stock_nightstar": {
+      "path": "/game-assets/flowers/stock_nightstar.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/1e/ghqgnroj3lywrh8yqkvbh8w41wqxvlk.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 33452
+    },
+    "moss_rose_white": {
+      "path": "/game-assets/flowers/moss_rose_white.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/3/3e/q46ud1y1p5ab18ssja5dzmuxdbygyhn.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 36801
+    },
+    "moss_rose_purple": {
+      "path": "/game-assets/flowers/moss_rose_purple.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/54/2ci2cwthvorwa4760q1npys7cu3b290.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 36225
+    },
+    "moss_rose_yellow": {
+      "path": "/game-assets/flowers/moss_rose_yellow.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/2b/68kj9dvocii39wtir9yw5v8titz66xu.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 34789
+    },
+    "moss_rose_fuchsia": {
+      "path": "/game-assets/flowers/moss_rose_fuchsia.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/21/pbgg6af6vuq25fg0ko4n3ooolgdsapx.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 41672
+    },
+    "moss_rose_tangerine": {
+      "path": "/game-assets/flowers/moss_rose_tangerine.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/ad/8iasd5snqqcd2xbcg518jvimxyr8zcs.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 39721
+    },
+    "moss_rose_blush": {
+      "path": "/game-assets/flowers/moss_rose_blush.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/5a/0m2io6hgsw1ob1j8i3qc1gc6xdj713a.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 37677
+    },
+    "moss_rose_alpenglow": {
+      "path": "/game-assets/flowers/moss_rose_alpenglow.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/70/8leqolrm7vxeulbvapq0ni6kczcmdxd.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 41028
+    },
+    "moss_rose_amberglow": {
+      "path": "/game-assets/flowers/moss_rose_amberglow.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/d/d6/l745orkhvj2a6lm5r5st3710b4drpst.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 40231
+    },
+    "agapanthus_blue": {
+      "path": "/game-assets/flowers/agapanthus_blue.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/7/77/12frah301ombsiw6rfg5v9t1drcq48k.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 52937
+    },
+    "agapanthus_purple": {
+      "path": "/game-assets/flowers/agapanthus_purple.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/0d/dxg0atbqqa9rdkv9rxcia5691r5s28m.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 54075
+    },
+    "agapanthus_white": {
+      "path": "/game-assets/flowers/agapanthus_white.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/0/02/onc9dw7qg13i2o45hblpn87z7aqy3ek.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 54333
+    },
+    "agapanthus_blue_ice": {
+      "path": "/game-assets/flowers/agapanthus_blue_ice.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/52/fux4gsnxrdh00f1na6ky9abxjj06q4t.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 57526
+    },
+    "agapanthus_blush": {
+      "path": "/game-assets/flowers/agapanthus_blush.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/9/92/886x49l3z793x04bgzb7vtwu9qywlmr.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 57093
+    },
+    "agapanthus_baby_blue": {
+      "path": "/game-assets/flowers/agapanthus_baby_blue.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/10/3u8h3hf9iuth2g1gwwiem4qnw2whjhk.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 56238
+    },
+    "agapanthus_black_velvet": {
+      "path": "/game-assets/flowers/agapanthus_black_velvet.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/2b/87pn62n5gthywzjco01ajfvz3eqio9u.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 57160
+    },
+    "winter_adonis_orange": {
+      "path": "/game-assets/flowers/winter_adonis_orange.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/10/mbvme517f6tmoxzs2sb3fu25m6pbgj5.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 41353
+    },
+    "winter_adonis_red": {
+      "path": "/game-assets/flowers/winter_adonis_red.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/b/b4/9kg0w9hj1im0i94guk11wj8daily4iz.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 41006
+    },
+    "winter_adonis_white": {
+      "path": "/game-assets/flowers/winter_adonis_white.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/1/19/b2747iy86upq47us3r83549e33snn04.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 41434
+    },
+    "winter_adonis_cream": {
+      "path": "/game-assets/flowers/winter_adonis_cream.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/5a/kwhwgegflj9ttmko1jjlm7zvmd4tz6b.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 47696
+    },
+    "winter_adonis_blush": {
+      "path": "/game-assets/flowers/winter_adonis_blush.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/6/6d/l8d7t5ews8h8e0iycrp26yselet8jxk.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 47668
+    },
+    "winter_adonis_sky_blue": {
+      "path": "/game-assets/flowers/winter_adonis_sky_blue.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/f/f9/8w2ivq1rtkyjnhzqm7q4h1jqa49dh5b.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 48287
+    },
+    "winter_adonis_frostwhite": {
+      "path": "/game-assets/flowers/winter_adonis_frostwhite.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/8/84/7o96wm07m38aej75njifx8pdakm851l.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 48498
+    },
+    "petunia_white": {
+      "path": "/game-assets/flowers/petunia_white.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/52/6mpvx0ejddc2xlv5ribcs2mon9bajdy.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 33502
+    },
+    "petunia_red": {
+      "path": "/game-assets/flowers/petunia_red.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/4/49/6p6zoaevrmf0b8casxay6e2o8ip0gia.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 33924
+    },
+    "petunia_purple": {
+      "path": "/game-assets/flowers/petunia_purple.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/a/a3/ijobba0whgtlcpvat7oj5etmxn656k1.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 34692
+    },
+    "petunia_lavender": {
+      "path": "/game-assets/flowers/petunia_lavender.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/b/be/pxbvvgswp8gdoxg7dayc91gy5jnkv9j.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 35150
+    },
+    "petunia_dawn": {
+      "path": "/game-assets/flowers/petunia_dawn.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/5/5d/1k47fwdi9bxl0qri1ax57z3a2w4vl0c.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 34301
+    },
+    "petunia_sky_blue": {
+      "path": "/game-assets/flowers/petunia_sky_blue.png",
+      "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/6/6c/2a52h34nckzend8ka2ggxei401cqgvr.png",
+      "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+      "width": 256,
+      "height": 256,
+      "bytes": 37838
+    }
+  },
+  "creatureIcons": {
+    "red_spotted_loach": {
+      "path": "/game-assets/creatures/red_spotted_loach.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41058_Cre_3fish_hongzuanxiqiu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 41197
+    },
+    "yellow_dappled_koi": {
+      "path": "/game-assets/creatures/yellow_dappled_koi.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41060_Cre_3fish_lubanqianhuangjinli_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 52683
+    },
+    "yellow_boxfish": {
+      "path": "/game-assets/creatures/yellow_boxfish.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41285_Cre_3fish_xiangtun_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 55294
+    },
+    "banded_skimmer": {
+      "path": "/game-assets/creatures/banded_skimmer.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44095_Cre_4insect_yudaiqing_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 44219
+    },
+    "blue_riverdamselfly": {
+      "path": "/game-assets/creatures/blue_riverdamselfly.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44101_Cre_4insect_tianlandouniang_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 43501
+    },
+    "common_flangetail": {
+      "path": "/game-assets/creatures/common_flangetail.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44109_Cre_4insect_bawangyechunting_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 47204
+    },
+    "giant_helicopter_damselfly": {
+      "path": "/game-assets/creatures/giant_helicopter_damselfly.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44115_Cre_4insect_zhishengjidouniang_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 42939
+    },
+    "red_necked_longhorn_beetle": {
+      "path": "/game-assets/creatures/red_necked_longhorn_beetle.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44100_Cre_4insect_taohongjingtianniu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 46449
+    },
+    "white_lipped_snail": {
+      "path": "/game-assets/creatures/white_lipped_snail.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44106_Cre_4insect_huayuancongwoniu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 58820
+    },
+    "fiddler_crab": {
+      "path": "/game-assets/creatures/fiddler_crab.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43064_Cre_2biobeach_zhaochaoxie_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 66155
+    },
+    "sea_cactus": {
+      "path": "/game-assets/creatures/sea_cactus.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43068_Cre_2biobeach_haixianrenzhang_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 38231
+    },
+    "tuberculate_pebble_crab": {
+      "path": "/game-assets/creatures/tuberculate_pebble_crab.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43133_Cre_2biobeach_gedaquanxie_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 74924
+    },
+    "chum_salmon": {
+      "path": "/game-assets/creatures/chum_salmon.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41074_Cre_3fish_damahayu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 46647
+    },
+    "pond_smelt": {
+      "path": "/game-assets/creatures/pond_smelt.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41075_Cre_3fish_chizhaogongyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 46172
+    },
+    "cod": {
+      "path": "/game-assets/creatures/cod.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41298_Cre_3fish_xueyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 47970
+    },
+    "ocean_sunfish": {
+      "path": "/game-assets/creatures/ocean_sunfish.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41307_Cre_3fish_fanchetun_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 54332
+    },
+    "rosalia_longhorn_beetle": {
+      "path": "/game-assets/creatures/rosalia_longhorn_beetle.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44137_Cre_4insect_jilanxingtianniu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 51429
+    },
+    "snowy_window_firefly": {
+      "path": "/game-assets/creatures/snowy_window_firefly.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44136_Cre_4insect_jujiaoxueying_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 37510
+    },
+    "woolly_aphid": {
+      "path": "/game-assets/creatures/woolly_aphid.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44135_Cre_4insect_xuechong_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 41618
+    },
+    "yeti_isopod": {
+      "path": "/game-assets/creatures/yeti_isopod.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44128_Cre_4insect_xuerenshufu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 44373
+    },
+    "bubble_tip_anemone": {
+      "path": "/game-assets/creatures/bubble_tip_anemone.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43070_Cre_2biobeach_zhangtouhaikui_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 52066
+    },
+    "keeltail_mantis_shrimp": {
+      "path": "/game-assets/creatures/keeltail_mantis_shrimp.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43097_Cre_2biobeach_jiweichizhixiagu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 60491
+    },
+    "h84_blackspotted_pike": {
+      "path": "/game-assets/creatures/h84_blackspotted_pike.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41107_Cre_3fish_heibangouyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 40113
+    },
+    "h84_whitespotted_pike": {
+      "path": "/game-assets/creatures/h84_whitespotted_pike.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41106_Cre_3fish_baibangouyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 39950
+    },
+    "h84_giant_freshwater_stingray": {
+      "path": "/game-assets/creatures/h84_giant_freshwater_stingray.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41105_Cre_3fish_duolinshalihong_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 39243
+    },
+    "h84_silver_arowana": {
+      "path": "/game-assets/creatures/h84_silver_arowana.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41104_Cre_3fish_yinlongyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 38089
+    },
+    "h84_mint_tetra": {
+      "path": "/game-assets/creatures/h84_mint_tetra.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41098_Cre_3fish_bohexuancaidengyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 48141
+    },
+    "h84_redfin_pickerel": {
+      "path": "/game-assets/creatures/h84_redfin_pickerel.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41101_Cre_3fish_daiwengouyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 42209
+    },
+    "h84_argus_snakehead": {
+      "path": "/game-assets/creatures/h84_argus_snakehead.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41103_Cre_3fish_heiyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 49176
+    },
+    "h84_burtons_mouthbrooder": {
+      "path": "/game-assets/creatures/h84_burtons_mouthbrooder.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41099_Cre_3fish_boshirenliyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 59219
+    },
+    "h84_shiro_utsuri_koi": {
+      "path": "/game-assets/creatures/h84_shiro_utsuri_koi.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41102_Cre_3fish_xieli_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 47734
+    },
+    "h84_lyretail_killifish": {
+      "path": "/game-assets/creatures/h84_lyretail_killifish.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41100_Cre_3fish_xueliqijiang_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 47034
+    },
+    "h84_red_garra": {
+      "path": "/game-assets/creatures/h84_red_garra.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41097_Cre_3fish_danhongmotouyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 49049
+    },
+    "h84_noodlefish": {
+      "path": "/game-assets/creatures/h84_noodlefish.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41082_Cre_3fish_yinyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 40101
+    },
+    "h84_bluefin_tuna": {
+      "path": "/game-assets/creatures/h84_bluefin_tuna.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41328_Cre_3fish_heiwei_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 48798
+    },
+    "h84_sheepshead_wrasse": {
+      "path": "/game-assets/creatures/h84_sheepshead_wrasse.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41329_Cre_3fish_huangjintuelongtouyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 54157
+    },
+    "h84_round_ribbontail_ray": {
+      "path": "/game-assets/creatures/h84_round_ribbontail_ray.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41326_Cre_3fish_heibantiaoweihong_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 44558
+    },
+    "h84_peacock_flounder": {
+      "path": "/game-assets/creatures/h84_peacock_flounder.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41327_Cre_3fish_kongqueping_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 67787
+    },
+    "h84_peacock_sole": {
+      "path": "/game-assets/creatures/h84_peacock_sole.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41324_Cre_3fish_baota_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 56914
+    },
+    "h84_orangeside_triggerfish": {
+      "path": "/game-assets/creatures/h84_orangeside_triggerfish.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41321_Cre_3fish_zhenduojilintun_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 57036
+    },
+    "h84_bluespotted_ribbontail_ray": {
+      "path": "/game-assets/creatures/h84_bluespotted_ribbontail_ray.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41325_Cre_3fish_lanbantiaoweihong_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 41956
+    },
+    "h84_king_salmon": {
+      "path": "/game-assets/creatures/h84_king_salmon.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41320_Cre_3fish_diwanggui_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 46732
+    },
+    "h84_half_and_half_chromis": {
+      "path": "/game-assets/creatures/h84_half_and_half_chromis.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41322_Cre_3fish_banguangmiguangsaiyu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 53014
+    },
+    "h84_leopard_flounder": {
+      "path": "/game-assets/creatures/h84_leopard_flounder.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41323_Cre_3fish_shiping_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 63345
+    },
+    "h84_brown_marbled_grouper": {
+      "path": "/game-assets/creatures/h84_brown_marbled_grouper.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41319_Cre_3fish_laohuban_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 66917
+    },
+    "h84_pinktail_triggerfish": {
+      "path": "/game-assets/creatures/h84_pinktail_triggerfish.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/41318_Cre_3fish_jiaobanjitun_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 58855
+    },
+    "h84_blizzard_leopard_gecko": {
+      "path": "/game-assets/creatures/h84_blizzard_leopard_gecko.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44164_Cre_4insect_baofengxuebaowenshougong_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 35313
+    },
+    "h84_great_purple_hairstreak": {
+      "path": "/game-assets/creatures/h84_great_purple_hairstreak.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44163_Cre_4insect_baolvhuidie_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 76107
+    },
+    "h84_spotless_ladybug": {
+      "path": "/game-assets/creatures/h84_spotless_ladybug.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44124_Cre_4insect_xuehonghuanpiaochong_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 47615
+    },
+    "h84_blushing_snail": {
+      "path": "/game-assets/creatures/h84_blushing_snail.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44134_Cre_4insect_qingshanwoniu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 63402
+    },
+    "h84_gold_spotted_flower_chafer": {
+      "path": "/game-assets/creatures/h84_gold_spotted_flower_chafer.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44160_Cre_4insect_jinbanheihuajingui_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 51532
+    },
+    "h84_blue_dasher": {
+      "path": "/game-assets/creatures/h84_blue_dasher.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44159_Cre_4insect_laneshumaiqing_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 48921
+    },
+    "h84_golden_emperor_moth": {
+      "path": "/game-assets/creatures/h84_golden_emperor_moth.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44162_Cre_4insect_tengbaodacane_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 57622
+    },
+    "h84_army_ant": {
+      "path": "/game-assets/creatures/h84_army_ant.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44161_Cre_4insect_xingjunyi_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 39874
+    },
+    "h84_white_scarab_beetle": {
+      "path": "/game-assets/creatures/h84_white_scarab_beetle.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44155_Cre_4insect_baijingui_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 48863
+    },
+    "h84_giant_hornet": {
+      "path": "/game-assets/creatures/h84_giant_hornet.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44156_Cre_4insect_hutoufeng_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 53468
+    },
+    "h84_giant_land_snail": {
+      "path": "/game-assets/creatures/h84_giant_land_snail.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44158_Cre_4insect_baiyuwoniu_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 60075
+    },
+    "h84_pale_grass_blue": {
+      "path": "/game-assets/creatures/h84_pale_grass_blue.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/44157_Cre_4insect_cujianghuidie_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 64197
+    },
+    "h84_giant_isopod": {
+      "path": "/game-assets/creatures/h84_giant_isopod.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43120_Cre_2biobeach_dawangjuzuchong_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 58568
+    },
+    "h84_round_bald_crab": {
+      "path": "/game-assets/creatures/h84_round_bald_crab.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43121_Cre_2biobeach_feipangtutouxie_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 62271
+    },
+    "h84_crystal_crab": {
+      "path": "/game-assets/creatures/h84_crystal_crab.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43069_Cre_2biobeach_shuijingxie_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 69819
+    },
+    "h84_green_abalone": {
+      "path": "/game-assets/creatures/h84_green_abalone.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43115_Cre_2biobeach_huangjinbao_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 67127
+    },
+    "h84_calico_box_crab": {
+      "path": "/game-assets/creatures/h84_calico_box_crab.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43117_Cre_2biobeach_huabanxiangxie_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 75865
+    },
+    "h84_electric_blue_hermit_crab": {
+      "path": "/game-assets/creatures/h84_electric_blue_hermit_crab.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43072_Cre_2biobeach_xiuliyingkejijuxie_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 64729
+    },
+    "h84_red_swimming_crab": {
+      "path": "/game-assets/creatures/h84_red_swimming_crab.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43116_Cre_2biobeach_yongjiansuozixie_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 76202
+    },
+    "h84_regal_thorny_oyster": {
+      "path": "/game-assets/creatures/h84_regal_thorny_oyster.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43119_Cre_2biobeach_xingxinghaijuge_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 76476
+    },
+    "h84_deep_sea_clawed_lobster": {
+      "path": "/game-assets/creatures/h84_deep_sea_clawed_lobster.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43118_Cre_2biobeach_nihaiaoxia_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 56700
+    },
+    "h84_calling_fiddler_crab": {
+      "path": "/game-assets/creatures/h84_calling_fiddler_crab.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43113_Cre_2biobeach_chouzhaochaoxie_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 71952
+    },
+    "h84_whiteleg_shrimp": {
+      "path": "/game-assets/creatures/h84_whiteleg_shrimp.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43112_Cre_2biobeach_baiduixia_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 30267
+    },
+    "h84_stained_collector_urchin": {
+      "path": "/game-assets/creatures/h84_stained_collector_urchin.png",
+      "sourceUrl": "https://cdn.miracleparade.com/icons/full/43114_Cre_2biobeach_banmohaidan_b.png",
+      "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+      "bytes": 69089
+    }
+  },
+  "extraIcons": {
+    "currencies": [
+      {
+        "id": "dough",
+        "nameZh": "碎钱",
+        "nameEn": "Dough",
+        "path": "/game-assets/currencies/dough.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/dough.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 4124
+      },
+      {
+        "id": "footprint",
+        "nameZh": "足迹",
+        "nameEn": "Footprint",
+        "path": "/game-assets/currencies/footprint.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/footprint.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3734
+      },
+      {
+        "id": "bazaar-jelly",
+        "nameZh": "街乐果冻",
+        "nameEn": "Bazaar Jelly",
+        "path": "/game-assets/currencies/bazaar-jelly.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/bazaar-jelly.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3222
+      },
+      {
+        "id": "lucasprout",
+        "nameZh": "露芽",
+        "nameEn": "Lucasprout",
+        "path": "/game-assets/currencies/lucasprout.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/lucasprout.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 5196
+      },
+      {
+        "id": "star-anchor",
+        "nameZh": "星锚",
+        "nameEn": "Star Anchor",
+        "path": "/game-assets/currencies/star-anchor.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/30200_Liuguangdianchi_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3876
+      },
+      {
+        "id": "hat-trick-magic-ticket",
+        "nameZh": "礼帽魔术券",
+        "nameEn": "Hat-Trick Magic Ticket",
+        "path": "/game-assets/currencies/hat-trick-magic-ticket.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/hat-trick-magic-ticket.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3842
+      },
+      {
+        "id": "white-archiboo",
+        "nameZh": "白色阿奇宝",
+        "nameEn": "White Archiboo",
+        "path": "/game-assets/currencies/white-archiboo.png",
+        "sourceUrl": "https://patchwiki.biligame.com/images/xbgd/2/2f/mlqfamnljz48dc393bcstf356u9dzh8.png",
+        "credit": "© miHoYo / HoYoverse · Source: BWIKI",
+        "width": 234,
+        "height": 250,
+        "bytes": 36854
+      },
+      {
+        "id": "omni-voucher",
+        "nameZh": "万象礼券",
+        "nameEn": "Omni-Voucher",
+        "path": "/game-assets/currencies/omni-voucher.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/omni-voucher.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3876
+      },
+      {
+        "id": "neighbor-outfit-token",
+        "nameZh": "友邻服饰币",
+        "nameEn": "Neighbor Outfit Token",
+        "path": "/game-assets/currencies/neighbor-outfit-token.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/neighbor-outfit-token.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 4754
+      },
+      {
+        "id": "spellbubble",
+        "nameZh": "魔发泡泡",
+        "nameEn": "Spellbubble",
+        "path": "/game-assets/currencies/spellbubble.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/spellbubble.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 4654
+      },
+      {
+        "id": "snowspring-archiboo",
+        "nameZh": "雪泉阿奇宝",
+        "nameEn": "Snowspring Archiboo",
+        "path": "/game-assets/currencies/snowspring-archiboo.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/snowspring-archiboo.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 4492
+      },
+      {
+        "id": "mirabell",
+        "nameZh": "奇迹星铃",
+        "nameEn": "Mirabell",
+        "path": "/game-assets/currencies/mirabell.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/mirabell.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 4062
+      },
+      {
+        "id": "starberry",
+        "nameZh": "星果",
+        "nameEn": "Starberry",
+        "path": "/game-assets/currencies/starberry.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/starberry.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 5090
+      },
+      {
+        "id": "sea-whistle",
+        "nameZh": "小海哨",
+        "nameEn": "Sea Whistle",
+        "path": "/game-assets/currencies/sea-whistle.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/sea-whistle.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 4050
+      },
+      {
+        "id": "curio-sea-whistle",
+        "nameZh": "奇物海哨",
+        "nameEn": "Curio Sea Whistle",
+        "path": "/game-assets/currencies/curio-sea-whistle.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/curio-sea-whistle.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 5528
+      },
+      {
+        "id": "yarn",
+        "nameZh": "小星线",
+        "nameEn": "Yarn",
+        "path": "/game-assets/currencies/yarn.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/yarn.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 4290
+      },
+      {
+        "id": "block",
+        "nameZh": "小积木",
+        "nameEn": "Block",
+        "path": "/game-assets/currencies/block.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/block.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3442
+      },
+      {
+        "id": "curio-cloth",
+        "nameZh": "奇物星布",
+        "nameEn": "Curio Cloth",
+        "path": "/game-assets/currencies/curio-cloth.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/curio-cloth.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 5526
+      },
+      {
+        "id": "curio-block",
+        "nameZh": "奇物积木",
+        "nameEn": "Curio Block",
+        "path": "/game-assets/currencies/curio-block.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/currency/curio-block.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 4782
+      }
+    ],
+    "tools": [
+      {
+        "id": "fishing-rod",
+        "nameZh": "钓竿",
+        "nameEn": "Fishing Rod",
+        "path": "/game-assets/tools/fishing-rod.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/fishing-rod.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 9528
+      },
+      {
+        "id": "insect-net",
+        "nameZh": "捕虫网",
+        "nameEn": "Insect Net",
+        "path": "/game-assets/tools/insect-net.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/insect-net.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 5854
+      },
+      {
+        "id": "shellfish-tongs",
+        "nameZh": "赶海钳",
+        "nameEn": "Shellfish Tongs",
+        "path": "/game-assets/tools/shellfish-tongs.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/shellfish-tongs.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 7780
+      },
+      {
+        "id": "shovel",
+        "nameZh": "铲子",
+        "nameEn": "Shovel",
+        "path": "/game-assets/tools/shovel.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/shovel.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 6132
+      },
+      {
+        "id": "watering-bucket",
+        "nameZh": "洒水桶",
+        "nameEn": "Watering Bucket",
+        "path": "/game-assets/tools/watering-bucket.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/watering-bucket.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 7780
+      },
+      {
+        "id": "mattock",
+        "nameZh": "镐斧",
+        "nameEn": "Mattock",
+        "path": "/game-assets/tools/mattock.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/mattock.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 6722
+      },
+      {
+        "id": "paint-roller",
+        "nameZh": "滚筒刷",
+        "nameEn": "Paint Roller",
+        "path": "/game-assets/tools/paint-roller.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/paint-roller.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 7462
+      },
+      {
+        "id": "foligree-fishing-rod",
+        "nameZh": "缀绿钓竿",
+        "nameEn": "Foligree Fishing Rod",
+        "path": "/game-assets/tools/foligree-fishing-rod.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/foligree-fishing-rod.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 9466
+      },
+      {
+        "id": "foligree-insect-net",
+        "nameZh": "缀绿捕虫网",
+        "nameEn": "Foligree Insect Net",
+        "path": "/game-assets/tools/foligree-insect-net.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/foligree-insect-net.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 6964
+      },
+      {
+        "id": "foligree-shellfish-tongs",
+        "nameZh": "缀绿赶海钳",
+        "nameEn": "Foligree Shellfish Tongs",
+        "path": "/game-assets/tools/foligree-shellfish-tongs.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/foligree-shellfish-tongs.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 7308
+      },
+      {
+        "id": "foligree-shovel",
+        "nameZh": "缀绿铲子",
+        "nameEn": "Foligree Shovel",
+        "path": "/game-assets/tools/foligree-shovel.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/foligree-shovel.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 6962
+      },
+      {
+        "id": "foligree-watering-bucket",
+        "nameZh": "缀绿洒水桶",
+        "nameEn": "Foligree Watering Bucket",
+        "path": "/game-assets/tools/foligree-watering-bucket.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/foligree-watering-bucket.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 10054
+      },
+      {
+        "id": "starry-night-insect-net",
+        "nameZh": "星夜捕虫网",
+        "nameEn": "Starry Night Insect Net",
+        "path": "/game-assets/tools/starry-night-insect-net.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/starry-night-insect-net.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 7110
+      },
+      {
+        "id": "starry-night-shovel",
+        "nameZh": "星夜铲子",
+        "nameEn": "Starry Night Shovel",
+        "path": "/game-assets/tools/starry-night-shovel.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/starry-night-shovel.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 6410
+      },
+      {
+        "id": "lumenite-mattock",
+        "nameZh": "辉晶镐斧",
+        "nameEn": "Lumenite Mattock",
+        "path": "/game-assets/tools/lumenite-mattock.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/item/lumenite-mattock.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 256,
+        "height": 256,
+        "bytes": 7038
+      }
+    ],
+    "crops": [
+      {
+        "id": "wheat",
+        "nameZh": "小麦",
+        "nameEn": "Wheat",
+        "path": "/game-assets/crops/wheat.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/30215_Item_207CropRes_yibanxiaomai_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2512
+      },
+      {
+        "id": "tomato",
+        "nameZh": "番茄",
+        "nameEn": "Tomato",
+        "path": "/game-assets/crops/tomato.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/30220_Item_207CropRes_yibanfanqie_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2542
+      },
+      {
+        "id": "rice",
+        "nameZh": "水稻",
+        "nameEn": "Rice",
+        "path": "/game-assets/crops/rice.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120027_Item_207CropRes_yibanshuidao_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2500
+      },
+      {
+        "id": "strawberry",
+        "nameZh": "草莓",
+        "nameEn": "Strawberry",
+        "path": "/game-assets/crops/strawberry.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120110_Item_207CropRes_yibancaomei_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2992
+      },
+      {
+        "id": "carrot",
+        "nameZh": "胡萝卜",
+        "nameEn": "Carrot",
+        "path": "/game-assets/crops/carrot.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120138_Item_207CropRes_yibanhuluobo_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2542
+      },
+      {
+        "id": "garlic",
+        "nameZh": "大蒜",
+        "nameEn": "Garlic",
+        "path": "/game-assets/crops/garlic.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120166_Item_207CropRes_yibandasuan_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2572
+      },
+      {
+        "id": "potato",
+        "nameZh": "土豆",
+        "nameEn": "Potato",
+        "path": "/game-assets/crops/potato.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120040_Item_207CropRes_yibantudou_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2700
+      },
+      {
+        "id": "corn",
+        "nameZh": "玉米",
+        "nameEn": "Corn",
+        "path": "/game-assets/crops/corn.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120096_Item_207CropRes_yibanyumi_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2628
+      },
+      {
+        "id": "pepper",
+        "nameZh": "辣椒",
+        "nameEn": "Pepper",
+        "path": "/game-assets/crops/pepper.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120082_Item_207CropRes_yibanlajiao_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2400
+      },
+      {
+        "id": "eggplant",
+        "nameZh": "茄子",
+        "nameEn": "Eggplant",
+        "path": "/game-assets/crops/eggplant.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120152_Item_207CropRes_yibanqiezi_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2520
+      },
+      {
+        "id": "cabbage",
+        "nameZh": "卷心菜",
+        "nameEn": "Cabbage",
+        "path": "/game-assets/crops/cabbage.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120068_Item_207CropRes_yibanjuanxincai_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2640
+      },
+      {
+        "id": "dragon-fruit",
+        "nameZh": "火龙果",
+        "nameEn": "Dragon Fruit",
+        "path": "/game-assets/crops/dragon-fruit.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120180_Item_207CropRes_yibanhuolongguo_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3328
+      },
+      {
+        "id": "cucumber",
+        "nameZh": "黄瓜",
+        "nameEn": "Cucumber",
+        "path": "/game-assets/crops/cucumber.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120124_Item_207CropRes_yibanhuanggua_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2366
+      },
+      {
+        "id": "blueberry",
+        "nameZh": "蓝莓",
+        "nameEn": "Blueberry",
+        "path": "/game-assets/crops/blueberry.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120208_Item_207CropRes_yibanlanmei_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3654
+      },
+      {
+        "id": "melon",
+        "nameZh": "甜瓜",
+        "nameEn": "Melon",
+        "path": "/game-assets/crops/melon.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120008_Item_207CropRes_yibantiangua_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3320
+      },
+      {
+        "id": "pineapple",
+        "nameZh": "菠萝",
+        "nameEn": "Pineapple",
+        "path": "/game-assets/crops/pineapple.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/120054_Item_207CropRes_yibanboluo_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3326
+      },
+      {
+        "id": "passion-fruit",
+        "nameZh": "百香果",
+        "nameEn": "Passion Fruit",
+        "path": "/game-assets/crops/passion-fruit.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/30261_Item_207CropRes_yibanbaixiangguo_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 2648
+      }
+    ],
+    "cafe": [
+      {
+        "id": "blissful-floral-fruit-tea",
+        "nameZh": "和煦花果茶",
+        "nameEn": "Blissful Floral & Fruit Tea",
+        "path": "/game-assets/cafe/blissful-floral-fruit-tea.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/2010024_GameplayEntity_Cook_hexupingguocha_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3690
+      },
+      {
+        "id": "aromatic-fruit-tea",
+        "nameZh": "馥郁瓜果茶",
+        "nameEn": "Aromatic Fruit Tea",
+        "path": "/game-assets/cafe/aromatic-fruit-tea.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/2010026_GameplayEntity_Cook_fuyuguoguacha_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3710
+      },
+      {
+        "id": "chromabloom-melon-tea",
+        "nameZh": "甜瓜珍色花茶",
+        "nameEn": "Chromabloom Melon Tea",
+        "path": "/game-assets/cafe/chromabloom-melon-tea.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/2010025_GameplayEntity_Cook_tianguaxiangcha_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3700
+      },
+      {
+        "id": "waffle-fruit-tea",
+        "nameZh": "甜饼果茶",
+        "nameEn": "Waffle Fruit Tea",
+        "path": "/game-assets/cafe/waffle-fruit-tea.webp",
+        "sourceUrl": "https://cdn.miracleparade.com/icons/2010069_GameplayEntity_Cook_tianbingguocha_b.webp",
+        "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+        "width": 100,
+        "height": 100,
+        "bytes": 3834
+      }
+    ]
+  }
+}

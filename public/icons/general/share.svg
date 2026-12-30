@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="plane-top" x1="12" y1="14" x2="54" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#FFE0A3"/>
+    </linearGradient>
+    <linearGradient id="plane-wing" x1="20" y1="28" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD56B"/>
+      <stop offset="100%" stop-color="#FFA94D"/>
+    </linearGradient>
+  </defs>
+  <!-- Paper plane -->
+  <path d="M52 13L11 29.5L26 35.5L43 22L31 38L44.5 48.5L52 13Z" fill="url(#plane-top)" stroke="#5A3E36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Orange folded underside: drawn over the main plane -->
+  <path d="M26 35.5L43 22L31 38L34.5 40.7L26 48Z" fill="url(#plane-wing)" stroke="#5A3E36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cute star trail -->
+  <path d="M12 46C15 44 17 42 19 40" stroke="#FF8FA3" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 4"/>
+  <circle cx="10" cy="50" r="2" fill="#FFD56B" stroke="#5A3E36" stroke-width="1.8"/>
+</svg>

@@ -1,0 +1,440 @@
+{
+  "updatedAt": "2026-12-30",
+  "totalCount": 38,
+  "totalFootprints": 11500,
+  "skillLevels": [
+    {
+      "level": 1,
+      "unlocks": {
+        "zh": "装饰入门学徒 · 开启小栖地功能",
+        "en": "Apprentice Decorator · Unlock Vignette app"
+      },
+      "reward": {
+        "zh": "—",
+        "en": "—"
+      }
+    },
+    {
+      "level": 2,
+      "unlocks": {
+        "zh": "装饰研学小匠 · 发现新的小栖地",
+        "en": "Aspiring Decorator · Discover new Vignettes"
+      },
+      "reward": {
+        "zh": "创想卡：春意草丛 ×1",
+        "en": "Inspo Card: Spring Meadow Patch ×1"
+      }
+    },
+    {
+      "level": 3,
+      "unlocks": {
+        "zh": "装饰进阶匠人 · 发现新的小栖地",
+        "en": "Skilled Decorator · Discover new Vignettes"
+      },
+      "reward": {
+        "zh": "创想卡：圆木展台 ×1",
+        "en": "Inspo Card: Rounded Wooden Stand ×1"
+      }
+    },
+    {
+      "level": 4,
+      "unlocks": {
+        "zh": "新晋美学顾问 · 开启星蓝图",
+        "en": "Rising Tastemaker · Unlock Blueprints"
+      },
+      "reward": {
+        "zh": "创想卡：清新花意餐桌 ×1",
+        "en": "Inspo Card: Breezy Bloom Dining Table ×1"
+      }
+    },
+    {
+      "level": 5,
+      "unlocks": {
+        "zh": "美学开拓达人 · 开启星蓝图定制与收录（上限 30）；发现新的小栖地",
+        "en": "Aesthetic Pioneer · Blueprint customization & saving (limit 30); discover new Vignettes"
+      },
+      "reward": {
+        "zh": "创想卡：美味餐吧招牌 ×1",
+        "en": "Inspo Card: Good Eats Lightbox Sign ×1"
+      }
+    },
+    {
+      "level": 6,
+      "unlocks": {
+        "zh": "先锋美学天才 · 发现新的小栖地（蓝图上限 30）",
+        "en": "Avant-Garde Prodigy · Discover new Vignettes (Blueprint limit 30)"
+      },
+      "reward": {
+        "zh": "创想卡：椒果路灯 ×1",
+        "en": "Inspo Card: Pepper Streetlamp ×1"
+      }
+    },
+    {
+      "level": 7,
+      "unlocks": {
+        "zh": "璀璨艺术明星 · 提升星蓝图定制与收录上限（40）",
+        "en": "Brilliant Art Icon · Increase Blueprint save limit (40)"
+      },
+      "reward": {
+        "zh": "络米足迹 ×800",
+        "en": "800 Footprints"
+      }
+    },
+    {
+      "level": 8,
+      "unlocks": {
+        "zh": "造景艺术大师 · 提升星蓝图上限（45）；发现新的小栖地",
+        "en": "Master Scenecrafter · Increase Blueprint limit (45); discover new Vignettes"
+      },
+      "reward": {
+        "zh": "络米足迹 ×1,000",
+        "en": "1,000 Footprints"
+      }
+    },
+    {
+      "level": 9,
+      "unlocks": {
+        "zh": "至臻艺术宗师 · 提升星蓝图定制与收录上限（50）",
+        "en": "Grandmaster of Art · Increase Blueprint save limit (50)"
+      },
+      "reward": {
+        "zh": "称号：绝世大师",
+        "en": "Title: Grandmaster"
+      }
+    }
+  ],
+  "featured": [
+    {
+      "id": "seating_nook",
+      "name": {
+        "zh": "座椅休闲地",
+        "en": "Seating Nook"
+      },
+      "stars": 1,
+      "maxSize": "3 × 3",
+      "checklist": {
+        "zh": "银杏叶长椅 ×1；花香花箱1号 ×1",
+        "en": "Ginkgo Leaf Bench ×1; Fragrant Flowerbox #1 ×1"
+      },
+      "layoutRule": {
+        "zh": "陆地 3×3 以内；银杏叶长椅紧邻花香花箱1号。",
+        "en": "On land within 3 × 3; Ginkgo Leaf Bench adjacent to Fragrant Flowerbox #1."
+      },
+      "footprints": 200,
+      "unlock": {
+        "zh": "主线备忘「装点星球的参考」",
+        "en": "Story Memo: Decorate the Planet"
+      },
+      "evidence": "verified"
+    },
+    {
+      "id": "picnic_meadow",
+      "name": {
+        "zh": "悠然野餐地",
+        "en": "Picnic Meadow"
+      },
+      "stars": 1,
+      "maxSize": "2 × 2",
+      "checklist": {
+        "zh": "桌子（1×1）×1；座椅（1×1）×1",
+        "en": "Table (1×1) ×1; Seat (1×1) ×1"
+      },
+      "layoutRule": {
+        "zh": "陆地 2×2 以内；桌子紧邻座椅摆放。",
+        "en": "On land within 2 × 2; Table adjacent to Seat."
+      },
+      "footprints": 200,
+      "unlock": {
+        "zh": "完成「座椅休闲地」布景",
+        "en": "Complete Seating Nook"
+      },
+      "evidence": "verified"
+    },
+    {
+      "id": "fenced_patch",
+      "name": {
+        "zh": "一隅围栏地",
+        "en": "Fenced Patch"
+      },
+      "stars": 1,
+      "maxSize": "2 × 2",
+      "checklist": {
+        "zh": "任意栅栏 ×4",
+        "en": "Any Fence ×4"
+      },
+      "layoutRule": {
+        "zh": "陆地 2×2 以内；所有栅栏彼此相邻。",
+        "en": "On land within 2 × 2; all fences adjacent to each other."
+      },
+      "footprints": 200,
+      "unlock": {
+        "zh": "装饰等级 2 级",
+        "en": "Decorating Skill Lv. 2"
+      },
+      "evidence": "verified"
+    },
+    {
+      "id": "vase_table",
+      "name": {
+        "zh": "瓶花闲坐地",
+        "en": "Vase Table"
+      },
+      "stars": 1,
+      "maxSize": "2 × 2",
+      "checklist": {
+        "zh": "桌子（2×2）×1；盆栽 ×1",
+        "en": "Table (2×2) ×1; Potted Plant ×1"
+      },
+      "layoutRule": {
+        "zh": "陆地 2×2 以内；将盆栽摆放在桌子上。",
+        "en": "On land within 2 × 2; place the Potted Plant on the table."
+      },
+      "footprints": 200,
+      "unlock": {
+        "zh": "装饰等级 2 级",
+        "en": "Decorating Skill Lv. 2"
+      },
+      "evidence": "verified"
+    },
+    {
+      "id": "riverside_thicket",
+      "name": {
+        "zh": "临水连丛地",
+        "en": "Riverside Thicket"
+      },
+      "stars": 1,
+      "maxSize": "4 × 4",
+      "checklist": {
+        "zh": "灌木丛 ×4",
+        "en": "Shrub ×4"
+      },
+      "layoutRule": {
+        "zh": "临水 4×4 以内；必须与水域对齐，灌木靠近水边。",
+        "en": "Waterside within 4 × 4; aligned with water, shrubs placed near the shoreline."
+      },
+      "footprints": 200,
+      "creature": {
+        "zh": "马口鱼（多源存在分歧）",
+        "en": "Hooksnout Carp (disputed across sources)"
+      },
+      "unlock": {
+        "zh": "完成「微风花丛地」布景",
+        "en": "Complete Breezy Flowerbed"
+      },
+      "evidence": "conflicting"
+    },
+    {
+      "id": "shaded_shrubs",
+      "name": {
+        "zh": "树影摇丛地",
+        "en": "Shaded Shrubs"
+      },
+      "stars": 1,
+      "maxSize": "3 × 3",
+      "checklist": {
+        "zh": "树 ×1；灌木丛 ×3",
+        "en": "Tree ×1; Shrub ×3"
+      },
+      "layoutRule": {
+        "zh": "陆地 3×3 以内；所有植物彼此相邻。",
+        "en": "On land within 3 × 3; all plants adjacent to each other."
+      },
+      "footprints": 200,
+      "creature": {
+        "zh": "甘薯龟花金虫",
+        "en": "Green Tortoise Beetle"
+      },
+      "unlock": {
+        "zh": "装饰等级 3 级",
+        "en": "Decorating Skill Lv. 3"
+      },
+      "evidence": "verified"
+    },
+    {
+      "id": "waterside_blooms",
+      "name": {
+        "zh": "花丛水影地",
+        "en": "Waterside Blooms"
+      },
+      "stars": 1,
+      "maxSize": "4 × 4",
+      "checklist": {
+        "zh": "花株 ×2；灌木丛 ×2",
+        "en": "Flower ×2; Shrub ×2"
+      },
+      "layoutRule": {
+        "zh": "临水 4×4 以内；必须与水域对齐，花株靠近水边。",
+        "en": "Waterside within 4 × 4; aligned with water, flowers placed near the shoreline."
+      },
+      "footprints": 200,
+      "creature": {
+        "zh": "黄蜻",
+        "en": "Wandering Glider"
+      },
+      "unlock": {
+        "zh": "装饰等级 3 级",
+        "en": "Decorating Skill Lv. 3"
+      },
+      "evidence": "verified"
+    },
+    {
+      "id": "breezy_flowerbed",
+      "name": {
+        "zh": "微风花丛地",
+        "en": "Breezy Flowerbed"
+      },
+      "stars": 2,
+      "maxSize": "3 × 3",
+      "checklist": {
+        "zh": "任意花株 ×6",
+        "en": "Any Flower ×6"
+      },
+      "layoutRule": {
+        "zh": "陆地 3×3 以内；所有花株彼此相邻。",
+        "en": "On land within 3 × 3; all plants adjacent to each other."
+      },
+      "footprints": 300,
+      "creature": {
+        "zh": "收获蚁",
+        "en": "Harvester Ant"
+      },
+      "evidence": "verified"
+    },
+    {
+      "id": "musical_steps",
+      "name": {
+        "zh": "踩踩音符地",
+        "en": "Musical Steps"
+      },
+      "stars": 2,
+      "maxSize": "3 × 3",
+      "checklist": {
+        "zh": "音乐地砖哆 ×1；音乐地砖唻 ×1；音乐地砖咪 ×1",
+        "en": "Music Tile: Do ×1; Music Tile: Re ×1; Music Tile: Mi ×1"
+      },
+      "layoutRule": {
+        "zh": "陆地 3×3 以内；三块音乐地砖彼此相邻。",
+        "en": "On land within 3 × 3; all three floor tiles adjacent to each other."
+      },
+      "footprints": 300,
+      "unlock": {
+        "zh": "装饰等级 5 级",
+        "en": "Decorating Skill Lv. 5"
+      },
+      "evidence": "verified"
+    },
+    {
+      "id": "creekside_cookout",
+      "name": {
+        "zh": "听溪炊火地",
+        "en": "Creekside Cookout"
+      },
+      "stars": 2,
+      "maxSize": "4 × 4",
+      "checklist": {
+        "zh": "树 ×1；桌子 ×1；简易火盆架 ×1；烧烤料理 ×1",
+        "en": "Tree ×1; Table ×1; Simple Brazier Stand ×1; Grilled Dish ×1"
+      },
+      "layoutRule": {
+        "zh": "临水 4×4 以内；必须与水域对齐。",
+        "en": "Waterside within 4 × 4; must be aligned with water."
+      },
+      "footprints": 300,
+      "creature": {
+        "zh": "红纹鳜",
+        "en": "Red-Striped Perch"
+      },
+      "unlock": {
+        "zh": "装饰等级 4 级",
+        "en": "Decorating Skill Lv. 4"
+      },
+      "evidence": "verified"
+    },
+    {
+      "id": "lantern_lit_sands",
+      "name": {
+        "zh": "晚灯响沙地",
+        "en": "Lantern-lit Sands"
+      },
+      "stars": 3,
+      "maxSize": "3 × 3",
+      "checklist": {
+        "zh": "绿色街心遮阳伞 ×1；条纹沙滩躺椅 ×1；桌子 ×1；照明 ×1",
+        "en": "Green Street Patio Umbrella ×1; Striped Beach Lounger ×1; Table ×1; Lighting ×1"
+      },
+      "layoutRule": {
+        "zh": "沙滩 3×3 以内；整组布置必须放在沙滩上。",
+        "en": "Within 3 × 3; entire setup must be placed on the beach."
+      },
+      "footprints": 400,
+      "creature": {
+        "zh": "心鸟蛤",
+        "en": "Heart Cockle"
+      },
+      "unlock": {
+        "zh": "装饰等级 4 级",
+        "en": "Decorating Skill Lv. 4"
+      },
+      "evidence": "verified"
+    },
+    {
+      "id": "stargazing_camp",
+      "name": {
+        "zh": "观星露营地",
+        "en": "Stargazing Camp"
+      },
+      "stars": 3,
+      "maxSize": "4 × 4",
+      "checklist": {
+        "zh": "灿烂星双人椅 ×1；灿烂星篝火 ×1；座椅 ×2；灿烂星路灯 ×1；灿烂星灯瓶 ×1",
+        "en": "Radiant Star Bench ×1; Radiant Star Campfire ×1; Seat ×2; Radiant Star Streetlamp ×1; Radiant Star Jar ×1"
+      },
+      "layoutRule": {
+        "zh": "陆地 4×4 以内；全部清单家具置于布景区内即可。",
+        "en": "On land within 4 × 4; place all checklist items inside the zone."
+      },
+      "footprints": 400,
+      "unlock": {
+        "zh": "剧情 Memo 任务",
+        "en": "Story Memo"
+      },
+      "evidence": "verified"
+    }
+  ],
+  "sources": [
+    {
+      "label": "GameNavi — 星布谷地小栖地（Vignette）一览（38 项 / 11,500 足迹）",
+      "url": "https://gamenavi.net/zh/petit-planet/guides/vignettes/",
+      "kind": "guide",
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "label": "星布谷地 BWIKI — 小栖地与装饰等级表",
+      "url": "https://wiki.biligame.com/xbgd/%E5%B0%8F%E6%A0%96%E5%9C%B0",
+      "kind": "wiki",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "label": "Gameta — Petit Planet Vignettes List (42 sets)",
+      "url": "https://gameta.gg/petit-planet/vignettes/",
+      "kind": "wiki"
+    },
+    {
+      "label": "Gameta — 星布谷地小栖地列表（简体中文）",
+      "url": "https://gameta.gg/petit-planet/zh-hans/vignettes/",
+      "kind": "wiki"
+    },
+    {
+      "label": "Miracle Parade — Vignettes Guide & Decorating Skill Rewards (34 sets)",
+      "url": "https://miracleparade.com/guides/vignettes",
+      "kind": "guide",
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "label": "Output Lag — Petit Planet Vignettes (All 42)",
+      "url": "https://outputlag.com/guides/petit-planet-vignettes/",
+      "kind": "guide",
+      "updatedAt": "2026-12-29"
+    }
+  ]
+}

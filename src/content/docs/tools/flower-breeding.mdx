@@ -1,0 +1,23 @@
+---
+title: 花卉杂交实验室与花田规划器
+description: 查询《星布谷地》全 14 种花卉的杂交配方与分步培育路线，使用花田沙盘预览正交候选结果并记录采摘耐久。
+---
+
+import FlowerBreedingLab from '../../../components/tools/FlowerBreedingLab.tsx';
+import flowersData from '../../../data/flowers.json';
+
+<div class="nc-tool-wide not-content">
+  <FlowerBreedingLab client:load data={flowersData} locale="zh-CN" />
+</div>
+
+## 延伸阅读
+
+- [农作杂交、露卡树与料理图鉴](/archive/farming-and-cooking/) — 作物变异、露卡树成长与料理配方
+- [魔发小铺与染发机制指南](/archive/hair-dye/) — 鲜花染发色系与兑换规则
+
+## 数据说明
+
+- 配方标注了来源情况：社区共识、存在分歧或单源待核；有分歧的配对会并列列出。
+- 官方未公布杂交概率，花田沙盘只展示正交（↑↓←→）相邻配对的候选结果（并可能克隆亲本）。
+- 沙盘底部折叠的「出花率模拟」采用社区统计模型（M1 / M3 / M0），仅用于对比不同摆法的相对表现。
+- 已有花色与耐久记录保存在当前浏览器的本地存储中，不上传服务器。

@@ -7,11 +7,13 @@ const isEn = Astro.locals.starlightRoute?.lang === 'en' || /^\/en(\/|$)/.test(pa
 const normalizedPath = pathname.replace(/^\/en(?=\/|$)/, '') || '/';
 
 const sections = [
+  { label: isEn ? 'Wiki' : '百科', prefix: '/wiki', groupLabel: isEn ? 'Wiki & Tools' : '百科与工坊' },
+  { label: isEn ? 'Tools' : '工坊', prefix: '/tools', groupLabel: isEn ? 'Wiki & Tools' : '百科与工坊' },
   { label: isEn ? 'Chronicle' : '编年史', prefix: '/chronicle', groupLabel: isEn ? 'Starsea Chronicle' : '星海编年史' },
   { label: isEn ? 'Neighbors' : '人物志', prefix: '/neighbors', groupLabel: isEn ? 'Neighbors & Characters' : '街市人物志' },
-  { label: isEn ? 'Stories' : '旅人故事集', prefix: '/stories', groupLabel: isEn ? 'Traveler Stories' : '旅人故事集' },
-  { label: isEn ? 'Almanac' : '风物与生活手账', prefix: '/archive', groupLabel: isEn ? 'Flora & Living Almanac' : '风物与生活手账' },
-  { label: isEn ? 'About' : '关于我们', prefix: '/preface', groupLabel: isEn ? 'About' : '关于我们' },
+  { label: isEn ? 'Stories' : '故事集', prefix: '/stories', groupLabel: isEn ? 'Traveler Stories' : '旅人故事集' },
+  { label: isEn ? 'Almanac' : '风物手账', prefix: '/archive', groupLabel: isEn ? 'Flora & Living Almanac' : '风物与生活手账' },
+  { label: isEn ? 'About' : '关于', prefix: '/preface', groupLabel: isEn ? 'About' : '关于我们' },
 ];
 
 const activeSection = sections.find((s) => normalizedPath.startsWith(s.prefix));
@@ -51,7 +53,9 @@ const flatToc = toc ? flattenToc(toc.items as TocItem[]) : [];
 <aside id="nc-drawer-tree" class="nc-right-drawer" aria-label={isEn ? 'Section Contents' : '本卷列表树'} aria-hidden="true">
   <div class="nc-drawer-head">
     <span class="nc-drawer-title">{activeSection ? activeSection.label : (isEn ? 'Chapters' : '章节列表')}</span>
-    <button type="button" class="nc-drawer-close" data-close-drawer aria-label={isEn ? 'Close' : '关闭'}>✕</button>
+    <button type="button" class="nc-drawer-close" data-close-drawer aria-label={isEn ? 'Close' : '关闭'}>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+    </button>
   </div>
   <div class="nc-drawer-body">
     <SidebarSublist sublist={filteredSidebar} />
@@ -62,7 +66,9 @@ const flatToc = toc ? flattenToc(toc.items as TocItem[]) : [];
 <aside id="nc-drawer-toc" class="nc-right-drawer" aria-label={isEn ? 'On this page' : '本页目录'} aria-hidden="true">
   <div class="nc-drawer-head">
     <span class="nc-drawer-title">{isEn ? 'On this page' : '本页目录'}</span>
-    <button type="button" class="nc-drawer-close" data-close-drawer aria-label={isEn ? 'Close' : '关闭'}>✕</button>
+    <button type="button" class="nc-drawer-close" data-close-drawer aria-label={isEn ? 'Close' : '关闭'}>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+    </button>
   </div>
   <div class="nc-drawer-body">
     {
@@ -294,6 +300,14 @@ const flatToc = toc ? flattenToc(toc.items as TocItem[]) : [];
         });
       }
     };
+
+    // /wiki/ 与 /en/wiki/ 每次打开默认收起左右侧边栏（不写入 localStorage，用户仍可随时点击悬浮球展开）
+    const isWikiPortal = /^\/(en\/)?wiki\/?$/.test(window.location.pathname);
+    if (isWikiPortal) {
+      body.classList.add('nc-left-collapsed', 'nc-right-collapsed');
+      fabTree?.setAttribute('aria-expanded', 'false');
+      fabToc?.setAttribute('aria-expanded', 'false');
+    }
 
     initResizers();
   })();

@@ -1,0 +1,702 @@
+/* BWIKI-inspired high-density Wiki Portal & Tools Workshop layout (token-driven) */
+
+.nc-wiki-wide {
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  color: var(--nc-text, var(--sl-color-text));
+  margin-top: 0.5rem;
+}
+
+/* Compact intro strip (replaces verbose hero block) */
+.nc-wiki-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--nc-border, var(--sl-color-hairline));
+  border-inline-start: 4px solid var(--nc-accent, var(--sl-color-accent));
+  border-radius: var(--nc-radius-md, 12px);
+  background-color: var(--nc-surface-elevated, var(--sl-color-bg-nav));
+}
+
+.nc-wiki-intro-main {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  flex: 1 1 20rem;
+}
+
+.nc-wiki-intro-icon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--nc-radius-sm, 8px);
+  background-color: var(--nc-surface-muted, var(--sl-color-gray-6));
+  border: 1px solid var(--nc-border, var(--sl-color-hairline));
+}
+
+.nc-wiki-intro-icon img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  display: block;
+}
+
+.nc-wiki-intro-text {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.48;
+  color: var(--nc-text, var(--sl-color-text));
+}
+
+.nc-wiki-intro-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.nc-wiki-chip-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.22rem 0.6rem;
+  border-radius: var(--nc-radius-pill, 999px);
+  border: 1px solid var(--nc-border, var(--sl-color-hairline));
+  background-color: var(--nc-surface, var(--sl-color-bg));
+  color: var(--nc-text, var(--sl-color-text));
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 140ms ease, color 140ms ease, background-color 140ms ease;
+}
+
+.nc-wiki-chip-link:hover {
+  border-color: var(--nc-accent, var(--sl-color-accent));
+  background-color: var(--nc-accent-bg, var(--sl-color-accent-low));
+  color: var(--nc-accent, var(--sl-color-text-accent));
+}
+
+/* Stats Ribbon (图鉴数据条) */
+.nc-stats-ribbon {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  border: 1px solid var(--nc-border, var(--sl-color-hairline));
+  border-radius: var(--nc-radius-md, 12px);
+  background-color: var(--nc-surface-elevated, var(--sl-color-bg-nav));
+  overflow: hidden;
+  box-shadow: var(--nc-shadow-sm, none);
+}
+
+.nc-stat-cell {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.1rem;
+  padding: 0.58rem 0.7rem;
+  text-decoration: none;
+  color: var(--nc-text, var(--sl-color-text));
+  border-inline-end: 1px solid var(--nc-border, var(--sl-color-hairline));
+  transition: background-color 140ms ease;
+  min-width: 0;
+}
+
+.nc-stat-cell:last-child {
+  border-inline-end: none;
+}
+
+.nc-stat-cell:hover {
+  background-color: var(--nc-accent-bg, var(--sl-color-accent-low));
+}
+
+.nc-stat-cell:focus-visible {
+  outline: 2px solid var(--nc-accent, var(--sl-color-accent));
+  outline-offset: -2px;
+}
+
+.nc-stat-value {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--nc-accent, var(--sl-color-text-accent));
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nc-stat-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--nc-text, var(--sl-color-text));
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nc-stat-sub {
+  font-size: 0.7rem;
+  line-height: 1.25;
+  color: var(--nc-text-muted, var(--sl-color-gray-3));
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 64rem) {
+  .nc-stats-ribbon {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .nc-stat-cell:nth-child(3n) {
+    border-inline-end: none;
+  }
+  .nc-stat-cell:nth-child(-n+3) {
+    border-bottom: 1px solid var(--nc-border, var(--sl-color-hairline));
+  }
+}
+
+@media (max-width: 34rem) {
+  .nc-stats-ribbon {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .nc-stat-cell:nth-child(3n) {
+    border-inline-end: 1px solid var(--nc-border, var(--sl-color-hairline));
+  }
+  .nc-stat-cell:nth-child(2n) {
+    border-inline-end: none;
+  }
+  .nc-stat-cell:nth-child(-n+4) {
+    border-bottom: 1px solid var(--nc-border, var(--sl-color-hairline));
+  }
+}
+
+/* 2-Column BWIKI Dashboard (60% / 40%) */
+.nc-wiki-dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1.52fr) minmax(0, 1fr);
+  gap: 0.85rem;
+  align-items: start;
+}
+
+.nc-wiki-col-main,
+.nc-wiki-col-side {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  min-width: 0;
+}
+
+@media (max-width: 60rem) {
+  .nc-wiki-dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Quick Tools Stack (right sidebar) */
+.nc-tool-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.nc-tool-tile {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.52rem 0.65rem;
+  border-radius: var(--nc-radius-sm, 8px);
+  border: 1px solid var(--nc-border, var(--sl-color-hairline));
+  background-color: var(--nc-surface, var(--sl-color-bg));
+  color: var(--nc-text, var(--sl-color-text));
+  text-decoration: none;
+  transition: border-color 140ms ease, background-color 140ms ease, transform 140ms ease;
+}
+
+.nc-tool-tile:hover {
+  border-color: var(--nc-accent, var(--sl-color-accent));
+  background-color: var(--nc-accent-bg, var(--sl-color-accent-low));
+  transform: translateX(1px);
+}
+
+.nc-tool-tile:focus-visible {
+  outline: 2px solid var(--nc-accent, var(--sl-color-accent));
+  outline-offset: 2px;
+}
+
+.nc-tool-tile-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--nc-radius-sm, 8px);
+  background-color: var(--nc-surface-muted, var(--sl-color-gray-6));
+  border: 1px solid var(--nc-border, var(--sl-color-hairline));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nc-tool-tile-icon img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  display: block;
+}
+
+.nc-tool-tile-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.nc-tool-tile-top {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.nc-tool-tile-title {
+  font-size: 0.87rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--nc-text, var(--sl-color-text));
+}
+
+.nc-tool-tile-desc {
+  font-size: 0.74rem;
+  line-height: 1.35;
+  color: var(--nc-text-muted, var(--sl-color-gray-3));
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nc-tool-tile-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.05rem 0.4rem;
+  border-radius: var(--nc-radius-pill, 999px);
+  font-size: 0.66rem;
+  font-weight: 700;
+  line-height: 1.35;
+  background-color: var(--nc-ev-official-bg, #E6F4EA);
+  color: var(--nc-ev-official-fg, #1E6B3A);
+}
+
+.nc-tool-tile-badge[data-tone='hub'] {
+  background-color: var(--nc-accent-bg, #FBE9C8);
+  color: var(--nc-accent, #C9762E);
+}
+
+.nc-tool-tile-chevron {
+  width: 15px;
+  height: 15px;
+  color: var(--nc-text-muted, var(--sl-color-gray-3));
+  flex-shrink: 0;
+}
+
+/* Focus Neighbors Grid (right sidebar) */
+.nc-focus-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.42rem;
+}
+
+@media (max-width: 28rem) {
+  .nc-focus-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.nc-focus-card {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.44rem 0.55rem;
+  border-radius: var(--nc-radius-sm, 8px);
+  border: 1px solid var(--nc-border, var(--sl-color-hairline));
+  background-color: var(--nc-surface, var(--sl-color-bg));
+  color: var(--nc-text, var(--sl-color-text));
+  text-decoration: none;
+  min-width: 0;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.nc-focus-card:hover {
+  border-color: var(--nc-accent, var(--sl-color-accent));
+  background-color: var(--nc-accent-bg, var(--sl-color-accent-low));
+}
+
+.nc-focus-card:focus-visible {
+  outline: 2px solid var(--nc-accent, var(--sl-color-accent));
+  outline-offset: 2px;
+}
+
+.nc-focus-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  font-weight: 800;
+  flex-shrink: 0;
+  border: 1px solid var(--nc-border, var(--sl-color-hairline));
+  background-color: var(--nc-surface-muted, var(--sl-color-gray-6));
+  color: var(--nc-text, var(--sl-color-text));
+}
+
+.nc-focus-avatar[data-galaxy='bazaar'] {
+  background-color: var(--nc-accent-bg, #FBE9C8);
+  color: var(--nc-accent, #C9762E);
+}
+
+.nc-focus-avatar[data-galaxy='hexia'] {
+  background-color: var(--nc-ev-official-bg, #E6F4EA);
+  color: var(--nc-ev-official-fg, #1E6B3A);
+}
+
+.nc-focus-avatar[data-galaxy='norvan'] {
+  background-color: var(--nc-ev-verified-bg, #E3F2FD);
+  color: var(--nc-ev-verified-fg, #15588A);
+}
+
+.nc-focus-avatar[data-galaxy='taffeh'] {
+  background-color: var(--nc-ev-conflicting-bg, #FFF3E0);
+  color: var(--nc-ev-conflicting-fg, #9A4D00);
+}
+
+.nc-focus-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.06rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.nc-focus-name-row {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+.nc-focus-name {
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nc-focus-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.02rem 0.32rem;
+  border-radius: 4px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  line-height: 1.3;
+  flex-shrink: 0;
+  background-color: var(--nc-ev-verified-bg, #E3F2FD);
+  color: var(--nc-ev-verified-fg, #15588A);
+}
+
+.nc-focus-tag[data-tone='host'] {
+  background-color: var(--nc-accent-bg, #FBE9C8);
+  color: var(--nc-accent, #C9762E);
+}
+
+.nc-focus-role {
+  font-size: 0.7rem;
+  line-height: 1.25;
+  color: var(--nc-text-muted, var(--sl-color-gray-3));
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Changelog compact table (right sidebar) */
+.nc-changelog-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.nc-changelog-row {
+  display: grid;
+  grid-template-columns: 3.1rem 2.9rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.36rem 0;
+  border-bottom: 1px dashed var(--nc-border, var(--sl-color-hairline));
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+
+.nc-changelog-row:first-child {
+  padding-top: 0;
+}
+
+.nc-changelog-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.nc-changelog-date {
+  font-family: var(--sl-font-mono, ui-monospace, monospace);
+  font-size: 0.74rem;
+  color: var(--nc-text-muted, var(--sl-color-gray-3));
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.nc-changelog-type {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.06rem 0.34rem;
+  border-radius: 4px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  white-space: nowrap;
+  background-color: var(--nc-ev-official-bg, #E6F4EA);
+  color: var(--nc-ev-official-fg, #1E6B3A);
+}
+
+.nc-changelog-type[data-kind='update'] {
+  background-color: var(--nc-ev-verified-bg, #E3F2FD);
+  color: var(--nc-ev-verified-fg, #15588A);
+}
+
+.nc-changelog-type[data-kind='fix'] {
+  background-color: var(--nc-ev-conflicting-bg, #FFF3E0);
+  color: var(--nc-ev-conflicting-fg, #9A4D00);
+}
+
+.nc-changelog-link {
+  color: var(--nc-text, var(--sl-color-text));
+  text-decoration: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nc-changelog-link:hover {
+  color: var(--nc-accent, var(--sl-color-text-accent));
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Evidence Legend compact strip */
+.nc-ev-legend-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.nc-ev-legend-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.nc-ev-legend-note {
+  margin: 0;
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: var(--nc-text-muted, var(--sl-color-gray-3));
+}
+
+.nc-ev-legend-note a {
+  color: var(--nc-accent, var(--sl-color-text-accent));
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nc-ev-legend-note a:hover {
+  text-decoration: underline;
+}
+
+/* Compact Tools Workshop Roadmap Table */
+.nc-roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: 0.55rem;
+}
+
+.nc-roadmap-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.62rem 0.75rem;
+  border-radius: var(--nc-radius-sm, 8px);
+  border: 1px solid var(--nc-border, var(--sl-color-hairline));
+  background-color: var(--nc-surface, var(--sl-color-bg));
+  color: var(--nc-text, var(--sl-color-text));
+  text-decoration: none;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.nc-roadmap-item:hover {
+  border-color: var(--nc-accent, var(--sl-color-accent));
+  background-color: var(--nc-surface-muted, var(--sl-color-gray-6));
+}
+
+.nc-roadmap-item:focus-visible {
+  outline: 2px solid var(--nc-accent, var(--sl-color-accent));
+  outline-offset: 2px;
+}
+
+.nc-roadmap-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.nc-roadmap-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.nc-roadmap-title {
+  font-size: 0.87rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.nc-roadmap-status {
+  padding: 0.04rem 0.38rem;
+  border-radius: var(--nc-radius-pill, 999px);
+  font-size: 0.66rem;
+  font-weight: 600;
+  white-space: nowrap;
+  background-color: var(--nc-surface-muted, var(--sl-color-gray-6));
+  color: var(--nc-text-muted, var(--sl-color-gray-3));
+  border: 1px solid var(--nc-border, var(--sl-color-hairline));
+}
+
+.nc-roadmap-desc {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.42;
+  color: var(--nc-text-muted, var(--sl-color-gray-3));
+}
+
+/* Remove extra margin around Navbox inside wide wiki portal */
+.nc-wiki-wide .nc-navbox {
+  margin: 0.15rem 0 0.5rem;
+}
+
+/* Keep small note clean inside tools hub */
+.nc-wiki-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: var(--nc-radius-sm, 8px);
+  border: 1px solid var(--nc-border, var(--sl-color-hairline));
+  border-inline-start: 3px solid var(--nc-accent, var(--sl-color-accent));
+  background-color: var(--nc-surface-muted, var(--sl-color-gray-6));
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--nc-text-muted, var(--sl-color-gray-3));
+}
+
+.nc-wiki-note a {
+  color: var(--nc-accent, var(--sl-color-text-accent));
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nc-wiki-note a:hover {
+  text-decoration: underline;
+}
+
+.nc-wiki-note-icon {
+  width: 15px;
+  height: 15px;
+  margin-top: 0.16rem;
+  flex-shrink: 0;
+  color: var(--nc-accent, var(--sl-color-text-accent));
+}
+
+/* Homepage featured neighbor cards (prevent name & role merging) */
+.nc-focus-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+@media (max-width: 520px) {
+  .nc-focus-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.nc-focus-card {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.48rem 0.65rem;
+  border-radius: var(--nc-radius-sm, 8px);
+  border: 1px solid var(--nc-border);
+  background: var(--nc-surface-muted);
+  text-decoration: none;
+  color: var(--nc-text);
+  min-width: 0;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.nc-focus-card:hover {
+  border-color: var(--nc-accent);
+  background: var(--nc-accent-bg);
+}
+
+.nc-focus-card img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.nc-focus-card > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+  min-width: 0;
+}
+
+.nc-focus-card strong {
+  font-size: 0.86rem;
+  line-height: 1.25;
+  color: var(--nc-text);
+}
+
+.nc-focus-card span {
+  font-size: 0.72rem;
+  line-height: 1.25;
+  color: var(--nc-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

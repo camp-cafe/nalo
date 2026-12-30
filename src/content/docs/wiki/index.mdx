@@ -1,0 +1,532 @@
+---
+title: 星布谷地百科总览
+description: 按 BWIKI 高密度检索架构整理的《星布谷地》全站百科门户：图鉴数据条、当季活动与区服重置、核心系统目录框、聚焦友邻、实用工具与核验日志。
+---
+
+import '../../../components/wiki/wiki-portal.css';
+import EvidenceBadge from '../../../components/wiki/EvidenceBadge.astro';
+import Navbox from '../../../components/wiki/Navbox.astro';
+import ResetCountdown from '../../../components/wiki/ResetCountdown.tsx';
+import WikiSectionBox from '../../../components/wiki/WikiSectionBox.astro';
+import eventsData from '../../../data/events.json';
+import flowersData from '../../../data/flowers.json';
+import musicTilesData from '../../../data/music-tiles.json';
+import neighborsData from '../../../data/neighbors.json';
+import vignettesData from '../../../data/vignettes.json';
+
+export const animalNeighborCount = neighborsData.neighbors.filter(
+  (n) => !['bazaar', 'planet'].includes(n.galaxy)
+).length;
+export const totalCharacterCount = neighborsData.neighbors.length;
+export const totalVignetteFootprints = vignettesData.totalFootprints.toLocaleString('en-US');
+
+<div class="nc-wiki-wide not-content">
+  <div class="nc-wiki-intro">
+    <div class="nc-wiki-intro-main">
+      <span class="nc-wiki-intro-icon" aria-hidden="true">
+        <img src="/icons/features/cafe.svg" alt="" width="24" height="24" loading="eager" />
+      </span>
+      <p class="nc-wiki-intro-text">
+        娜洛的档案馆索引：按类别快速查找友邻、生物、花卉、料理、商店、节庆与实用工具。
+      </p>
+    </div>
+    <div class="nc-wiki-intro-meta">
+      <a class="nc-wiki-chip-link" href="/preface/editorial-guide/">编纂凡例</a>
+      <a class="nc-wiki-chip-link" href="/preface/roadmap/">扩展路线</a>
+      <a class="nc-wiki-chip-link" href="/tools/">工具工坊</a>
+    </div>
+  </div>
+
+  <nav class="nc-stats-ribbon" aria-label="图鉴数据条">
+    <a class="nc-stat-cell" href="/tools/flower-breeding/">
+      <span class="nc-stat-value">{flowersData.totalSpecies} 种 · {flowersData.totalColors} 色</span>
+      <span class="nc-stat-label">花卉杂交图鉴</span>
+      <span class="nc-stat-sub">数据库已核</span>
+    </a>
+    <a class="nc-stat-cell" href="/archive/creatures-overview/">
+      <span class="nc-stat-value">317+ 种</span>
+      <span class="nc-stat-label">万象馆生物</span>
+      <span class="nc-stat-sub">常驻 269 + 季区 48</span>
+    </a>
+    <a class="nc-stat-cell" href="/archive/farming-and-cooking/">
+      <span class="nc-stat-value">153 道</span>
+      <span class="nc-stat-label">料理食谱</span>
+      <span class="nc-stat-sub">六大生活增益</span>
+    </a>
+    <a class="nc-stat-cell" href="/archive/vignettes/">
+      <span class="nc-stat-value">{vignettesData.totalCount} 座</span>
+      <span class="nc-stat-label">小栖地图鉴</span>
+      <span class="nc-stat-sub">累计 {totalVignetteFootprints} 足迹</span>
+    </a>
+    <a class="nc-stat-cell" href="/archive/music-tiles/">
+      <span class="nc-stat-value">{musicTilesData.tiles.length} 种</span>
+      <span class="nc-stat-label">音乐地砖</span>
+      <span class="nc-stat-sub">C4–C5 全音阶</span>
+    </a>
+    <a class="nc-stat-cell" href="/neighbors/villagers/">
+      <span class="nc-stat-value">{animalNeighborCount} 位</span>
+      <span class="nc-stat-label">动物友邻</span>
+      <span class="nc-stat-sub">全站 {totalCharacterCount} 角色</span>
+    </a>
+  </nav>
+
+  <div class="nc-wiki-dashboard">
+    <div class="nc-wiki-col-main">
+      <ResetCountdown
+        client:load
+        locale="zh-CN"
+        servers={eventsData.servers}
+        events={eventsData.events}
+        updatedAt={eventsData.updatedAt}
+      />
+
+      <WikiSectionBox
+        title="友邻与 NPC"
+        icon="/icons/features/neighbors.svg"
+        count={`${totalCharacterCount} 档案`}
+        moreHref="/neighbors/villagers/"
+        moreLabel="友邻总览"
+        tone="default"
+        groups={[
+          {
+            label: '速查索引',
+            links: [
+              { text: '动物友邻图鉴总览', href: '/neighbors/villagers/' },
+              { text: '好感与送礼指南', href: '/neighbors/villager-profiles/', badge: '高频', badgeTone: 'tool' },
+            ],
+          },
+          {
+            label: '星空街市',
+            links: [
+              { text: '娜洛（野咖啡）', href: '/neighbors/nalo/' },
+              { text: '谷多曼 / 瑞芙 / 阿莱 / 西薇 / 菲乐 / 妮妙', href: '/neighbors/plaza-ai/' },
+            ],
+          },
+          {
+            label: '星球常驻',
+            links: [
+              { text: '莫白', href: '/neighbors/mobai/' },
+              { text: '艾莎莎尼', href: '/neighbors/elsasani/' },
+              { text: '格连（碎钱收购）', href: '/neighbors/glenn/' },
+              { text: '墨尔斯', href: '/neighbors/mors/' },
+              { text: '崔西', href: '/neighbors/trixie/' },
+            ],
+          },
+          {
+            label: '禾夏星系',
+            links: [
+              { text: '云果', href: '/neighbors/yunguo/' },
+              { text: '伊佐奇', href: '/neighbors/isaki/' },
+              { text: '多杰朗', href: '/neighbors/dorjelang/' },
+              { text: '蛮蛮', href: '/neighbors/manna/' },
+              { text: '鹤玉', href: '/neighbors/heyu/', badge: '限定', badgeTone: 'limited' },
+            ],
+          },
+          {
+            label: '塔法星系',
+            links: [
+              { text: '萨飞里', href: '/neighbors/safiri/' },
+              { text: '哈佩诺', href: '/neighbors/harpeno/' },
+              { text: '缇卡', href: '/neighbors/tika/' },
+            ],
+          },
+          {
+            label: '诺森星系',
+            links: [
+              { text: '绵朵莉', href: '/neighbors/medowlyn/', badge: '限定', badgeTone: 'limited' },
+              { text: '热贝尔', href: '/neighbors/rebella/', badge: '限定', badgeTone: 'limited' },
+              { text: '幻雪', href: '/neighbors/frostia/', badge: '测试', badgeTone: 'beta' },
+            ],
+          },
+          {
+            label: '帕夏星系',
+            links: [
+              { text: '纳蕾娜', href: '/neighbors/nerina/', badge: '测试', badgeTone: 'beta' },
+            ],
+          },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="生态与生物"
+        icon="/icons/features/fishing.svg"
+        count="317+ 种"
+        moreHref="/archive/creatures-overview/"
+        moreLabel="生物总览"
+        tone="sky"
+        links={[
+          { text: '万象馆生物与刷新机制总览', href: '/archive/creatures-overview/', badge: '新', badgeTone: 'new' },
+          { text: '鱼类图鉴（139–140）', href: '/archive/creatures-overview/' },
+          { text: '昆虫图鉴（96–98）', href: '/archive/creatures-overview/' },
+          { text: '潮间带生物（82–87）', href: '/archive/creatures-overview/' },
+          { text: '沐雪季 H84 季节生物（48）', href: '/chronicle/festivals-snowfall/', badge: '当季', badgeTone: 'limited' },
+          { text: '星球生态与植被差异', href: '/archive/planet-life/' },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="种植与花卉"
+        icon="/icons/features/farming.svg"
+        count="14 种 · 93 色"
+        moreHref="/archive/farming-and-cooking/"
+        moreLabel="农作档案"
+        tone="leaf"
+        links={[
+          { text: '农作杂交与露卡树 40 级', href: '/archive/farming-and-cooking/' },
+          { text: '花卉杂交计算器', href: '/tools/flower-breeding/', badge: '工具', badgeTone: 'tool' },
+          { text: '九宫格变异与梦幻果王', href: '/archive/farming-and-cooking/' },
+          { text: '鲜花染色原料对照', href: '/archive/hair-dye/' },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="料理与咖啡"
+        icon="/icons/features/cafe.svg"
+        count="153 道"
+        moreHref="/archive/cafe-menu/"
+        moreLabel="咖啡菜单"
+        tone="accent"
+        links={[
+          { text: '野咖啡风味与研发手册', href: '/archive/cafe-menu/' },
+          { text: '153 道料理与六大生活增益', href: '/archive/farming-and-cooking/' },
+          { text: '娜洛喜好饮品与吧台彩蛋', href: '/neighbors/nalo/' },
+          { text: '友邻送礼食谱速查', href: '/neighbors/villager-profiles/' },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="家装、小栖地与染色"
+        icon="/icons/features/decor.svg"
+        count="38 小栖地"
+        moreHref="/archive/vignettes/"
+        moreLabel="小栖地档案"
+        tone="default"
+        links={[
+          { text: '音乐地砖图鉴（8 音 · 碎钱售价）', href: '/archive/music-tiles/', badge: '新', badgeTone: 'new' },
+          { text: '音乐地砖排谱器', href: '/tools/music-tiles/', badge: '工具', badgeTone: 'tool' },
+          { text: '小栖地百科与装饰等级（38 座）', href: '/archive/vignettes/', badge: '新', badgeTone: 'new' },
+          { text: '魔发小铺与染发机制指南', href: '/archive/hair-dye/', badge: '新', badgeTone: 'new' },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="星海旅行与星球"
+        icon="/icons/features/star-sea.svg"
+        moreHref="/archive/starsea-voyages/"
+        moreLabel="星海航行"
+        tone="sky"
+        links={[
+          { text: '星海航行与星屿档案', href: '/archive/starsea-voyages/' },
+          { text: '商店与货币图鉴', href: '/archive/shops-and-currencies/' },
+          { text: '星球生态、生活与基建', href: '/archive/planet-life/' },
+          { text: '2026 公测开服档案', href: '/chronicle/launch-notes/' },
+          { text: '格连商店与碎钱日常循环', href: '/neighbors/glenn/' },
+        ]}
+      />
+
+      <WikiSectionBox
+        title="编年史与故事"
+        icon="/icons/general/calendar.svg"
+        moreHref="/chronicle/timeline/"
+        moreLabel="大事记"
+        tone="default"
+        groups={[
+          {
+            label: '版本与节日',
+            links: [
+              { text: '测试至公测大事记', href: '/chronicle/timeline/' },
+              { text: '沐雪季与冬日节庆档案', href: '/chronicle/festivals-snowfall/', badge: '新', badgeTone: 'new' },
+              { text: '2026 公测开服档案', href: '/chronicle/launch-notes/' },
+              { text: '官方公告与热修归档', href: '/chronicle/launch-patches/' },
+              { text: '幕后访谈与技术考据', href: '/chronicle/behind-the-scenes/' },
+              { text: '社区记忆与名场面', href: '/chronicle/community-memes/' },
+            ],
+          },
+          {
+            label: '旅人故事集',
+            links: [
+              { text: '序言', href: '/stories/preface/' },
+              { text: '深夜吧台', href: '/stories/midnight-bar/' },
+              { text: '破冰时刻', href: '/stories/icebreaker/' },
+              { text: '重逢', href: '/stories/reunion/' },
+              { text: '整活日常', href: '/stories/shenanigans/' },
+              { text: '回响', href: '/stories/echoes/' },
+              { text: '公测满月与沐雪季', href: '/stories/snowfall-memories/' },
+            ],
+          },
+          {
+            label: '站点说明',
+            links: [
+              { text: '关于野咖啡', href: '/preface/about/' },
+              { text: '编纂凡例与引用规范', href: '/preface/editorial-guide/' },
+              { text: '后续内容扩展架构', href: '/preface/roadmap/' },
+            ],
+          },
+        ]}
+      />
+    </div>
+
+    <aside class="nc-wiki-col-side">
+      <WikiSectionBox
+        title="实用工具快捷栏"
+        icon="/icons/general/settings.svg"
+        moreHref="/tools/"
+        moreLabel="全部工具"
+        tone="accent"
+      >
+        <div class="nc-tool-stack">
+          <a class="nc-tool-tile" href="/tools/music-tiles/">
+            <span class="nc-tool-tile-icon" aria-hidden="true">
+              <img src="/icons/general/star.svg" alt="" width="22" height="22" loading="lazy" />
+            </span>
+            <span class="nc-tool-tile-body">
+              <span class="nc-tool-tile-top">
+                <span class="nc-tool-tile-title">音乐地砖排谱器</span>
+                <span class="nc-tool-tile-badge">已上线</span>
+              </span>
+              <span class="nc-tool-tile-desc">8 音可视化铺设 · 步行/奔跑变速试听 · 预设曲谱</span>
+            </span>
+            <svg class="nc-tool-tile-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+          </a>
+
+          <a class="nc-tool-tile" href="/tools/flower-breeding/">
+            <span class="nc-tool-tile-icon" aria-hidden="true">
+              <img src="/icons/features/farming.svg" alt="" width="22" height="22" loading="lazy" />
+            </span>
+            <span class="nc-tool-tile-body">
+              <span class="nc-tool-tile-top">
+                <span class="nc-tool-tile-title">花卉杂交计算器</span>
+                <span class="nc-tool-tile-badge">已上线</span>
+              </span>
+              <span class="nc-tool-tile-desc">14 种花卉 93 色反查 · 耐久浇水与染发对照</span>
+            </span>
+            <svg class="nc-tool-tile-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+          </a>
+
+          <a class="nc-tool-tile" href="/tools/">
+            <span class="nc-tool-tile-icon" aria-hidden="true">
+              <img src="/icons/general/explore.svg" alt="" width="22" height="22" loading="lazy" />
+            </span>
+            <span class="nc-tool-tile-body">
+              <span class="nc-tool-tile-top">
+                <span class="nc-tool-tile-title">实用工具工坊</span>
+                <span class="nc-tool-tile-badge" data-tone="hub">路线图</span>
+              </span>
+              <span class="nc-tool-tile-desc">捕捉速查、食谱反查、小栖地检查、染发模拟规划中</span>
+            </span>
+            <svg class="nc-tool-tile-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+          </a>
+        </div>
+      </WikiSectionBox>
+
+      <WikiSectionBox
+        title="当期聚焦友邻"
+        icon="/icons/general/heart.svg"
+        count="7 位"
+        moreHref="/neighbors/villagers/"
+        moreLabel="全部友邻"
+        tone="default"
+      >
+        <div class="nc-focus-grid">
+          <a class="nc-focus-card" href="/neighbors/nalo/">
+            <span class="nc-focus-avatar" data-galaxy="bazaar" aria-hidden="true">娜</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">娜洛</span>
+                <span class="nc-focus-tag" data-tone="host">店主</span>
+              </span>
+              <span class="nc-focus-role">星空街市 · 野咖啡</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/neighbors/heyu/">
+            <span class="nc-focus-avatar" data-galaxy="hexia" aria-hidden="true">鹤</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">鹤玉</span>
+                <span class="nc-focus-tag">限定</span>
+              </span>
+              <span class="nc-focus-role">禾夏 · 温泉旅馆</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/neighbors/medowlyn/">
+            <span class="nc-focus-avatar" data-galaxy="norvan" aria-hidden="true">绵</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">绵朵莉</span>
+                <span class="nc-focus-tag">限定</span>
+              </span>
+              <span class="nc-focus-role">诺森 · 玩偶设计</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/neighbors/rebella/">
+            <span class="nc-focus-avatar" data-galaxy="norvan" aria-hidden="true">热</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">热贝尔</span>
+                <span class="nc-focus-tag">限定</span>
+              </span>
+              <span class="nc-focus-role">诺森 · 宝石工匠</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/neighbors/yunguo/">
+            <span class="nc-focus-avatar" data-galaxy="hexia" aria-hidden="true">云</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">云果</span>
+              </span>
+              <span class="nc-focus-role">禾夏 · 种植家</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/neighbors/dorjelang/">
+            <span class="nc-focus-avatar" data-galaxy="hexia" aria-hidden="true">多</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">多杰朗</span>
+              </span>
+              <span class="nc-focus-role">禾夏 · 制帽师</span>
+            </span>
+          </a>
+
+          <a class="nc-focus-card" href="/neighbors/tika/">
+            <span class="nc-focus-avatar" data-galaxy="taffeh" aria-hidden="true">缇</span>
+            <span class="nc-focus-info">
+              <span class="nc-focus-name-row">
+                <span class="nc-focus-name">缇卡</span>
+              </span>
+              <span class="nc-focus-role">塔法 · 农学生</span>
+            </span>
+          </a>
+        </div>
+      </WikiSectionBox>
+
+      <WikiSectionBox
+        title="近期更新日志"
+        icon="/icons/general/bell.svg"
+        moreHref="/chronicle/timeline/"
+        moreLabel="时间轴"
+        tone="default"
+      >
+        <div class="nc-changelog-list">
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">新增</span>
+            <a class="nc-changelog-link" href="/chronicle/festivals-snowfall/">沐雪季与冬日节庆档案</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">新增</span>
+            <a class="nc-changelog-link" href="/tools/music-tiles/">音乐地砖排谱器与编曲工坊</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">新增</span>
+            <a class="nc-changelog-link" href="/tools/flower-breeding/">花卉杂交计算器（14 种 93 色）</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">新增</span>
+            <a class="nc-changelog-link" href="/archive/vignettes/">小栖地百科与装饰等级（38 座）</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">新增</span>
+            <a class="nc-changelog-link" href="/archive/creatures-overview/">万象馆生物与刷新机制总览</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type">新增</span>
+            <a class="nc-changelog-link" href="/archive/hair-dye/">魔发小铺与染发机制指南</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type" data-kind="update">完善</span>
+            <a class="nc-changelog-link" href="/archive/music-tiles/">音乐地砖图鉴（碎钱售价校订）</a>
+          </div>
+          <div class="nc-changelog-row">
+            <span class="nc-changelog-date">12-30</span>
+            <span class="nc-changelog-type" data-kind="update">完善</span>
+            <a class="nc-changelog-link" href="/neighbors/villagers/">24 位角色与友邻档案库</a>
+          </div>
+        </div>
+      </WikiSectionBox>
+
+      <WikiSectionBox
+        title="核验等级图例"
+        icon="/icons/general/search.svg"
+        moreHref="/preface/editorial-guide/"
+        moreLabel="凡例细则"
+        tone="default"
+      >
+        <div class="nc-ev-legend-wrap">
+          <div class="nc-ev-legend-badges">
+            <EvidenceBadge status="official" locale="zh-CN" compact={true} />
+            <EvidenceBadge status="verified" locale="zh-CN" compact={true} />
+            <EvidenceBadge status="consensus" locale="zh-CN" compact={true} />
+            <EvidenceBadge status="conflicting" locale="zh-CN" compact={true} />
+            <EvidenceBadge status="single_source" locale="zh-CN" compact={true} />
+            <EvidenceBadge status="beta" locale="zh-CN" compact={true} />
+          </div>
+          <p class="nc-ev-legend-note">
+            悬停标签可查看含义。勘误、补充资料或反馈问题，请参阅 <a href="/preface/editorial-guide/">编纂凡例与资料引用规范</a>。
+          </p>
+        </div>
+      </WikiSectionBox>
+    </aside>
+  </div>
+
+  <Navbox
+    title="野咖啡 · 星布谷地百科索引"
+    groups={[
+      {
+        label: '总览与工具',
+        links: [
+          { text: '百科总览', href: '/wiki/' },
+          { text: '实用工具工坊', href: '/tools/' },
+          { text: '音乐地砖排谱器', href: '/tools/music-tiles/' },
+          { text: '花卉杂交计算器', href: '/tools/flower-breeding/' },
+        ],
+      },
+      {
+        label: '人物与伙伴',
+        links: [
+          { text: '娜洛', href: '/neighbors/nalo/' },
+          { text: '街市伙伴', href: '/neighbors/plaza-ai/' },
+          { text: '莫白', href: '/neighbors/mobai/' },
+          { text: '格连', href: '/neighbors/glenn/' },
+          { text: '动物友邻图鉴', href: '/neighbors/villagers/' },
+          { text: '好感与送礼指南', href: '/neighbors/villager-profiles/' },
+        ],
+      },
+      {
+        label: '风物与图鉴',
+        links: [
+          { text: '万象馆生物总览', href: '/archive/creatures-overview/' },
+          { text: '农作杂交与料理', href: '/archive/farming-and-cooking/' },
+          { text: '野咖啡菜单', href: '/archive/cafe-menu/' },
+          { text: '音乐地砖图鉴', href: '/archive/music-tiles/' },
+          { text: '小栖地图鉴', href: '/archive/vignettes/' },
+          { text: '魔发小铺与染发', href: '/archive/hair-dye/' },
+          { text: '星球生态', href: '/archive/planet-life/' },
+          { text: '星海航行与星屿', href: '/archive/starsea-voyages/' },
+        ],
+      },
+      {
+        label: '编年史与故事',
+        links: [
+          { text: '大事记', href: '/chronicle/timeline/' },
+          { text: '沐雪季与冬日节庆档案', href: '/chronicle/festivals-snowfall/' },
+          { text: '公测开服档案', href: '/chronicle/launch-notes/' },
+          { text: '幕后与技术', href: '/chronicle/behind-the-scenes/' },
+          { text: '社区名场面', href: '/chronicle/community-memes/' },
+          { text: '旅人故事集', href: '/stories/preface/' },
+          { text: '编纂凡例', href: '/preface/editorial-guide/' },
+        ],
+      },
+    ]}
+  />
+</div>

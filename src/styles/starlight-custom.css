@@ -62,7 +62,7 @@
   border-left-width: 4px;
 }
 
-.sl-markdown-content table {
+.sl-markdown-content table:not(:where(.not-content *)) {
   display: block;
   width: max-content;
   max-width: 100%;
@@ -500,6 +500,17 @@ body.nc-resizing .nc-resizer::after {
   font-size: 0.875rem;
   color: var(--sl-color-gray-3);
   margin: 0.5rem 0;
+}
+
+/* 百科门户与交互工坊：放宽正文区最大宽度，避免内容拥挤与元素错位 */
+.main-frame:has(.nc-wiki-wide, .nc-tool-wide) .sl-container {
+  max-width: min(100%, 78rem) !important;
+}
+
+.nc-wiki-wide,
+.nc-tool-wide {
+  width: 100%;
+  max-width: 100%;
 }
 
 /* 手机端排版与宽表格适配 */

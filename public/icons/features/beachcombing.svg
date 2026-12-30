@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="shell-grad" x1="14" y1="16" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#FFB5C5"/>
+    </linearGradient>
+  </defs>
+  <!-- Shell hinge -->
+  <path d="M25 46H39L37 52H27L25 46Z" fill="#FFD56B" stroke="#5A3E36" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Scallop shell -->
+  <path d="M32 14C44 14 52 23 50 34C48.5 41.5 42 46 32 46C22 46 15.5 41.5 14 34C12 23 20 14 32 14Z" fill="url(#shell-grad)" stroke="#5A3E36" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Shell ribs -->
+  <path d="M32 14V46M23 16.5L28 45.5M41 16.5L36 45.5" stroke="#5A3E36" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.65"/>
+  <!-- Cute little starfish -->
+  <path d="M47 39L49 43L53.5 43.5L50.2 46.5L51 51L47 48.8L43 51L43.8 46.5L40.5 43.5L45 43L47 39Z" fill="#FFA94D" stroke="#5A3E36" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Pearl sparkle -->
+  <circle cx="24" cy="26" r="2.2" fill="#FFFFFF" fill-opacity="0.85"/>
+</svg>

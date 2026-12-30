@@ -1,65 +1,233 @@
 ---
 title: Cafe Untamed · Petit Planet Almanac
-description: Starting from Cafe Untamed in the Galactic Bazaar, recording the Starsea Chronicle, Neighbors, and Living Almanac of Petit Planet.
+description: Unofficial bilingual Petit Planet wiki, character directory, launch archive, traveler stories, and interactive planning tools.
 template: splash
-hero:
-  tagline: Starting from a warm drink at the counter, chronicling the years of this starsea. Guided by barista Nalo's memories, documenting beta to launch history, animal neighbors, and living lore.
-  image:
-    file: ../../../assets/cafe-logo.svg
-  actions:
-    - text: Explore Chronicle
-      link: /en/chronicle/timeline/
-      icon: right-arrow
-      variant: primary
-    - text: About This Almanac
-      link: /en/preface/about/
-      icon: external
-      variant: minimal
 ---
 
-import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import CategoryPortal from '../../../components/wiki/CategoryPortal.astro';
+import WikiSectionBox from '../../../components/wiki/WikiSectionBox.astro';
+import ResetCountdown from '../../../components/wiki/ResetCountdown.tsx';
+import Navbox from '../../../components/wiki/Navbox.astro';
+import '../../../components/wiki/wiki-portal.css';
+import eventsData from '../../../data/events.json';
+import flowersData from '../../../data/flowers.json';
+import vignettesData from '../../../data/vignettes.json';
+import musicTilesData from '../../../data/music-tiles.json';
+import neighborsData from '../../../data/neighbors.json';
 
-## Almanac Volumes
+<div class="nc-home-wiki nc-wiki-wide not-content">
+  <section class="nc-wiki-intro" style="margin-top: 0;">
+    <img src="/cafe.svg" alt="" width="44" height="44" style="flex-shrink: 0;" />
+    <div style="flex: 1 1 auto; min-width: 0;">
+      <strong style="font-size: 1.2rem; display: block;">Cafe Untamed · Petit Planet Almanac</strong>
+      <p style="margin: 0.2rem 0 0;">Unofficial bilingual (ZH-CN / EN) wiki for <em>Petit Planet</em> — neighbors, databases, launch chronicle, traveler stories, and browser tools.</p>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+      <a class="nc-wbox-more" href="/en/wiki/" style="padding: 0.45rem 0.9rem; border-radius: 999px; background: var(--wk-h2-bg); color: var(--wk-h2-fg); text-decoration: none; font-weight: 700;">Encyclopedia Portal</a>
+      <a class="nc-wbox-more" href="/en/tools/" style="padding: 0.45rem 0.9rem; border-radius: 999px; border: 1px solid var(--nc-border-strong); color: var(--nc-text); text-decoration: none; font-weight: 600;">Tools Workshop</a>
+    </div>
+  </section>
 
-<CardGrid stagger>
-  <Card title="Volume I · Starsea Chronicle" icon="document">
-    Documenting milestones from the 2025 Habitable Test, Star Voyage Test, and Connection Test to the December 2026 global launch.
-    <LinkCard title="Enter Chronicle" href="/en/chronicle/timeline/" />
-  </Card>
+  <section class="nc-stats-ribbon" aria-label="Archive summary">
+    <a class="nc-stat-cell" href="/en/tools/flower-breeding/">
+      <strong>{flowersData.totalSpecies} · {flowersData.totalColors}</strong>
+      <span>Flower species &amp; colors</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/archive/creatures-overview/">
+      <strong>317+</strong>
+      <span>Fish, bugs &amp; shore</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/archive/farming-and-cooking/">
+      <strong>153</strong>
+      <span>Cooking recipes</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/archive/vignettes/">
+      <strong>{vignettesData.totalCount}</strong>
+      <span>Vignettes ({vignettesData.totalFootprints.toLocaleString()} FP)</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/tools/music-tiles/">
+      <strong>{musicTilesData.tiles.length}</strong>
+      <span>Music Tiles</span>
+    </a>
+    <a class="nc-stat-cell" href="/en/neighbors/villagers/">
+      <strong>12 · {neighborsData.neighbors.length}</strong>
+      <span>Neighbors &amp; NPCs</span>
+    </a>
+  </section>
 
-  <Card title="Volume II · Neighbors & Characters" icon="star">
-    Featuring Cafe Untamed owner Nalo who retains beta memories, bazaar crew, planet partners, and all 12 animal neighbors across 4 galaxies.
-    <LinkCard title="Enter Neighbors" href="/en/neighbors/nalo/" />
-  </Card>
+  <div class="nc-wiki-dashboard">
+    <div class="nc-wiki-col-main">
+      <ResetCountdown
+        client:load
+        locale="en"
+        servers={eventsData.servers}
+        events={eventsData.events}
+        updatedAt={eventsData.updatedAt}
+      />
 
-  <Card title="Volume III · Traveler Stories" icon="pencil">
-    True accounts from travelers: late-night bar talks, bazaar icebreakers, creative gameplay antics, and community echoes.
-    <LinkCard title="Read Stories" href="/en/stories/preface/" />
-  </Card>
+      <WikiSectionBox
+        title="Directory & Systems"
+        icon="/icons/general/explore.svg"
+        tone="accent"
+        moreLabel="Full Index"
+        moreHref="/en/wiki/"
+        groups={[
+          {
+            label: 'Characters',
+            links: [
+              { text: 'Nalo (Cafe Untamed)', href: '/en/neighbors/nalo/' },
+              { text: 'Bazaar Staff', href: '/en/neighbors/plaza-ai/' },
+              { text: 'Animal Neighbors', href: '/en/neighbors/villagers/' },
+              { text: 'Bond & Gift Guide', href: '/en/neighbors/villager-profiles/' },
+            ],
+          },
+          {
+            label: 'Archives',
+            links: [
+              { text: 'Creatures Overview', href: '/en/archive/creatures-overview/' },
+              { text: 'Hybrids & Cooking', href: '/en/archive/farming-and-cooking/' },
+              { text: 'Cafe Menu & Rules', href: '/en/archive/cafe-menu/' },
+              { text: 'Vignettes', href: '/en/archive/vignettes/' },
+              { text: 'Music Tiles', href: '/en/archive/music-tiles/' },
+              { text: 'Hair Dye', href: '/en/archive/hair-dye/' },
+              { text: 'Shops & Currencies', href: '/en/archive/shops-and-currencies/' },
+            ],
+          },
+          {
+            label: 'Chronicle',
+            links: [
+              { text: 'Planet Ecology', href: '/en/archive/planet-life/' },
+              { text: 'Starsea Voyages', href: '/en/archive/starsea-voyages/' },
+              { text: 'Timeline', href: '/en/chronicle/timeline/' },
+              { text: 'Season of Snowfall', href: '/en/chronicle/festivals-snowfall/' },
+              { text: 'Official Patches', href: '/en/chronicle/launch-patches/' },
+              { text: 'Traveler Stories', href: '/en/stories/preface/' },
+              { text: 'Snowfall Memories', href: '/en/stories/snowfall-memories/' },
+            ],
+          },
+        ]}
+      />
+    </div>
 
-  <Card title="Volume IV · Flora & Living Almanac" icon="open-book">
-    Cafe Untamed signature brews, Luca Arbor crossbreeding ecology, cooking recipes, and starsea voyage guides.
-    <LinkCard title="Browse Living Almanac" href="/en/archive/cafe-menu/" />
-  </Card>
-</CardGrid>
+    <div class="nc-wiki-col-side">
+      <WikiSectionBox
+        title="Interactive Tools"
+        icon="/icons/general/settings.svg"
+        tone="leaf"
+        moreLabel="All Tools"
+        moreHref="/en/tools/"
+      >
+        <div class="nc-tool-quick-list">
+          <CategoryPortal
+            variant="tiles"
+            columns={2}
+            items={[
+              {
+                icon: '/game-assets/items/music-tile-do.png',
+                title: 'Music Tile Composer',
+                description: '8-note playback, dual-column chords, PNG blueprint & Dough list.',
+                href: '/en/tools/music-tiles/',
+                badge: 'Live',
+                status: 'live',
+              },
+              {
+                icon: '/icons/features/farming.svg',
+                title: 'Flower Breeding Lab',
+                description: '14 species / 93 colors, orthogonal grid & durability tracker.',
+                href: '/en/tools/flower-breeding/',
+                badge: 'Live',
+                status: 'live',
+              },
+              {
+                icon: '/icons/features/fishing.svg',
+                title: 'Catch Now',
+                description: 'Filter fish, bugs & shore creatures by weather and region.',
+                href: '/en/tools/catch-now/',
+                badge: 'New',
+                status: 'live',
+              },
+              {
+                icon: '/icons/features/luka-tree.svg',
+                title: 'Luca Arbor Planner',
+                description: 'Plan Lv.1–40 plots, neighbor slots & key unlocks.',
+                href: '/en/tools/luca-arbor/',
+                badge: 'New',
+                status: 'live',
+              },
+            ]}
+          />
+        </div>
+      </WikiSectionBox>
 
-## Why Start with Nalo?
+      <WikiSectionBox
+        title="Featured Neighbors"
+        icon="/icons/features/neighbors.svg"
+        moreLabel="All"
+        moreHref="/en/neighbors/villagers/"
+      >
+        <div class="nc-focus-grid">
+          <a class="nc-focus-card" href="/en/neighbors/nalo/">
+            <img class="nc-avatar-sm" src="/game-assets/npcs/nalo.png" alt="Nalo" width="32" height="32" loading="lazy" />
+            <div><strong>Nalo</strong><span>Cafe Untamed</span></div>
+          </a>
+          <a class="nc-focus-card" href="/en/neighbors/heyu/">
+            <img class="nc-avatar-sm" src="/game-assets/neighbors/heyu.png" alt="Heyu" width="32" height="32" loading="lazy" />
+            <div><strong>Heyu</strong><span>Snowfall · Hot Spring</span></div>
+          </a>
+          <a class="nc-focus-card" href="/en/neighbors/medowlyn/">
+            <img class="nc-avatar-sm" src="/game-assets/neighbors/medowlyn.png" alt="Medowlyn" width="32" height="32" loading="lazy" />
+            <div><strong>Medowlyn</strong><span>Snowfall · Plushies</span></div>
+          </a>
+          <a class="nc-focus-card" href="/en/neighbors/rebella/">
+            <img class="nc-avatar-sm" src="/game-assets/neighbors/rebella.png" alt="Rebella" width="32" height="32" loading="lazy" />
+            <div><strong>Rebella</strong><span>Snowfall · Gems</span></div>
+          </a>
+          <a class="nc-focus-card" href="/en/neighbors/yunguo/">
+            <img class="nc-avatar-sm" src="/game-assets/neighbors/yunguo.png" alt="Yunguo" width="32" height="32" loading="lazy" />
+            <div><strong>Yunguo</strong><span>Hexia · Planter</span></div>
+          </a>
+          <a class="nc-focus-card" href="/en/neighbors/tika/">
+            <img class="nc-avatar-sm" src="/game-assets/neighbors/tika.png" alt="Tika" width="32" height="32" loading="lazy" />
+            <div><strong>Tika</strong><span>Taffeh · Agronomy</span></div>
+          </a>
+        </div>
+      </WikiSectionBox>
 
-> **Nalo · Cafe Untamed Owner**  
-> (Opens the yellowed notebook at the counter corner, gently setting down a hot cup of tea)  
-> "A new traveler? No need to rush. Take a seat and enjoy a warm drink first—all the stories and rumors left by previous guests are carefully kept right here in this almanac."
+      <WikiSectionBox
+        title="About Cafe Untamed"
+        icon="/icons/features/cafe.svg"
+      >
+        <p style="margin: 0; font-size: 0.875rem; line-height: 1.65;">
+          In the southeast corner of the Galactic Bazaar, Nalo keeps a warm cup ready and writes down travelers&apos; stories. This fan-run almanac grows one note at a time—character logs, living guides, browser tools, and an open seat for anyone who wants to contribute. <a href="/en/preface/about/">About</a> · <a href="/en/preface/editorial-guide/">Editorial Guide</a>
+        </p>
+      </WikiSectionBox>
+    </div>
+  </div>
 
-In the Galactic Bazaar of Petit Planet, Nalo stands out as a living chronicler. Sitting behind her counter, she listens to stories brought by wanderers across galaxies. "To remember and recount" is the true foundation of this almanac.
-
-<CardGrid>
-  <LinkCard
-    title="Neighbor Gift & Bond Guide"
-    description="Look up favorite gifts, dislikes, and unique starsea perks for all 12 animal neighbors."
-    href="/en/neighbors/villager-profiles/"
+  <Navbox
+    title="Cafe Untamed · Quick Index"
+    groups={[
+      {
+        label: 'Wiki & Tools',
+        links: [
+          { text: 'Wiki Portal', href: '/en/wiki/' },
+          { text: 'Tools Workshop', href: '/en/tools/' },
+          { text: 'Music Tile Composer', href: '/en/tools/music-tiles/' },
+          { text: 'Flower Breeding Lab', href: '/en/tools/flower-breeding/' },
+        ],
+      },
+      {
+        label: 'Core Archives',
+        links: [
+          { text: 'Timeline', href: '/en/chronicle/timeline/' },
+          { text: 'Season of Snowfall', href: '/en/chronicle/festivals-snowfall/' },
+          { text: 'Animal Neighbors', href: '/en/neighbors/villagers/' },
+          { text: 'Creatures Overview', href: '/en/archive/creatures-overview/' },
+          { text: 'Vignettes', href: '/en/archive/vignettes/' },
+          { text: 'Hair Dye', href: '/en/archive/hair-dye/' },
+          { text: 'Traveler Stories', href: '/en/stories/preface/' },
+        ],
+      },
+    ]}
   />
-  <LinkCard
-    title="Editorial & Citation Guide"
-    description="Learn about our archival sources, beta notations, and contribution standards."
-    href="/en/preface/editorial-guide/"
-  />
-</CardGrid>
+</div>

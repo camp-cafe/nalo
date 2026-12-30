@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sea-wave" x1="10" y1="36" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A6E9FF"/>
+      <stop offset="100%" stop-color="#5AB9EA"/>
+    </linearGradient>
+    <linearGradient id="sail-grad" x1="22" y1="12" x2="42" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#FFE0A3"/>
+    </linearGradient>
+  </defs>
+  <!-- Crescent moon in background -->
+  <path d="M47 11C43.5 11.5 41 14.5 41 18C41 21.8 44 25 48 25C49.8 25 51.5 24.3 52.8 23.1C50.5 23.5 48.2 22.3 47 20.2C45.8 18 46.2 15.2 48 13.5C47.7 12.6 47.4 11.8 47 11Z" fill="#FFD56B" stroke="#5A3E36" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Mast -->
+  <path d="M31 12V38" stroke="#5A3E36" stroke-width="3" stroke-linecap="round"/>
+  <!-- Sail -->
+  <path d="M31 13C38 17 42 25 42 33H31V13Z" fill="url(#sail-grad)" stroke="#5A3E36" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M29 17C24 20 20 26 20 33H29V17Z" fill="#FF9E9E" stroke="#5A3E36" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Boat hull -->
+  <path d="M14 37H48L44 45H18L14 37Z" fill="#D99B66" stroke="#5A3E36" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Starry waves -->
+  <path d="M8 46C12 43 16 43 20 46C24 49 28 49 32 46C36 43 40 43 44 46C48 49 52 49 56 46V53C56 54.6 54.6 56 53 56H11C9.4 56 8 54.6 8 53V46Z" fill="url(#sea-wave)" stroke="#5A3E36" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Star dust -->
+  <circle cx="15" cy="18" r="2" fill="#FFD56B" stroke="#5A3E36" stroke-width="1.6"/>
+</svg>

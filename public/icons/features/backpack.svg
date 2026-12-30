@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pack-body" x1="14" y1="16" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#FFA94D"/>
+    </linearGradient>
+    <linearGradient id="pack-pocket" x1="20" y1="34" x2="44" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#FFECC2"/>
+    </linearGradient>
+  </defs>
+  <!-- Top handle -->
+  <path d="M26 16V12C26 10.3 27.3 9 29 9H35C36.7 9 38 10.3 38 12V16" stroke="#5A3E36" stroke-width="3" stroke-linecap="round"/>
+  <!-- Side straps -->
+  <rect x="11" y="34" width="6" height="14" rx="3" fill="#D99B66" stroke="#5A3E36" stroke-width="2.8"/>
+  <rect x="47" y="34" width="6" height="14" rx="3" fill="#D99B66" stroke="#5A3E36" stroke-width="2.8"/>
+  <!-- Main bag -->
+  <path d="M16 26C16 19.5 21.5 15 28 15H36C42.5 15 48 19.5 48 26V48C48 51.3 45.3 54 42 54H22C18.7 54 16 51.3 16 48V26Z" fill="url(#pack-body)" stroke="#5A3E36" stroke-width="3"/>
+  <!-- Flap -->
+  <path d="M16 26C16 20 21 15 27 15H37C43 15 48 20 48 26V29C48 32 45 34 42 34H22C19 34 16 32 16 29V26Z" fill="#D99B66" stroke="#5A3E36" stroke-width="3"/>
+  <!-- Front pocket -->
+  <rect x="21" y="37" width="22" height="12" rx="4" fill="url(#pack-pocket)" stroke="#5A3E36" stroke-width="2.5"/>
+  <!-- Brass buckle -->
+  <rect x="29" y="31" width="6" height="6" rx="2" fill="#FFD56B" stroke="#5A3E36" stroke-width="2.2"/>
+</svg>

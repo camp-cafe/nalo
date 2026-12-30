@@ -11,15 +11,16 @@ Each tiny planet stands independent, yet the starsea voyageways bring Stargazers
 
 ---
 
-## Showcase Hierarchy & Five Story Volumes
+## Showcase Hierarchy & Six Story Volumes
 
-To accompany this starsea across many seasons to come, *Traveler Stories* is organized into five volumes based on locale and emotional resonance:
+To accompany this starsea across many seasons to come, *Traveler Stories* is organized into six volumes based on locale and emotional resonance:
 
 1. **[01 · Reunions & Inherited Memories](/en/stories/reunion/)**: Across the Habitable, Star Voyage, and Connection Tests up through the December 4, 2026 global launch—inherited memories, reunions with old friends, and digital time capsules.
 2. **[02 · Midnight Bar Confessions](/en/stories/midnight-bar/)**: Under 24-hour real-time synchronization—late-night wanderers, insomniac chats, heartfelt vulnerability, and gentle emotional support from the bazaar and neighbors.
 3. **[03 · Bazaar Encounters & Icebreakers](/en/stories/icebreaker/)**: Starting with "buying a drink for the stranger beside you," socially shy travelers breaking the ice with emotes and props, gathering around the espresso machine, or chatting by bonfires.
 4. **[04 · Shenanigans & AI Boundaries](/en/stories/shenanigans/)**: Drawing an axe to test boundaries, collective floor naps outside the cafe, parading giant king crops into the shop, and joyous everyday antics bridging internet humor across dimensions.
 5. **[05 · Echoes & Community Debates](/en/stories/echoes/)**: Never shying away from diverse voices across the starsea—chronicling global community discussions around AI companions, the advent of the "AI toggle" switch, and the delightful anecdotes that followed.
+6. **[06 · Launch Month & Snowfall Memories](/en/stories/snowfall-memories/)**: Authentic community moments from December 2026's launch month and Season of Snowfall—Music Tile MIDI converters, collaborative flower-breeding math, snowmen and hot spring snapshots, Starry Surprise Day, and New Year Fireworks anticipation.
 
 ---
 

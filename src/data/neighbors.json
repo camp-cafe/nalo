@@ -1,0 +1,282 @@
+{
+  "updatedAt": "2026-12-30",
+  "neighbors": [
+    {
+      "id": "nalo",
+      "name": { "zh": "娜洛", "en": "Nalo" },
+      "slug": "neighbors/nalo",
+      "galaxy": "bazaar",
+      "galaxyLabel": { "zh": "星空街市", "en": "Galactic Bazaar" },
+      "role": { "zh": "野咖啡店主（AI 对话）", "en": "Cafe Untamed Owner (AI Dialogue)" },
+      "specialty": { "zh": "跨版本通行证记忆继承；最爱和煦花果茶、蜜铃南瓜派", "en": "Cross-beta account memory; loves Warm Blossom Fruit Tea & Honeybell Pumpkin Pie" }
+    },
+    {
+      "id": "gudoman",
+      "name": { "zh": "谷多曼", "en": "Goodman" },
+      "slug": "neighbors/plaza-ai",
+      "galaxy": "bazaar",
+      "galaxyLabel": { "zh": "星空街市", "en": "Galactic Bazaar" },
+      "role": { "zh": "广场向导（AI 对话）", "en": "Plaza Guide (AI Dialogue)" },
+      "specialty": { "zh": "NPC 引路、工具识别与采访拍照（奖街乐果冻）", "en": "Wayfinding, tool recognition, and interviews (awards Bazaar Jellies)" }
+    },
+    {
+      "id": "rifu",
+      "name": { "zh": "瑞芙", "en": "Riffe" },
+      "slug": "neighbors/plaza-ai",
+      "galaxy": "bazaar",
+      "galaxyLabel": { "zh": "星空街市", "en": "Galactic Bazaar" },
+      "role": { "zh": "文字游戏主持（AI 对话）", "en": "Word Game Host (AI Dialogue)" },
+      "specialty": { "zh": "篝火旁主持成语接龙与海龟汤推理游戏", "en": "Hosts idiom chains and lateral-thinking story games by the bonfire" }
+    },
+    {
+      "id": "aleo",
+      "name": { "zh": "阿莱", "en": "Aleo" },
+      "slug": "neighbors/plaza-ai",
+      "galaxy": "bazaar",
+      "galaxyLabel": { "zh": "星空街市", "en": "Galactic Bazaar" },
+      "role": { "zh": "舞台活动主持（AI 评审）", "en": "Stage Host (AI Judge)" },
+      "specialty": { "zh": "12:00–19:00 梗力收购 · 19:00–12:00 节奏挑战", "en": "Pitch & Profit (12:00–19:00) · Beat Boogie (19:00–12:00)" }
+    },
+    {
+      "id": "civilla",
+      "name": { "zh": "西薇", "en": "Civilla" },
+      "slug": "neighbors/plaza-ai",
+      "galaxy": "bazaar",
+      "galaxyLabel": { "zh": "星空街市", "en": "Galactic Bazaar" },
+      "role": { "zh": "礼帽魔术大转盘主持", "en": "Hat-Trick Magic Wheel Host" },
+      "specialty": { "zh": "30 秒一轮开奖，掉落特饮与音乐地砖", "en": "30-second prize rounds dropping specials and Music Tiles" }
+    },
+    {
+      "id": "fella",
+      "name": { "zh": "菲乐", "en": "Fella" },
+      "slug": "neighbors/plaza-ai",
+      "galaxy": "bazaar",
+      "galaxyLabel": { "zh": "星空街市", "en": "Galactic Bazaar" },
+      "role": { "zh": "络米星联站务员", "en": "Loomix Station Attendant" },
+      "specialty": { "zh": "登记星球信息、发放站牌与兑换售货架", "en": "Registers planet info, issues station signs, and upgrades display shelves" }
+    },
+    {
+      "id": "nimue",
+      "name": { "zh": "妮妙", "en": "Nimue" },
+      "slug": "neighbors/plaza-ai",
+      "galaxy": "bazaar",
+      "galaxyLabel": { "zh": "星空街市", "en": "Galactic Bazaar" },
+      "role": { "zh": "魔发小铺 · 发之魔法师", "en": "Spellbound Salon · Hair Magician" },
+      "specialty": { "zh": "鲜花全发色染发、换色与挑染服务", "en": "Flower-dye hair coloring, color changes, and highlights" }
+    },
+    {
+      "id": "mobai",
+      "name": { "zh": "莫白", "en": "Mobai" },
+      "slug": "neighbors/mobai",
+      "galaxy": "planet",
+      "galaxyLabel": { "zh": "星球常驻伙伴", "en": "Planet Base Partners" },
+      "role": { "zh": "Loomix Co. 生活协调官", "en": "Loomix Co. Life Coordinator" },
+      "specialty": { "zh": "露卡树引导、建房扩建与米友家装受理", "en": "Luca Arbor guidance, housing upgrades, and Neighbor Decor requests" }
+    },
+    {
+      "id": "elsasani",
+      "name": { "zh": "艾莎莎尼", "en": "Elsasani" },
+      "slug": "neighbors/elsasani",
+      "galaxy": "planet",
+      "galaxyLabel": { "zh": "星球常驻伙伴", "en": "Planet Base Partners" },
+      "role": { "zh": "码头星海车手（唯一可换装基础伙伴）", "en": "Pier Starsea Driver (only dressable base partner)" },
+      "specialty": { "zh": "往返星空街市与星海航行载具升级", "en": "Galactic Bazaar transit and Starsea vehicle upgrades" }
+    },
+    {
+      "id": "glenn",
+      "name": { "zh": "格连", "en": "Glenn" },
+      "slug": "neighbors/glenn",
+      "galaxy": "planet",
+      "galaxyLabel": { "zh": "星球常驻伙伴", "en": "Planet Base Partners" },
+      "role": { "zh": "格连商店店主", "en": "Glenn's Goods Shopkeeper" },
+      "specialty": { "zh": "种子服饰日更与全品类收购换碎钱", "en": "Daily seed/apparel stock and universal buyback for Dough" }
+    },
+    {
+      "id": "mors",
+      "name": { "zh": "墨尔斯", "en": "Mors" },
+      "slug": "neighbors/mors",
+      "galaxy": "planet",
+      "galaxyLabel": { "zh": "星球常驻伙伴", "en": "Planet Base Partners" },
+      "role": { "zh": "万象馆馆长", "en": "Omni-Gallery Curator" },
+      "specialty": { "zh": "鱼虫与赶海生物捐献鉴定", "en": "Fish, bug, and shore creature donations & cataloging" }
+    },
+    {
+      "id": "trixie",
+      "name": { "zh": "鹊可", "en": "Trixie" },
+      "slug": "neighbors/trixie",
+      "galaxy": "planet",
+      "galaxyLabel": { "zh": "星球常驻伙伴", "en": "Planet Base Partners" },
+      "role": { "zh": "实习新闻主播 · 活动公告", "en": "Junior News Anchor & Event Host" },
+      "specialty": { "zh": "奇迹花车广播与节日商城导览", "en": "Broadcast announcements and seasonal festival news" }
+    },
+    {
+      "id": "yunguo",
+      "name": { "zh": "云果", "en": "Yunguo" },
+      "slug": "neighbors/yunguo",
+      "galaxy": "hexia",
+      "galaxyLabel": { "zh": "禾夏星系", "en": "Hexia Galaxy" },
+      "role": { "zh": "小熊猫 · 种植家", "en": "Red Panda · Cultivator" },
+      "specialty": { "zh": "Lv.5 每日浇水 · Lv.8 专属菜园", "en": "Lv.5 daily watering · Lv.8 personal garden plot" },
+      "houseUnlock": { "zh": "竹果丰年小屋（Bamboo Harvest House）", "en": "Bamboo Harvest House" }
+    },
+    {
+      "id": "isaki",
+      "name": { "zh": "伊佐奇", "en": "Isaki" },
+      "slug": "neighbors/isaki",
+      "galaxy": "hexia",
+      "galaxyLabel": { "zh": "禾夏星系", "en": "Hexia Galaxy" },
+      "role": { "zh": "柴犬 · 斗虫训练师", "en": "Shiba Inu · Beetle Trainer" },
+      "specialty": { "zh": "Lv.8 每日甲虫对战赢黄金大兜丸雕像", "en": "Lv.8 daily beetle battles for Golden Daikabutomaru Statue" },
+      "houseUnlock": { "zh": "虫鸣自然小屋（Mushi no Mori House）", "en": "Mushi no Mori House" }
+    },
+    {
+      "id": "dorjelang",
+      "name": { "zh": "多杰朗", "en": "Dorjelang" },
+      "slug": "neighbors/dorjelang",
+      "galaxy": "hexia",
+      "galaxyLabel": { "zh": "禾夏星系", "en": "Hexia Galaxy" },
+      "role": { "zh": "牦牛 · 制帽师", "en": "Yak · Hatmaker" },
+      "specialty": { "zh": "Lv.2 起每日好运帽礼盒抽取（最早解锁能力）", "en": "Lv.2 daily Lucky Hat box draws (earliest unlockable perk)" },
+      "houseUnlock": { "zh": "高原雅舟小屋（Yakraft House）", "en": "Yakraft House" }
+    },
+    {
+      "id": "manna",
+      "name": { "zh": "蛮蛮", "en": "Manna" },
+      "slug": "neighbors/manna",
+      "galaxy": "hexia",
+      "galaxyLabel": { "zh": "禾夏星系", "en": "Hexia Galaxy" },
+      "role": { "zh": "动作演员", "en": "Action Actor" },
+      "specialty": { "zh": "Lv.6 每日咏春切磋赢秘制桃包", "en": "Lv.6 daily Wing Chun spars for Special Peach Buns" },
+      "houseUnlock": { "zh": "桃穗侠舍小屋（Peach Tassel House）", "en": "Peach Tassel House" }
+    },
+    {
+      "id": "heyu",
+      "name": { "zh": "鹤玉", "en": "Heyu" },
+      "slug": "neighbors/heyu",
+      "galaxy": "hexia",
+      "galaxyLabel": { "zh": "禾夏星系", "en": "Hexia Galaxy" },
+      "role": { "zh": "仙鹤 · 温泉旅馆老板", "en": "Crane · Hot Spring Innkeeper" },
+      "isLimited": true,
+      "seasonNote": { "zh": "雪落季限定（2026-12-11 至 2027-02-22，H84 星区）", "en": "Season of Snowfall limited (Dec 11, 2026 – Feb 22, 2027, H84)" },
+      "specialty": { "zh": "温泉养生与羽扇占卜 · 季卡纪念奖励", "en": "Wellness & hot spring lore · seasonal keepsake track" },
+      "houseUnlock": { "zh": "松间四时小屋（Timeless Pine House）", "en": "Timeless Pine House" }
+    },
+    {
+      "id": "safiri",
+      "name": { "zh": "萨飞里", "en": "Safiri" },
+      "slug": "neighbors/safiri",
+      "galaxy": "taffeh",
+      "galaxyLabel": { "zh": "塔法星系", "en": "Taffeh Galaxy" },
+      "role": { "zh": "狞猫 · 迁风社探险向导", "en": "Caracal · Expedition Guide" },
+      "specialty": { "zh": "Lv.5 每日特别合作探险带回补给物资", "en": "Lv.5 daily co-op expeditions returning supplies via mail" },
+      "houseUnlock": { "zh": "原野落日小屋（Savanna Sunset House）", "en": "Savanna Sunset House" }
+    },
+    {
+      "id": "harpeno",
+      "name": { "zh": "哈佩诺", "en": "Harpeno" },
+      "slug": "neighbors/harpeno",
+      "galaxy": "taffeh",
+      "galaxyLabel": { "zh": "塔法星系", "en": "Taffeh Galaxy" },
+      "role": { "zh": "星海航路巡查员", "en": "Starsea Patrol Officer" },
+      "specialty": { "zh": "Lv.6 每日趣味交通问答（答对奖路牌）", "en": "Lv.6 daily traffic trivia for road-sign rewards" },
+      "houseUnlock": { "zh": "星泊港湾小屋（Starhaven House）", "en": "Starhaven House" }
+    },
+    {
+      "id": "tika",
+      "name": { "zh": "缇卡", "en": "Tika" },
+      "slug": "neighbors/tika",
+      "galaxy": "taffeh",
+      "galaxyLabel": { "zh": "塔法星系", "en": "Taffeh Galaxy" },
+      "role": { "zh": "羊驼 · 农学生", "en": "Alpaca · Agronomy Student" },
+      "specialty": { "zh": "Lv.4 起每日协助清理星球杂草", "en": "Lv.4 daily weed-clearing service on your planet" },
+      "houseUnlock": { "zh": "果园新芽小屋（Orchard Sprout House）", "en": "Orchard Sprout House" }
+    },
+    {
+      "id": "medowlyn",
+      "name": { "zh": "绵朵莉", "en": "Medowlyn" },
+      "slug": "neighbors/medowlyn",
+      "galaxy": "norvan",
+      "galaxyLabel": { "zh": "诺森星系", "en": "Norvan Galaxy" },
+      "role": { "zh": "绵羊 · 玩偶设计师", "en": "Sheep · Plushie Designer" },
+      "isLimited": true,
+      "seasonNote": { "zh": "雪落季限定（2026-12-11 至 2027-02-22，H84 星区）", "en": "Season of Snowfall limited (Dec 11, 2026 – Feb 22, 2027, H84)" },
+      "specialty": { "zh": "Lv.2 开启玩偶与灵感卡交换；最爱零成本杂草", "en": "Lv.2 plushie & Inspo Card swaps; loves free weeds" },
+      "houseUnlock": { "zh": "毛绒小息小屋（Floofy House）", "en": "Floofy House" }
+    },
+    {
+      "id": "rebella",
+      "name": { "zh": "热贝尔", "en": "Rebella" },
+      "slug": "neighbors/rebella",
+      "galaxy": "norvan",
+      "galaxyLabel": { "zh": "诺森星系", "en": "Norvan Galaxy" },
+      "role": { "zh": "雪豹 · 宝石工匠", "en": "Snow Leopard · Gem Artisan" },
+      "isLimited": true,
+      "seasonNote": { "zh": "雪落季限定（2026-12-11 至 2027-02-22，H84 星区）", "en": "Season of Snowfall limited (Dec 11, 2026 – Feb 22, 2027, H84)" },
+      "specialty": { "zh": "Lv.4 起每日好运猜石开石", "en": "Lv.4 daily Lucky Stone Guessing & cracking" },
+      "houseUnlock": { "zh": "萤石旷野小屋（Fluorite House）", "en": "Fluorite House" }
+    },
+    {
+      "id": "frostia",
+      "name": { "zh": "幻雪", "en": "Frostia" },
+      "slug": "neighbors/frostia",
+      "galaxy": "norvan",
+      "galaxyLabel": { "zh": "诺森星系", "en": "Norvan Galaxy" },
+      "role": { "zh": "三尾狐 · 神秘学者", "en": "Three-Tailed Fox · Mystic Scholar" },
+      "seasonNote": { "zh": "测试名册角色 · 公测 1.0 暂未开放邀约", "en": "Beta roster · not yet invitable in Launch 1.0" },
+      "specialty": { "zh": "测试期记录每日运势占卜", "en": "Daily fortune readings (recorded in beta)" },
+      "houseUnlock": { "zh": "微光小屋（Faintglow House，测试档案）", "en": "Faintglow House (beta archive)" }
+    },
+    {
+      "id": "nerina",
+      "name": { "zh": "纳蕾娜", "en": "Nerina" },
+      "slug": "neighbors/nerina",
+      "galaxy": "pashah",
+      "galaxyLabel": { "zh": "帕夏星系", "en": "Pashah Galaxy" },
+      "role": { "zh": "作曲家", "en": "Composer" },
+      "seasonNote": { "zh": "测试名册角色 · 公测 1.0 暂未开放邀约", "en": "Beta roster · not yet invitable in Launch 1.0" },
+      "specialty": { "zh": "测试期记录 Lv.4 海边独唱会与潮音导引", "en": "Lv.4 Seaside Recital & tide guidance (recorded in beta)" },
+      "houseUnlock": { "zh": "澜音絮语小屋（Seaside Serenade，测试档案）", "en": "Seaside Serenade (beta archive)" }
+    }
+  ],
+  "sources": [
+    {
+      "label": "触乐 — 米哈游生活模拟游戏终测，有了最有活人感的 AI",
+      "url": "https://www.chuapp.com/article/291678.html",
+      "kind": "community",
+      "updatedAt": "2026-10-15"
+    },
+    {
+      "label": "Output Lag — Petit Planet Characters Guide",
+      "url": "https://outputlag.com/guides/petit-planet-characters/",
+      "kind": "guide",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "label": "Output Lag — Petit Planet Neighbors Guide",
+      "url": "https://outputlag.com/guides/petit-planet-neighbors/",
+      "kind": "guide"
+    },
+    {
+      "label": "Petit Planet Calc — 全 18 位友邻图鉴与送礼攻略",
+      "url": "https://petitplanetcalc.com/zh-tw/neighbors/",
+      "kind": "wiki",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "label": "星布谷地 BWIKI — 角色与友邻档案库",
+      "url": "https://wiki.biligame.com/xbgd/%E9%A6%96%E9%A1%B5",
+      "kind": "wiki"
+    },
+    {
+      "label": "GameWith — 星空街市的功能与前往方式",
+      "url": "https://gamewith.ai/petitplanet/zh-hant/articles/galactic-bazaar-guide",
+      "kind": "guide",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "label": "AskPetitPlanet — 角色配音与 1.0 客户端核对",
+      "url": "https://askpetitplanet.com/zh-hans/wiki/voice-actors",
+      "kind": "wiki"
+    }
+  ]
+}

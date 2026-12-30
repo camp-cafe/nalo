@@ -1,0 +1,238 @@
+{
+  "updatedAt": "2026-12-30",
+  "servers": [
+    {
+      "id": "asia",
+      "label": {
+        "zh": "亚服（Asia）",
+        "en": "Asia"
+      },
+      "resetHourUtcOffset": 6,
+      "utcOffsetHours": 8,
+      "note": {
+        "zh": "全年固定 UTC+8（不随夏令时切换）。每日 06:00 重置，对应前一日 22:00 UTC / 新加坡·马尼拉 06:00 / 东京·首尔 07:00。",
+        "en": "Fixed UTC+8 year-round (no DST). Daily reset at 06:00 server time equals 22:00 UTC the previous day (06:00 Singapore/Manila, 07:00 Tokyo/Seoul)."
+      }
+    },
+    {
+      "id": "tw_hk_mo",
+      "label": {
+        "zh": "港澳台服（TW, HK, MO）",
+        "en": "TW, HK, MO"
+      },
+      "resetHourUtcOffset": 6,
+      "utcOffsetHours": 8,
+      "note": {
+        "zh": "全年固定 UTC+8（不随夏令时切换）。每日 06:00 重置，对应台北·香港·澳门 06:00 / 前一日 22:00 UTC。",
+        "en": "Fixed UTC+8 year-round (no DST). Daily reset at 06:00 server time equals 06:00 Taipei/Hong Kong/Macau (22:00 UTC previous day)."
+      }
+    },
+    {
+      "id": "america",
+      "label": {
+        "zh": "美服（America）",
+        "en": "America"
+      },
+      "resetHourUtcOffset": 6,
+      "utcOffsetHours": -5,
+      "note": {
+        "zh": "全年固定 UTC-5（不随夏令时切换）。每日 06:00 重置，对应 11:00 UTC（冬季美东 06:00 / 美西 03:00；夏令时本地时间顺延 1 小时）。",
+        "en": "Fixed UTC-5 year-round (no DST). Daily reset at 06:00 server time equals 11:00 UTC (06:00 EST / 03:00 PST in winter; shifts 1 hour later locally during DST)."
+      }
+    },
+    {
+      "id": "europe",
+      "label": {
+        "zh": "欧服（Europe）",
+        "en": "Europe"
+      },
+      "resetHourUtcOffset": 6,
+      "utcOffsetHours": 1,
+      "note": {
+        "zh": "全年固定 UTC+1（不随夏令时切换）。每日 06:00 重置，对应 05:00 UTC（冬季中欧 06:00 / 英国 05:00；曾有个别攻略误记为 06:00 GMT，以游戏内气象时钟说明 UTC+1 为准）。",
+        "en": "Fixed UTC+1 year-round (no DST). Daily reset at 06:00 server time equals 05:00 UTC (06:00 CET / 05:00 GMT in winter; game Weather Clock help confirms UTC+1 despite one conflicting guide)."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "global_launch",
+      "title": {
+        "zh": "《星布谷地》1.0 全球公测开服",
+        "en": "Petit Planet 1.0 Global Launch"
+      },
+      "category": "launch",
+      "startIso": "2026-12-04T09:00:00+08:00",
+      "endIso": "2026-12-04T23:59:59+08:00",
+      "summary": {
+        "zh": "PC、iOS 与 Android 三端全球同步上线，同一 HoYoverse 通行证下数据互通；四个国际服务器相互独立，不支持转服。",
+        "en": "Simultaneous global release on PC, iOS, and Android with cross-progression under one HoYoverse Account. The four international servers are independent and do not support transfers."
+      },
+      "highlights": [
+        {
+          "zh": "无体力上限、外观付费制，主线与友邻内容全部免费开放。",
+          "en": "No stamina cap and cosmetics-only monetization; core loops and neighbors are free."
+        },
+        {
+          "zh": "1000 万预约里程碑奖励（含「星空贴贴手灯」「小星苗」套装）陆续发放。",
+          "en": "10M pre-registration milestone rewards distributed via in-game mail."
+        },
+        {
+          "zh": "「树下七日七盏茶」（7 日登录领奇物海哨×10）与「种星成长礼」永久常驻。",
+          "en": "Permanent launch login and Luca Arbor Lv.30 growth rewards unlocked."
+        }
+      ],
+      "hrefZh": "/chronicle/launch-notes/",
+      "hrefEn": "/en/chronicle/launch-notes/",
+      "evidence": "official"
+    },
+    {
+      "id": "season_snowfall",
+      "title": {
+        "zh": "雪落季：悠闲冬日（Season of Snowfall）",
+        "en": "Season of Snowfall: A Leisurely Winter Day"
+      },
+      "category": "season",
+      "startIso": "2026-12-11T06:00:00+08:00",
+      "endIso": "2027-02-22T05:59:59+08:00",
+      "summary": {
+        "zh": "公测首个大型季节活动，开放雪落季星海航路与冬日剧情卷一（12 月 16 日 06:00 解锁），上线三位季节限定友邻及 48 种冬季生物。",
+        "en": "First major launch season featuring the Snowfall Starsea route, winter story Volume 1 (opened Dec 16, 06:00 UTC+8), three limited-time neighbors, and 48 seasonal creatures."
+      },
+      "highlights": [
+        {
+          "zh": "可于 H84 星区结识限定友邻：鹤玉（Heyu）、绵朵莉（Medowlyn）、热贝尔（Rebella）。",
+          "en": "Meet three limited-time neighbors in the Snowfall Starsea: Heyu, Medowlyn, and Rebella."
+        },
+        {
+          "zh": "完成每日足迹可兑换三位友邻的纪念服饰、家具、动作与露卡果实。",
+          "en": "Clear Daily Footprints to redeem neighbor keepsakes, outfits, furniture, Reactions, and Luca Fruits."
+        },
+        {
+          "zh": "季内陆续包含星喜日（12/16–12/28）、新年烟花（12/31–01/04）、暖冬签到（01/18 起）及春节迎新（01/25 起）。",
+          "en": "Includes Starry Surprise Day, New Year Fireworks, Cozy Winter Check-Ins (Jan 18), and Spring Revel (Jan 25)."
+        }
+      ],
+      "hrefZh": "/neighbors/villagers/",
+      "hrefEn": "/en/neighbors/villagers/",
+      "evidence": "official"
+    },
+    {
+      "id": "starry_surprise_day",
+      "title": {
+        "zh": "叮咚！星喜日（Starry Surprise Day）",
+        "en": "Jingle! It's Starry Surprise Day!"
+      },
+      "category": "festival",
+      "startIso": "2026-12-16T06:00:00+08:00",
+      "endIso": "2026-12-28T05:59:59+08:00",
+      "summary": {
+        "zh": "雪落季首个现实同步节日（官方日历标注 UTC+8 日期 12/16–12/28，活动详情另标按各服务器时间 06:00–05:59 执行），现已结束。",
+        "en": "First seasonal festival (official calendar lists Dec 16–28 in UTC+8; event details specify 06:00–05:59 Server Time per region). Now ended."
+      },
+      "highlights": [
+        {
+          "zh": "每日投掷「星喜铃铛」击落星喜气球获取惊喜盒，开出节日限定家具与素材。",
+          "en": "Throw Starry Surprise Bells at daily balloons for Surprise Boxes containing festive furniture."
+        },
+        {
+          "zh": "12/20–12/25 观星向过路礼物星寄送心愿与礼物，12/25–12/28 开启星喜袜收礼（逾期经飞件箱补发）。",
+          "en": "Send gifts to a passing Gift Planet (Dec 20–25) and open your Starry Surprise Stocking (Dec 25–28)."
+        },
+        {
+          "zh": "络米集市同步上架「星喜夜」家具套装与「星光游行」服饰。",
+          "en": "Loomix Mart featured the Starry Surprise Night furniture set and Starlight Parade outfit."
+        }
+      ],
+      "evidence": "official"
+    },
+    {
+      "id": "new_year_fireworks",
+      "title": {
+        "zh": "新年烟花会（New Year Fireworks）",
+        "en": "New Year Fireworks"
+      },
+      "category": "festival",
+      "startIso": "2026-12-31T06:00:00+08:00",
+      "endIso": "2027-01-04T05:59:59+08:00",
+      "summary": {
+        "zh": "官方雪落季日历标注 2026-12-31 至 2027-01-04（UTC+8，日历未写具体时刻）；多源攻略核对为各服 06:00 至 05:59 开启，跨年夜烟花时段可获限定称号。",
+        "en": "Listed on HoYoverse's official calendar for Dec 31, 2026 – Jan 4, 2027 (UTC+8, dates only). Guides report 06:00–05:59 Server Time with a New Year's Eve fireworks title window; verify live hours in your Event Center."
+      },
+      "highlights": [
+        {
+          "zh": "跨年夜（攻略记 12/31 18:00–01/01 05:59 服务器时间）在海滩与友邻共赏烟花，可获限定称号「你好，2027（Hello, 2027）」。",
+          "en": "Watch beach fireworks with neighbors on New Year's Eve (reported 18:00 Dec 31 – 05:59 Jan 1 Server Time) for the limited title 'Hello, 2027'."
+        },
+        {
+          "zh": "12 月 31 日记得先与莫白对话开启活动，络米集市将上架 3 件派对道具。",
+          "en": "Speak with Mobai on Dec 31 to start the festival; three party items appear at Loomix Mart."
+        }
+      ],
+      "evidence": "verified"
+    },
+    {
+      "id": "pre_reg_deadline",
+      "title": {
+        "zh": "致种星人的信 · 预约奖励领取截止",
+        "en": "A Letter to Planet Tenders — Pre-Reg Deadline"
+      },
+      "category": "deadline",
+      "startIso": "2026-12-04T09:00:00+08:00",
+      "endIso": "2027-01-03T05:59:59+08:00",
+      "summary": {
+        "zh": "公测预约里程碑活动界面将于 2027 年 1 月 3 日 05:59:59（UTC+8）关闭；据官方公告，逾期未领的预约奖励仍可在飞件箱（PuffPost Box）领取。",
+        "en": "The pre-registration milestone event page closes Jan 3, 2027 at 05:59:59 (UTC+8). Per HoYoverse, unclaimed pre-registration rewards remain collectible via the PuffPost Box afterwards."
+      },
+      "highlights": [
+        {
+          "zh": "截止前完成首登即可直接在活动页一键领齐预约奖励。",
+          "en": "Log in before the cutoff to claim milestone rewards directly from the event tab."
+        }
+      ],
+      "evidence": "official"
+    }
+  ],
+  "sources": [
+    {
+      "label": "《星布谷地》官网 — 公测 FAQ",
+      "url": "https://planet.hoyoverse.com/zh-cn/news?detail=167464",
+      "kind": "official"
+    },
+    {
+      "label": "AskPetitPlanet — All 5 Server Daily Reset Times (1.0 Client Verified)",
+      "url": "https://askpetitplanet.com/wiki/daily-reset",
+      "kind": "wiki",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "label": "GamertagMythras — Season of Snowfall Event Calendar",
+      "url": "https://gamertagmythras.com/blog/petit-planet/petit-planet-snowfall-event-calendar",
+      "kind": "guide",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "label": "Petit Planet Wiki — Official Launch & Festival Timeline",
+      "url": "https://petitplanetwiki.net/events/",
+      "kind": "wiki"
+    },
+    {
+      "label": "Output Lag — Petit Planet Events & New Year Fireworks Guide",
+      "url": "https://outputlag.com/guides/petit-planet-events-free-rewards/",
+      "kind": "guide",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "label": "AllThings.How — Petit Planet Winter Event Schedule",
+      "url": "https://allthings.how/petit-planet-winter-event/",
+      "kind": "guide",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "label": "GamertagMythras — Daily Reset Time & Europe Conflict Note",
+      "url": "https://gamertagmythras.com/blog/petit-planet/petit-planet-daily-reset-time",
+      "kind": "guide",
+      "updatedAt": "2026-12-28"
+    }
+  ]
+}

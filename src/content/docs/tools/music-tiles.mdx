@@ -1,0 +1,28 @@
+---
+title: 音乐地砖编曲器与蓝图规划
+description: 在线试听并编排《星布谷地》8 种音乐地砖（Do–Do'），模拟步行与奔跑实机流速，支持双列接缝和弦、半砖重叠检测、采购清单与高清蓝图 PNG 导出。
+tableOfContents: false
+pagefind: true
+---
+
+import MusicTileComposer from '../../../components/tools/MusicTileComposer.tsx';
+import musicTilesData from '../../../data/music-tiles.json';
+
+用《星布谷地》的 8 色音乐地砖先在网页上排好旋律、试听实机步速，再导出清晰的摆放蓝图和碎钱采购清单。所有改动自动保存在当前浏览器，也可一键生成分享链接。
+
+<div class="nc-tool-wide not-content">
+  <MusicTileComposer client:load data={musicTilesData} locale="zh-CN" />
+</div>
+
+<details>
+  <summary><strong>使用小贴士与实机规则速查</strong></summary>
+
+- <strong>单列直行与双列拼缝（和弦）</strong>：切换至「双列拼缝」后，可在同一位置上下各放一块地砖。游戏里沿着两列地砖之间的接缝走过，即可同时踩响两个音符。
+- <strong>0.5 半砖间距提醒</strong>：单块音乐地砖的实际占地尺寸为 <code>1.0 × 1.0</code>。如果同一行上两块地砖只隔 <code>0.5</code> 格，画布会自动用琥珀色虚线标出物理重叠提醒，建议把其中一个音移到副列。
+- <strong>步行与奔跑流速</strong>：默认 <code>1.0×</code> 对应实机测试流速（步行约 <code>3.85s / 20 格</code>，奔跑约 <code>2.70s / 20 格</code>），也可自由拖动速度倍率调整试听节奏。
+- <strong>获取提示</strong>：目前暂无 DIY 配方；可通过星空街市「节奏挑战」刷满每日 80 街乐果冻上限后继续游玩获得，或在「礼帽魔术大转盘」礼袋中抽取。
+- <strong>离线导出</strong>：点击「导出蓝图 PNG」会在本地浏览器直接生成 2× 高清图片，不会上传任何数据到服务器。
+
+</details>
+
+想查阅每块音乐地砖的售价历史、获取渠道与实测数据？请返回 [音乐地砖风物档案](/archive/music-tiles/)。

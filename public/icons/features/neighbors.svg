@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bunny-fur" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#FFDCE5"/>
+    </linearGradient>
+  </defs>
+  <!-- Bunny ears -->
+  <path d="M22 26C19 17 20 10 24 10C27.5 10 29 17 28 25" fill="url(#bunny-fur)" stroke="#5A3E36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 26C45 17 44 10 40 10C36.5 10 35 17 36 25" fill="url(#bunny-fur)" stroke="#5A3E36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Inner ears -->
+  <path d="M24 14C25 14 25.5 18 25 22" stroke="#FF9E9E" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M40 14C39 14 38.5 18 39 22" stroke="#FF9E9E" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Fluffy face -->
+  <ellipse cx="32" cy="38" rx="18" ry="15" fill="url(#bunny-fur)" stroke="#5A3E36" stroke-width="3"/>
+  <!-- Cheeks -->
+  <ellipse cx="21" cy="40" rx="3" ry="1.8" fill="#FF9E9E"/>
+  <ellipse cx="43" cy="40" rx="3" ry="1.8" fill="#FF9E9E"/>
+  <!-- Eyes -->
+  <circle cx="25" cy="36" r="2" fill="#5A3E36"/>
+  <circle cx="39" cy="36" r="2" fill="#5A3E36"/>
+  <!-- Cute nose & mouth -->
+  <path d="M30.5 39H33.5L32 41L30.5 39Z" fill="#FF758F"/>
+  <path d="M29 42.5C30 43.8 31.5 43.8 32 42.5C32.5 43.8 34 43.8 35 42.5" stroke="#5A3E36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

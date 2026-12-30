@@ -1,0 +1,23 @@
+---
+title: 露卡树成长规划器（Lv.1–40）
+description: 规划《星布谷地》露卡树 Lv.1–40 成长目标，对比种植地块（35→90）、友邻入住上限（6→10）与露卡果实空位（1→10）变化，速查全部关键解锁节点。
+tableOfContents: false
+---
+
+import LucaArborPlanner from '../../../components/tools/LucaArborPlanner.tsx';
+import lucaData from '../../../data/luca-arbor.json';
+
+<div class="nc-tool-wide not-content">
+  <LucaArborPlanner client:load data={lucaData} locale="zh-CN" />
+</div>
+
+## 延伸阅读
+
+- [农作杂交、露卡树与料理图鉴](/archive/farming-and-cooking/) — 露卡树解锁明细、九宫格作物变异与 153 道料理配方
+- [星球生态、生活与基建](/archive/planet-life/) — 日常基建节奏、星球地貌与生活系统总览
+
+## 数据说明
+
+- 从种下第一颗露卡种子至满级 Lv.40，累计需 1,000 点露卡值，并返还 800 枚露芽。
+- 公测版本的初始种植地块为 35 块、至 Lv.29 达上限 90 块，友邻入住上限从 6 位逐步扩展至 10 位，露卡果实展示空位共 10 个。
+- 当前规划进度仅保存在浏览器本地存储（nalo:luca-level:v1），不上传服务器。

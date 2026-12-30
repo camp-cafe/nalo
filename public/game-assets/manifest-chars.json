@@ -1,0 +1,230 @@
+﻿{
+    "updatedAt":  "2026-12-30",
+    "disclaimer":  {
+                       "zh":  "本清单记录星球常驻伙伴（5 位）及测试/未实装友邻（幻雪、纳蕾娜）的角色头像素材，均来自公开可访问的《星布谷地》BWIKI 资料库，素材版权归米哈游 / HoYoverse（COGNOSPHERE）所有，仅作非营利玩家资料站展示与归属标注。",
+                       "en":  "This manifest records portrait assets for the 5 planet-base partners and Frostia/Nerina sourced from the publicly accessible Petit Planet BWIKI archive. All game asset copyrights belong to miHoYo / HoYoverse (COGNOSPHERE) and are used solely for non-commercial fan almanac attribution."
+                   },
+    "totalCount":  7,
+    "counts":  {
+                   "planet-npcs":  5,
+                   "neighbors":  2
+               },
+    "inspectedSources":  [
+                             "https://wiki.biligame.com/xbgd/api.php",
+                             "https://wiki.biligame.com/xbgd/%E5%85%B6%E4%BB%96NPC",
+                             "https://wiki.biligame.com/xbgd/%E9%B9%8A%E5%8F%AF",
+                             "https://wiki.biligame.com/xbgd/%E8%8E%AB%E7%99%BD",
+                             "https://wiki.biligame.com/xbgd/%E8%89%BE%E8%8E%8E%E8%8E%8E%E5%B0%BC",
+                             "https://wiki.biligame.com/xbgd/%E6%A0%BC%E8%BF%9E",
+                             "https://wiki.biligame.com/xbgd/%E5%A2%A8%E5%B0%94%E6%96%AF",
+                             "https://wiki.biligame.com/xbgd/%E5%B9%BB%E9%9B%AA",
+                             "https://miracleparade.com/chs/neighbors/trixie",
+                             "https://miracleparade.com/neighbors/frostia",
+                             "https://askpetitplanet.com/zh-hans/wiki/partners/trixie",
+                             "https://starnook.ccslemon.com/neighbors/trixie?lang=cn",
+                             "https://petitplanetcalc.com/zh-tw/neighbors/trixie/",
+                             "https://tooltip.gg/petit-planet/characters/",
+                             "https://tooltip.gg/petit-planet/characters/elsasani/",
+                             "https://tooltip.gg/petit-planet/characters/mobai/",
+                             "https://tooltip.gg/petit-planet/characters/frostia/"
+                         ],
+    "discrepancies":  [
+                          {
+                              "id":  "trixie",
+                              "field":  "name.zh",
+                              "currentInRepo":  "崔西（鹊可）",
+                              "verifiedOfficial":  {
+                                                       "zh":  "鹊可",
+                                                       "zhHant":  "鵲可",
+                                                       "en":  "Trixie",
+                                                       "ja":  "トリクシー",
+                                                       "ko":  "트릭시"
+                                                   },
+                              "evidence":  "conflicting",
+                              "note":  "Official CN Launch 1.0 client (verified by BWIKI, askpetitplanet.com, miracleparade.com/chs, starnook.ccslemon.com, gameta.gg, petitplanet101.com, petitplanetkit.com, petitplanetrecipes.wiki) uses 鹊可 (Trad: 鵲可). \u0027崔西\u0027 only appears on unofficial third-party fan guides such as petitplanetcalc.com (likely a phonetic transliteration of \u0027Trixie\u0027), which also misstates her as a giftable Galactic Bazaar NPC; BWIKI \u0026 askpetitplanet confirm she is a non-giftable planet-based story/broadcast anchor for 《超短波趣闻》 with partner 咕咕 (birthday April 1). Note: src/data/neighbors.json was NOT modified by this task."
+                          }
+                      ],
+    "notes":  [
+                  "All 7 downloaded files are 210x210 transparent PNGs matching existing neighbors/*.png sizing, with verified PNG magic bytes, \u003e1KB file size, exact BWIKI API SHA-1 match, unique SHA-256 across all 32 assets in public/game-assets/ (25 existing + 7 new), and manual visual inspection.",
+                  "BWIKI also hosts 624x164 horizontal illustration banners for Frostia and Nerina (listed in alternateIllustrations below; not downloaded into public/game-assets/ to keep avatars consistent).",
+                  "BWIKI has NO standalone page for 崔西 or 纳蕾娜 (both return missing in MediaWiki API), though File:纳蕾娜.png and File:插画_纳蕾娜.png exist. File:立绘_*.png does not exist on BWIKI for any of these 7 characters."
+              ],
+    "alternateIllustrations":  [
+                                   {
+                                       "title":  "文件:插画 幻雪.png",
+                                       "sourceUrl":  "https://patchwiki.biligame.com/images/xbgd/b/bf/25cwilctq3famx57ec54tbb6qat4ex9.png",
+                                       "wikiPage":  "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E6%8F%92%E7%94%BB_%E5%B9%BB%E9%9B%AA.png",
+                                       "mime":  "image/png",
+                                       "width":  624,
+                                       "height":  164,
+                                       "bytes":  137692,
+                                       "sha1":  "126559024d551faf1c3200bd6cc5045acab8e98d"
+                                   },
+                                   {
+                                       "title":  "文件:插画 纳蕾娜.png",
+                                       "sourceUrl":  "https://patchwiki.biligame.com/images/xbgd/9/90/diqf2cwzwh6efn4hoaaddknxl3ak0kz.png",
+                                       "wikiPage":  "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E6%8F%92%E7%94%BB_%E7%BA%B3%E8%95%BE%E5%A8%9C.png",
+                                       "mime":  "image/png",
+                                       "width":  624,
+                                       "height":  164,
+                                       "bytes":  148298,
+                                       "sha1":  "73bee3cdfe339bbb0c3c48ac2ddbb90331e805f3"
+                                   }
+                               ],
+    "assets":  [
+                   {
+                       "localPath":  "/game-assets/planet-npcs/mobai.png",
+                       "category":  "planet-npc",
+                       "id":  "mobai",
+                       "entity":  {
+                                      "zh":  "莫白",
+                                      "en":  "Mobai"
+                                  },
+                       "sourceUrl":  "https://patchwiki.biligame.com/images/xbgd/8/8c/lc89i6w9e2u09vb6t6b5bwvf5w3qeq0.png",
+                       "wikiPage":  "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E8%8E%AB%E7%99%BD.png",
+                       "mime":  "image/png",
+                       "width":  210,
+                       "height":  210,
+                       "bytes":  32182,
+                       "sha1":  "b6af801a8139ef7430628d7c8432097546c44008",
+                       "sha1MatchesApi":  true,
+                       "sha256":  "fc657363387196551027ceaa122b7ffe08961d9a75ad26d181449e012544620f",
+                       "pngMagicVerified":  true,
+                       "visuallyVerified":  true,
+                       "credit":  "© miHoYo / HoYoverse · Source: BWIKI",
+                       "note":  "Visually verified: white shaggy dog with hair over eyes, brown beanie with yellow leaf badge."
+                   },
+                   {
+                       "localPath":  "/game-assets/planet-npcs/elsasani.png",
+                       "category":  "planet-npc",
+                       "id":  "elsasani",
+                       "entity":  {
+                                      "zh":  "艾莎莎尼",
+                                      "en":  "Elsasani"
+                                  },
+                       "sourceUrl":  "https://patchwiki.biligame.com/images/xbgd/8/88/fov94ybw5q5ekxu46d8bc8i63c1w4cw.png",
+                       "wikiPage":  "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E8%89%BE%E8%8E%8E%E8%8E%8E%E5%B0%BC.png",
+                       "mime":  "image/png",
+                       "width":  210,
+                       "height":  210,
+                       "bytes":  22346,
+                       "sha1":  "865378b437be9ccde60fa81c190b3dff2314df10",
+                       "sha1MatchesApi":  true,
+                       "sha256":  "45d75519b6c02c0f5e70ee2d7b0eb78296780b604a601183366111abb389ac1d",
+                       "pngMagicVerified":  true,
+                       "visuallyVerified":  true,
+                       "credit":  "© miHoYo / HoYoverse · Source: BWIKI",
+                       "note":  "Visually verified: pink fluffy rabbit with floppy ears and goggles; cross-checked with tooltip.gg."
+                   },
+                   {
+                       "localPath":  "/game-assets/planet-npcs/glenn.png",
+                       "category":  "planet-npc",
+                       "id":  "glenn",
+                       "entity":  {
+                                      "zh":  "格连",
+                                      "en":  "Glenn"
+                                  },
+                       "sourceUrl":  "https://patchwiki.biligame.com/images/xbgd/2/27/jgkuyh0w30ol5v3760ne43ejpr3gyke.png",
+                       "wikiPage":  "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E6%A0%BC%E8%BF%9E.png",
+                       "mime":  "image/png",
+                       "width":  210,
+                       "height":  210,
+                       "bytes":  31748,
+                       "sha1":  "a6992a52957398edb091976250bad2dadf8991fe",
+                       "sha1MatchesApi":  true,
+                       "sha256":  "c9d5e27ee7657ead511d01575c479790b92c66c4a3810f087db908595f9e2763",
+                       "pngMagicVerified":  true,
+                       "visuallyVerified":  true,
+                       "credit":  "© miHoYo / HoYoverse · Source: BWIKI",
+                       "note":  "Visually verified: brown/tan shopkeeper with cap, yellow feather, and bowtie."
+                   },
+                   {
+                       "localPath":  "/game-assets/planet-npcs/mors.png",
+                       "category":  "planet-npc",
+                       "id":  "mors",
+                       "entity":  {
+                                      "zh":  "墨尔斯",
+                                      "en":  "Mors"
+                                  },
+                       "sourceUrl":  "https://patchwiki.biligame.com/images/xbgd/6/68/r2w9uz6owr1cypxlphl6egsw03x5uxp.png",
+                       "wikiPage":  "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E5%A2%A8%E5%B0%94%E6%96%AF.png",
+                       "mime":  "image/png",
+                       "width":  210,
+                       "height":  210,
+                       "bytes":  36261,
+                       "sha1":  "e7d4c2cf99a9aa1a204cffd3706c7f0134a5d8dd",
+                       "sha1MatchesApi":  true,
+                       "sha256":  "f0256022d71690c93e054549755a1b0a74c25ac3a36166cf3faca6fd8f6bbc4f",
+                       "pngMagicVerified":  true,
+                       "visuallyVerified":  true,
+                       "credit":  "© miHoYo / HoYoverse · Source: BWIKI",
+                       "note":  "Visually verified: dark grey scholar/curator with peaked black cap, golden loupe badge, and yellow eyes."
+                   },
+                   {
+                       "localPath":  "/game-assets/planet-npcs/trixie.png",
+                       "category":  "planet-npc",
+                       "id":  "trixie",
+                       "entity":  {
+                                      "zh":  "鹊可",
+                                      "en":  "Trixie"
+                                  },
+                       "sourceUrl":  "https://patchwiki.biligame.com/images/xbgd/1/11/925jhjz5xpj5au3p3rdn53yan8glau4.png",
+                       "wikiPage":  "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E9%B9%8A%E5%8F%AF.png",
+                       "mime":  "image/png",
+                       "width":  210,
+                       "height":  210,
+                       "bytes":  45250,
+                       "sha1":  "4d8f44a5bb7b29dea5f87ed21fa4d246f7754a1c",
+                       "sha1MatchesApi":  true,
+                       "sha256":  "6cc431b9f4873c16b8bde8909cec82d3035d53c1543b3663c3d3065156266e41",
+                       "pngMagicVerified":  true,
+                       "visuallyVerified":  true,
+                       "credit":  "© miHoYo / HoYoverse · Source: BWIKI",
+                       "note":  "Official CN name in Launch 1.0 client \u0026 BWIKI is 鹊可 (Trixie; Trad: 鵲可), NOT 崔西. Visually verified: blue-grey \u0026 white magpie anchor with feather crest and earpiece mic."
+                   },
+                   {
+                       "localPath":  "/game-assets/neighbors/frostia.png",
+                       "category":  "neighbor",
+                       "id":  "frostia",
+                       "entity":  {
+                                      "zh":  "幻雪",
+                                      "en":  "Frostia"
+                                  },
+                       "sourceUrl":  "https://patchwiki.biligame.com/images/xbgd/1/1d/61knwqlqmbnz89hhldp4euvedfmhxsk.png",
+                       "wikiPage":  "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E5%B9%BB%E9%9B%AA.png",
+                       "mime":  "image/png",
+                       "width":  210,
+                       "height":  210,
+                       "bytes":  37170,
+                       "sha1":  "33bd3fee724738a7a9b8a9ecc3f9224d7f228754",
+                       "sha1MatchesApi":  true,
+                       "sha256":  "a3089219ec6691bd694333770b1137b8254ff56e8f612cc03e24c8957ddbabe3",
+                       "pngMagicVerified":  true,
+                       "visuallyVerified":  true,
+                       "credit":  "© miHoYo / HoYoverse · Source: BWIKI",
+                       "note":  "Beta/unreleased in Launch 1.0 BWIKI roster (实装版本=未实装). Visually verified: cream \u0026 orange fox with blue-tipped ears and mini top hat with purple flower."
+                   },
+                   {
+                       "localPath":  "/game-assets/neighbors/nerina.png",
+                       "category":  "neighbor",
+                       "id":  "nerina",
+                       "entity":  {
+                                      "zh":  "纳蕾娜",
+                                      "en":  "Nerina"
+                                  },
+                       "sourceUrl":  "https://patchwiki.biligame.com/images/xbgd/c/c5/ozqn1mq24nnr5vhiyrevxin69k5t9yn.png",
+                       "wikiPage":  "https://wiki.biligame.com/xbgd/%E6%96%87%E4%BB%B6%3A%E7%BA%B3%E8%95%BE%E5%A8%9C.png",
+                       "mime":  "image/png",
+                       "width":  210,
+                       "height":  210,
+                       "bytes":  44491,
+                       "sha1":  "d5f575cc9971b4de800a1a3513ac45aa5bc5dcaf",
+                       "sha1MatchesApi":  true,
+                       "sha256":  "e80883697dcdd597a404f8b5e537df275224f73fa653b1d0ed62a8a4a980a95e",
+                       "pngMagicVerified":  true,
+                       "visuallyVerified":  true,
+                       "credit":  "© miHoYo / HoYoverse · Source: BWIKI",
+                       "note":  "Visually verified: pale jellyfish/sea-spirit composer with translucent wavy blue-white hair and pink musical note hairpin."
+                   }
+               ]
+}

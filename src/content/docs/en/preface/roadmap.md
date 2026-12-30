@@ -1,39 +1,64 @@
 ---
 title: Content Roadmap & Architecture
-description: Long-term content architecture and expansion blueprint across the four core almanac volumes.
+description: Current coverage across all seven site sections and upcoming expansion plans for nalo.cafe.
 ---
 
-To balance "the archival weight of a grand chronicle" with "the warm, cozy intimacy of a cafe journal," *Cafe Untamed · Petit Planet Almanac* will continuously expand across the **four independent volumes** outlined in our header:
+*Cafe Untamed · Petit Planet Almanac* is organized across the **seven top-level sections** in the header, maintained in bilingual parity (ZH / EN). Below is a snapshot of what is already live and what is planned next.
 
-## I. Starsea Chronicle (`chronicle/`)
-Documenting the developmental journey from inception to long-term live operations:
-1. **Version Archives**: Logging new gameplay systems, architectural overhauls (such as removing competitive leaderboards from "Little Street Corners", monetization refinements), and official announcements across major versions.
-2. **Real-Time Synchronized Festivals**: Chronicling four-season celebrations synchronized with real-world time, New Year celebrations (e.g., 2027 New Year Festivities), and time-limited commemorative keepsakes.
-3. **Official Previews & Behind-the-Scenes Lore**: Compiling developer interviews, official documentary retrospectives (such as *As the Heart Yearns, the Stars Align*), and technical deep dives (such as spherical terrain rendering, AI agent architectures).
-4. **Community Milestones & Memes**: Archiving player memories, viral memes, and creative milestones from beta tests through global launch.
+## I. Wiki Portal & Tools Workshop
 
-## II. Neighbors & Characters (`neighbors/`)
-Profiling every familiar face found across the home planets and the Galactic Bazaar:
-1. **Bazaar Crew & Partners**: Tracking the evolving memories, iconic quotes, and daily Easter eggs of Nalo, Goodmon, Rev, and Alai.
-2. **Animal Neighbor Profiles**: Archiving individual backstories, verbal tics, unique idle animations, +4 favorite gifts, and likes/dislikes for each neighbor (such as Elsasani, Medowlyn, etc.).
+**Live now**: The [Wiki Portal](/en/wiki/) aggregates category directories and a live 4-server daily reset countdown, while the [Tools Workshop](/en/tools/) hosts four interactive browser tools:
 
-## III. Traveler Stories (`stories/`)
-Using the ledger behind the counter of Cafe Untamed to collect player narratives from domestic and international communities across five thematic branches (fully cited with source context):
-1. **Reunions & Inherited Memories Across Space-Time**: Preserved beta bonds and emotional reunions with old friends.
-2. **Midnight Bar Confessions & Emotional Haven**: Heart-to-heart late-night conversations and comforting moments under real-time synchronization.
-3. **Bazaar Encounters & Social Icebreakers**: Spontaneous cafe drink gifting, gentle mutual support among introverts, and serendipitous connections with strangers.
-4. **Shenanigans, Memes & Boundary Testing**: Playful player experiments, community memes, and creative AI edge-case interactions.
-5. **Starsea Echoes & Community Debates**: Diverse community reflections and discussions surrounding AI interaction boundaries and public multiplayer social pressure.
+- [Music Tile Composer](/en/tools/music-tiles/): Web Audio preview, dual-column chords, walk/run speed timing, shopping list, and 2× PNG blueprint export.
+- [Flower Breeding Lab](/en/tools/flower-breeding/): Coverage of 14 species, 93 colors, and 51 recipes with recipe lookup, plot planner, and picking durability tracker.
+- [Catch Now](/en/tools/catch-now/): 70 verified fish, bug, and shore creatures with live time, weather, season, and collection progress filters.
+- [Luca Arbor Planner](/en/tools/luca-arbor/): Full Lv. 1–40 thresholds, farm plots, neighbor caps, fruit slots, and milestone filtering.
 
-## IV. Flora & Living Almanac (`archive/`)
-Dedicated to living field guides, game mechanics, and cozy lifestyle aesthetics:
-1. **Galaxies & Ecology**: Natural terrain, unique flora, insect, and marine life variations across initial galaxies (such as Hexia, Taffeh, etc.).
-2. **Luca Arbor & Planet Terraforming**: Luca Arbor level progression charts, custom river/ocean/sky/turf styles, and visual design solutions countering 3D motion sickness.
-3. **Crop Crossbreeding & Culinary Recipes**: 9-grid crop hybridization matrices, giant "King Crop" cultivation records, Cafe Untamed signature beverages, and complete culinary recipes.
-4. **Starsea Voyages & Islet Archives**: Vehicle exploration logs, islet treasure chest coordinates, collection checklists, wardrobe fashion sets, and themed furniture catalogs.
+**Planned next**:
+1. **Recipe & Ingredient Finder**: Reverse-lookup cookable dishes, sell profit, and stamina recovery from ingredients on hand.
+2. **Gift & House Material Planner**: Aggregate daily +4 favorites and construction materials across selected neighbors and upgrades.
+3. **Vignette Grid Checker**: Validate placement footprints and category tags against star-level requirements.
+4. **Hair Dye Mixing Simulator**: Calculate single/dual flower totals, 2% Magic Poof risk expectations, and Sparkle Tag refunds.
+5. **MIDI Import & Shared Score Library**: Import simple single-track melodies and generate shareable links for the music tile tool.
 
-## V. About & Editorial Guide (`preface/`)
-Ensuring transparency, citation rigor, and community co-creation:
-1. **Editorial Guide & Citation Standards**: Defining source citation rules for official releases, media interviews, gameplay captures, and player journals.
-2. **Errata & Contribution Guidelines**: Guiding fellow travelers on how to submit archival screenshots, beta memories, or data corrections via Git.
-3. **Almanac Changelog**: Recording the development and expansion history of `nalo.cafe` itself as new chapters are penned into the ledger.
+## II. Starsea Chronicle
+
+**Live now**: [Beta to Launch Timeline](/en/chronicle/timeline/), [2026 Launch Archive](/en/chronicle/launch-notes/), [Launch Patches & Notices](/en/chronicle/launch-patches/), [Season of Snowfall & New Year](/en/chronicle/festivals-snowfall/), [Behind-the-Scenes Lore](/en/chronicle/behind-the-scenes/), and [Community Memes](/en/chronicle/community-memes/).
+
+**Planned next**:
+1. **Major Version Changelogs**: Index patch additions, system adjustments, and official notices per major version.
+2. **Seasonal Event Log**: Continue documenting post-Snowfall spring, summer, and autumn festivals and keepsakes.
+3. **Developer & Art Retrospectives**: Expand interview archives, visual design notes, and world-building references.
+
+## III. Neighbors & Characters
+
+**Live now**: [Nalo](/en/neighbors/nalo/), all 7 Galactic Bazaar crew members (Alai, Civilla, Goodmon, Fella, Nalo, Rev, Nimue), 5 planet-base partners (Mobai, Elsasani, Glenn, Mors, Trixie), and 12 animal neighbors across 4 galaxies (Hexia, Taffeh, and others — 10 live at launch + 2 beta/archive entries) with gift charts and perks.
+
+**Planned next**:
+1. **Dialogue & Birthday Expansion**: Add verified birthday dates, catchphrases, and home decor details as discovered in-game.
+2. **Upcoming Roster Tracking**: Create entries promptly for new neighbors and event characters released in future patches.
+3. **Remaining Asset Coverage**: Fill in the small set of event-exclusive icons as official assets become accessible.
+
+## IV. Traveler Stories
+
+**Live now**: The [Stories Preface](/en/stories/preface/) plus six themed volumes: reunions, midnight bar confessions, bazaar icebreakers, boundary-testing shenanigans, community echoes, and Season of Snowfall memories.
+
+**Planned next**:
+1. **Seasonal Memory Volumes**: Open dedicated story volumes tied to major festivals and version milestones.
+2. **Streamlined Player Submissions**: Provide clearer submission templates for verified community moments worldwide.
+
+## V. Living Almanac
+
+**Live now**: [Cafe Menu & Rules](/en/archive/cafe-menu/), [Farming, Luca Arbor & Cooking](/en/archive/farming-and-cooking/), [Planet Life & Terraforming](/en/archive/planet-life/), [Starsea Voyages](/en/archive/starsea-voyages/), [Shops & Currencies](/en/archive/shops-and-currencies/), [Music Tiles](/en/archive/music-tiles/), [Vignettes](/en/archive/vignettes/), [Floral Hair Dye](/en/archive/hair-dye/), and [Creatures Overview](/en/archive/creatures-overview/).
+
+**Planned next**:
+1. **Expanded Catalogs**: Complete remaining Vignette records, full culinary recipe tables, wardrobe sets, and furniture catalogs.
+2. **Galaxy & Islet Field Notes**: Expand Hexia, Taffeh, and newly unlocked islet terrain, chest locations, and regional specialties.
+3. **Rotating Shop History**: Track seasonal shop inventories and price revisions across patches.
+
+## VI. Site Experience & Collaboration
+
+**Planned next**:
+1. **Structured Errata Templates**: Add dedicated GitHub Issue templates for data corrections and missing asset submissions.
+2. **Offline Caching Evaluation**: Explore lightweight PWA support for the wiki index and interactive tools.
+3. **Site Changelog**: Maintain a concise log of major content expansions and tool updates under the About section.

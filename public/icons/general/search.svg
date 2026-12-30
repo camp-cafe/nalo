@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="search-lens" x1="14" y1="14" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D9F6FF"/>
+      <stop offset="100%" stop-color="#8CE0FF"/>
+    </linearGradient>
+    <linearGradient id="search-rim" x1="10" y1="10" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD56B"/>
+      <stop offset="100%" stop-color="#FFA94D"/>
+    </linearGradient>
+  </defs>
+  <!-- Handle: concentric strokes share the same centerline -->
+  <path d="M40 40L52 52" stroke="#5A3E36" stroke-width="10" stroke-linecap="round"/>
+  <path d="M40 40L52 52" stroke="#D99B66" stroke-width="4" stroke-linecap="round"/>
+  <!-- Outer rim -->
+  <circle cx="28" cy="28" r="17" fill="url(#search-rim)" stroke="#5A3E36" stroke-width="3"/>
+  <!-- Glass -->
+  <circle cx="28" cy="28" r="11.5" fill="url(#search-lens)" stroke="#5A3E36" stroke-width="2.5"/>
+  <!-- Glass shine -->
+  <path d="M21 24C21.8 21.5 24 19.8 26.5 19.3" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.85"/>
+  <!-- Tiny sparkle -->
+  <path d="M33 22L34 24.5L36.5 25.5L34 26.5L33 29L32 26.5L29.5 25.5L32 24.5L33 22Z" fill="#FFFDF7"/>
+</svg>

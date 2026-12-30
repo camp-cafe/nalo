@@ -1,66 +1,80 @@
 ---
 title: Editorial Guide & Citation Standards
-description: Source citation standards, version discrepancy verification procedures, and contribution guidelines via Git for Cafe Untamed · Petit Planet Almanac.
+description: Terminology authority, source citation standards, verification workflow, and Git contribution guidelines for nalo.cafe.
 ---
 
 > "Every ledger resting on the counter must hold true for whichever traveler opens it next."  
 > — Nalo pushed a freshly purchased black leather notebook beneath the warm desk lamp, three different colored highlighters set beside it.
 
-To ensure that *Petit Planet Almanac* (`nalo.cafe`) retains the cozy warmth of a cafe read while standing firm against the tests of time and game version updates when chronicling traveler memories and textual research, all editors and contributors adhere to the following editorial guide and standards when adding or revising entries.
+To keep *Cafe Untamed · Petit Planet Almanac* (`nalo.cafe`) pleasant to read and reliable across future patches, all editors and contributors follow these guidelines when adding or updating entries.
 
 ---
 
-## 1. Source Provenance & Attribution Standards
+## 1. Terminology & Official Localization Priority
 
-Because *Petit Planet* progressed through multiple closed beta tests (such as the "Habitable Test" and "Connection Test"), overseas Final Beta, and the December 4, 2026 global launch, mechanics and character dialogue frequently evolved between phases. Therefore, this almanac enforces **per-item provenance tracing** for all external details, naturally categorizing source types at the end of each article:
+All character, item, currency, facility, and gameplay names follow a strict authority order:
 
-| Source Category | Scope | Formatting & Citation Requirements |
+1. **Official miHoYo / HoYoverse releases in each language** (official website, Miyoushe, HoYoLAB, in-game localized text, and official notices) — highest authority.
+2. **Primary community wikis per language** (e.g., [BWIKI Petit Planet](https://wiki.biligame.com/xbgd/) for Simplified Chinese; verified live English client text and established English wikis).
+3. **Third-party guide sites** — used only as cross-reference leads; never introduce unverified machine translations into canonical entries.
+
+Each language edition stays natural and clean in its own language, matching official localized terminology directly.
+
+---
+
+## 2. Source Provenance & Dynamic Footnotes
+
+Because *Petit Planet* progressed through multiple closed betas (Habitable Test, Star Voyage Test, Connection Test), overseas Final Beta, and the December 4, 2026 global launch, systems and dialogue often shifted between phases. External details are therefore traced and archived via end-of-page footnotes:
+
+| Source Category | Scope | Citation Requirements |
 | :--- | :--- | :--- |
-| **Official Releases & In-Game Captures** | Official announcements, preview livestreams, developer conference keynotes, official documentaries, gameplay screen recordings, and in-game text screenshots | State **publishing platform, release date (or test phase), and original link** (e.g., `(Official Announcement)`, `(Official Video)`, `(Keynote Transcript)`) |
-| **Player Experiences & Community Discussions** | Firsthand player posts or community discussions across TapTap, Miyoushe, Xiaohongshu, Reddit, HoYoLAB, PTT, Bahamut, etc. | State **platform name, author/topic, post date, and original link** (e.g., `(Player Notes)`, `(Player Topic)`, `(Community Discussion)`) |
-| **Media Coverage & Community Wikis** | In-depth media interviews, news coverage, wiki entries (e.g., Moegirlpedia, BWIKI), third-party guide databases (e.g., GameNavi, Gameta) | State **outlet/organization name, revision date, category description, and original link** (e.g., `(Media Interview)`, `(Community Wiki Entry)`, `(Guide Tool Site)`) |
-| **Pending Verification & Version Ambiguities** | Beta rumors or data points from a single unverified source (such as discrepancy between Final Beta and 1.0 Launch gift affinity values or crop growth cycles) | Must be explicitly tagged beside the entry as **"Pending Verification"** or **"Testing Record / TBD for Launch"**; never present unverified speculation as launch facts |
+| **Official Releases & In-Game Captures** | Announcements, preview streams, developer keynotes, documentaries, gameplay recordings, and screenshots | Note platform, release date (or test phase), and original URL |
+| **Player Experiences & Community Discussions** | Firsthand posts across TapTap, Miyoushe, Xiaohongshu, Reddit, HoYoLAB, PTT, Bahamut, etc. | Note platform, author or topic, date, and original URL |
+| **Media Coverage & Community Wikis** | Interviews, news coverage, wiki entries, and third-party guide databases | Note outlet or wiki name, revision date, and original URL |
+| **Pending Verification & Ambiguities** | Single-source numbers or figures differing between beta tests and launch | Explicitly label as *Pending Verification* or *Beta Record*; never state speculation as launch fact |
 
-### Citation Formatting Example (Wiki-Style Dynamic Footnotes)
+### Citation Format
 
-To preserve an immersive reading experience without cluttering the prose with raw source tags or long URLs, we use **semantic Markdown footnotes**:
+To keep prose readable without inline source clutter, use **semantic Markdown footnotes**:
 
-- **In-Text Notation**: Place a semantic anchor at the end of the sentence or next to data requiring citation (e.g., `[^yunqi]`). The build system automatically generates clickable `[1]`, `[2]` numeric indices in order of appearance. When paragraphs are added or removed, subsequent numbers shift seamlessly. Clicking an index jumps directly to the matching citation at the end of the page, with a backlink to return to the original reading position.
-- **End-of-Page Archive**: Group all full citations under an `## References` section at the end of the article, specifying platform context and links (e.g., `Moegirlpedia: Petit Planet (Rev. 2026-12-02, Community Wiki Entry) · [Original Link](URL)` or `Miyoushe: ... (Player Notes) · [Original Link](URL)`). When guide databases diverge (such as differing bond points, or the beta 75-plot farmland cap versus the launch 90-plot cap), **present both accounts alongside their respective version dates**.
-- **Stories & Community Anecdotes**: Attribute quotes or story excerpts at the end of a blockquote or paragraph using smaller text or standard citation formats, e.g., `Source: Xiaohongshu Player Notes (Sept 2026 Connection Test)`.
-
----
-
-## 2. Verification & Escalation for Pending Entries
-
-When a new version launches or travelers provide live in-game verification, entries marked as "Pending Verification" follow a three-step verification process:
-
-1. **Dual-Source Cross-Check or Live Game Proof**: Once at least **two independent sources** agree (e.g., official update patch notes + clear gameplay recordings) or high-resolution launch client screenshots are provided, the "Pending Verification" tag is removed.
-2. **Preserving Historical Version Context**: If a mechanic was altered upon launch (e.g., farmland cap raised from 75 to 90 plots, adjusted neighbor gift preferences), **never wipe historical data outright**. Instead, archive the earlier figures under a "Beta Version History" section or parenthetical remark, preserving a full chronicle of the starsea's evolution.
-3. **Neutral Handling of Controversies**: Entries covering community debates (such as AI interaction boundaries, public social anxieties, or differing feedback between domestic and international player bases) must remain journalistic and neutral, documenting authentic voices from both perspectives without emotional editorializing.
+- **In-Text Notation**: Add a semantic anchor beside facts needing attribution (e.g., `[^yunqi]`). The build automatically renders clickable `[1]`, `[2]` indices in order of appearance, shifting smoothly whenever text changes and linking down to the citation block with a backlink.
+- **End-of-Page Archive**: Collect full references under `## References`. When sources disagree (such as the beta 75-plot cap versus the launch 90-plot cap), list both values alongside their version context.
+- **Stories & Community Excerpts**: Attribute quotes directly below the excerpt (e.g., `Source: Xiaohongshu Player Notes (Sept 2026 Connection Test)`).
+- **In-Game Media Assets**: Credited local assets are stored under `public/game-assets/` with source links recorded in `CREDITS.json`.
 
 ---
 
-## 3. Contributing & Errata via Git
+## 3. Verification & Escalation for Pending Entries
 
-The counter at Cafe Untamed welcomes every traveler eager to leave their mark. Whether submitting screenshot records from a late-night counter conversation, correcting a neighbor's +4 favorite gift, or filling in a forgotten milestone in the chronicle, you can submit contributions through our Git repository.
+When a patch drops or travelers share live screenshots, entries labeled *Pending Verification* are upgraded through three steps:
+
+1. **Dual-Source Cross-Check or Live Proof**: Once at least two independent sources agree (e.g., official patch notes plus gameplay footage) or clear live screenshots are provided, remove the *Pending Verification* label.
+2. **Preserve Historical Context**: When mechanics change post-launch, archive earlier figures under a *Beta History* note rather than silently erasing them.
+3. **Neutral Handling of Debates**: Document community disagreements factually, representing genuine perspectives without editorializing.
+
+---
+
+## 4. Contributing & Errata via Git
+
+Every traveler is welcome to help improve the counter ledger—whether adding late-night counter screenshots, updating gift preferences, or submitting chronicle details.
 
 ### Suggested Contribution Areas
-- **Traveler Stories** (`src/content/docs/en/stories/`): Please include the original post link or anonymized screenshot context (protecting individual privacy and player UIDs), specifying the relevant test phase or launch date.
-- **Archive & Mechanic Errata** (`src/content/docs/en/archive/`, `src/content/docs/en/neighbors/`): Specify the current game version and reproduction prerequisites (such as cooking rank, Luca Arbor level, home galaxy).
-- **Chronicle & Community Lore** (`src/content/docs/en/chronicle/`): Regional events, overseas community milestones, or lesser-known early official developments are warmly welcomed.
 
-### Submission Process & Formatting Checklist
+- **Traveler Stories** (`src/content/docs/en/stories/`): Include original links or anonymized screenshot notes (protecting player privacy and UIDs) and specify the test phase or launch window.
+- **Archive & Mechanic Errata** (`src/content/docs/en/archive/`, `src/content/docs/en/neighbors/`, `src/data/`): Include current game version and reproduction conditions (Luca Arbor level, galaxy, weather, or time).
+- **Chronicle & Community Lore** (`src/content/docs/en/chronicle/`): Official notices, regional events, and notable community moments are welcome.
 
-1. **Fork & Branch**: Pull the latest code from the main repository [camp-cafe/nalo](https://github.com/camp-cafe/nalo) and create a semantic branch for your topic (e.g., `docs/story-midnight-bar` or `fix/villager-gifts`).
-2. **Formatting & Typography Standards**:
-   - Follow standard English punctuation and capitalization conventions; maintain neat spacing.
-   - **CommonMark Bold Formatting Caveat**: When applying bold markdown formatting, ensure proper spacing around punctuation to prevent unparsed asterisk markers (`**`) from leaking into rendered web text.
-   - Maintain the calm, gentle tone of "Cafe Untamed Chroniclers": introductions may carry a poetic star-wandering warmth, while factual data and citations must remain rigorous, succinct, and verifiable.
-3. **Local Build Verification**: Before submitting your PR, run the local build command to ensure there are no Frontmatter schema errors or broken internal links:
+### Submission Workflow & Checklist
+
+1. **Fork & Branch**: Pull the latest code from [camp-cafe/nalo](https://github.com/camp-cafe/nalo) and create a descriptive branch (e.g., `docs/story-midnight-bar` or `fix/villager-gifts`).
+2. **Typography & Formatting**:
+   - Use standard punctuation and consistent spacing.
+   - **CommonMark Bold Check**: Avoid wrapping punctuation directly against adjacent text without spaces where parsers might leak literal `**`. Our `astro-build-guard` check automatically scans built HTML for leaked bold markers.
+   - Keep tone warm yet restrained: brief warmth in introductions, crisp accuracy in data and references.
+3. **Local Build Check**: Run a full build before opening a pull request to verify pages, bold-leak checks, and Pagefind indexing:
 
 ```bash
-npm run build
+pnpm build
 ```
 
-4. **Submit a Pull Request / Issue**: In your PR description, briefly summarize changes, source URLs, and verification status (*Official Release* / *Player Account* / *Community Wiki* / *Cross-verified* / *Pending Verification*). If you are unfamiliar with Git workflows, you can also post text and screenshots directly in the repository's [Issues tab](https://github.com/camp-cafe/nalo/issues) or email them to [contact@nalo.cafe](mailto:contact@nalo.cafe); on-duty cafe chroniclers will review, archive, and attribute credit to you.
+4. **Open a Pull Request or Issue**: Briefly summarize changes, source URLs, and verification status. If you prefer not to use Git, post text and screenshots in the [Issues tab](https://github.com/camp-cafe/nalo/issues) or email [contact@nalo.cafe](mailto:contact@nalo.cafe), and editors will archive and credit your contribution.

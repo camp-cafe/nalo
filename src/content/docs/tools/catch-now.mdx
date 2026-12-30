@@ -1,0 +1,22 @@
+---
+title: 生物图鉴筛选器
+description: 按类目、地域、天气、时段与季节快速筛选《星布谷地》鱼类、昆虫与赶海生物，并记录收集进度与基础碎钱售价。
+---
+
+import CatchNow from '../../../components/tools/CatchNow.tsx';
+import creaturesData from '../../../data/creatures.json';
+
+<div class="nc-tool-wide not-content">
+  <CatchNow client:load data={creaturesData} locale="zh-CN" />
+</div>
+
+## 延伸阅读
+
+- [万象馆生物与刷新机制总览](/archive/creatures-overview/) — 各库收录差异、五要素刷新机制、雨雪限定表与沐雪季 H84 区 48 种限定清单
+
+## 使用说明
+
+- 勾选状态自动保存在当前浏览器的本地存储中，刷新页面后仍会保留，不会上传至服务器。
+- 天气时钟仅改变光照视觉效果，不会影响任何生物的实际刷新；昼夜切换按服务器时间 06:00 与 18:00 计算。
+- 售价列统一显示基础售价（碎钱），未公开或暂缺价格的条目显示为破折号，并在排序时自动排在末尾。
+- 部分生物还需先达成累计捕获次数里程碑或摆放对应小栖地才会出现，详见上方的万象馆生物总览。

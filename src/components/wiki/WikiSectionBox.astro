@@ -1,0 +1,358 @@
+---
+export interface WikiLinkItem {
+  text: string;
+  href: string;
+  badge?: string;
+  badgeTone?: 'new' | 'limited' | 'tool' | 'beta';
+}
+
+export interface WikiLinkGroup {
+  label: string;
+  links: WikiLinkItem[];
+}
+
+export interface Props {
+  title: string;
+  icon?: string;
+  count?: string;
+  moreHref?: string;
+  moreLabel?: string;
+  tone?: 'default' | 'accent' | 'leaf' | 'sky';
+  groups?: WikiLinkGroup[];
+  links?: WikiLinkItem[];
+}
+
+const {
+  title,
+  icon,
+  count,
+  moreHref,
+  moreLabel,
+  tone = 'default',
+  groups = [],
+  links = [],
+} = Astro.props;
+
+const isEn =
+  Astro.locals.starlightRoute?.lang === 'en' || /^\/en(\/|$)/.test(Astro.url.pathname);
+const resolvedMoreLabel = moreLabel ?? (isEn ? 'All' : '全部');
+const hasLinksOrGroups = groups.length > 0 || links.length > 0;
+---
+
+<section class:list={['nc-wbox', 'not-content']} data-tone={tone}>
+  <header class="nc-wbox-head">
+    <div class="nc-wbox-head-left">
+      {icon && (
+        <span class="nc-wbox-icon-wrap" aria-hidden="true">
+          <img
+            src={icon}
+            alt=""
+            width="18"
+            height="18"
+            loading="lazy"
+            decoding="async"
+          />
+        </span>
+      )}
+      <h2 class="nc-wbox-title">{title}</h2>
+      {count && <span class="nc-wbox-count">{count}</span>}
+    </div>
+    {moreHref && (
+      <a class="nc-wbox-more" href={moreHref}>
+        <span>{resolvedMoreLabel}</span>
+        <svg
+          width="13"
+          height="13"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="m9 18 6-6-6-6" />
+        </svg>
+      </a>
+    )}
+  </header>
+
+  {groups.length > 0 ? (
+    <div class="nc-wbox-groups">
+      {groups.map((group) => (
+        <div class="nc-wbox-row">
+          <div class="nc-wbox-row-label">{group.label}</div>
+          <div class="nc-wbox-pills">
+            {group.links.map((item) => {
+              const isExternal = /^https?:\/\//i.test(item.href);
+              return (
+                <a
+                  class="nc-wbox-pill"
+                  href={item.href}
+                  target={isExternal ? '_blank' : undefined}
+                  rel={isExternal ? 'noopener noreferrer' : undefined}
+                >
+                  <span>{item.text}</span>
+                  {item.badge && (
+                    <span class="nc-wbox-pill-tag" data-tone={item.badgeTone ?? 'new'}>
+                      {item.badge}
+                    </span>
+                  )}
+                </a>
+              );
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
+  ) : links.length > 0 ? (
+    <div class="nc-wbox-body">
+      <div class="nc-wbox-pills">
+        {links.map((item) => {
+          const isExternal = /^https?:\/\//i.test(item.href);
+          return (
+            <a
+              class="nc-wbox-pill"
+              href={item.href}
+              target={isExternal ? '_blank' : undefined}
+              rel={isExternal ? 'noopener noreferrer' : undefined}
+            >
+              <span>{item.text}</span>
+              {item.badge && (
+                <span class="nc-wbox-pill-tag" data-tone={item.badgeTone ?? 'new'}>
+                  {item.badge}
+                </span>
+              )}
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  ) : null}
+
+  {Astro.slots.has('default') && (
+    <div class:list={['nc-wbox-body', { 'has-divider': hasLinksOrGroups }]}>
+      <slot />
+    </div>
+  )}
+</section>
+
+<style>
+  .nc-wbox {
+    border: 1px solid var(--nc-border, var(--sl-color-hairline));
+    border-radius: var(--nc-radius-md, 12px);
+    background-color: var(--nc-surface-elevated, var(--sl-color-bg-nav));
+    box-shadow: var(--nc-shadow-sm, none);
+    overflow: hidden;
+    color: var(--nc-text, var(--sl-color-text));
+  }
+
+  .nc-wbox-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.44rem 0.72rem;
+    background-color: var(--nc-surface-muted, var(--sl-color-gray-6));
+    border-bottom: 1px solid var(--nc-border, var(--sl-color-hairline));
+  }
+
+  .nc-wbox[data-tone='accent'] .nc-wbox-head {
+    background-color: var(--nc-accent-bg, #FBE9C8);
+  }
+
+  .nc-wbox[data-tone='leaf'] .nc-wbox-head {
+    background-color: var(--nc-ev-official-bg, #E6F4EA);
+  }
+
+  .nc-wbox[data-tone='sky'] .nc-wbox-head {
+    background-color: var(--nc-ev-verified-bg, #E3F2FD);
+  }
+
+  .nc-wbox-head-left {
+    display: flex;
+    align-items: center;
+    gap: 0.42rem;
+    min-width: 0;
+  }
+
+  .nc-wbox-icon-wrap {
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    background-color: var(--nc-surface-elevated, #FFFFFF);
+    border: 1px solid var(--nc-border, var(--sl-color-hairline));
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .nc-wbox-icon-wrap img {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    display: block;
+  }
+
+  .nc-wbox-title {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 800;
+    line-height: 1.25;
+    color: var(--nc-text, var(--sl-color-text));
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .nc-wbox-count {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.04rem 0.42rem;
+    border-radius: var(--nc-radius-pill, 999px);
+    background-color: var(--nc-surface-elevated, var(--sl-color-bg));
+    border: 1px solid var(--nc-border, var(--sl-color-hairline));
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: var(--nc-text-muted, var(--sl-color-gray-3));
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .nc-wbox-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.1rem;
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--nc-accent, var(--sl-color-text-accent));
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .nc-wbox-more:hover {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .nc-wbox-more:focus-visible {
+    outline: 2px solid var(--nc-accent, var(--sl-color-accent));
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .nc-wbox-groups {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .nc-wbox-row {
+    display: grid;
+    grid-template-columns: 5.8rem minmax(0, 1fr);
+    border-bottom: 1px solid var(--nc-border, var(--sl-color-hairline));
+  }
+
+  .nc-wbox-row:last-child {
+    border-bottom: none;
+  }
+
+  .nc-wbox-row-label {
+    padding: 0.44rem 0.6rem;
+    background-color: var(--nc-surface, var(--sl-color-bg));
+    border-inline-end: 1px solid var(--nc-border, var(--sl-color-hairline));
+    font-size: 0.74rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--nc-text-muted, var(--sl-color-gray-3));
+    display: flex;
+    align-items: center;
+  }
+
+  .nc-wbox-pills {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem 0.34rem;
+    padding: 0.4rem 0.58rem;
+  }
+
+  .nc-wbox-body {
+    padding: 0.62rem 0.7rem;
+  }
+
+  .nc-wbox-body.has-divider {
+    border-top: 1px solid var(--nc-border, var(--sl-color-hairline));
+  }
+
+  .nc-wbox-body > .nc-wbox-pills {
+    padding: 0;
+  }
+
+  .nc-wbox-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.28rem;
+    padding: 0.18rem 0.52rem;
+    border-radius: 6px;
+    border: 1px solid var(--nc-border, var(--sl-color-hairline));
+    background-color: var(--nc-surface, var(--sl-color-bg));
+    color: var(--nc-text, var(--sl-color-text));
+    font-size: 0.79rem;
+    font-weight: 500;
+    line-height: 1.35;
+    text-decoration: none;
+    transition: border-color 130ms ease, background-color 130ms ease, color 130ms ease;
+  }
+
+  .nc-wbox-pill:hover {
+    border-color: var(--nc-accent, var(--sl-color-accent));
+    background-color: var(--nc-accent-bg, var(--sl-color-accent-low));
+    color: var(--nc-accent, var(--sl-color-text-accent));
+  }
+
+  .nc-wbox-pill:focus-visible {
+    outline: 2px solid var(--nc-accent, var(--sl-color-accent));
+    outline-offset: 1px;
+  }
+
+  .nc-wbox-pill-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.02rem 0.28rem;
+    border-radius: 4px;
+    font-size: 0.64rem;
+    font-weight: 700;
+    line-height: 1.3;
+    background-color: var(--nc-ev-official-bg, #E6F4EA);
+    color: var(--nc-ev-official-fg, #1E6B3A);
+  }
+
+  .nc-wbox-pill-tag[data-tone='limited'] {
+    background-color: var(--nc-ev-verified-bg, #E3F2FD);
+    color: var(--nc-ev-verified-fg, #15588A);
+  }
+
+  .nc-wbox-pill-tag[data-tone='tool'] {
+    background-color: var(--nc-accent-bg, #FBE9C8);
+    color: var(--nc-accent, #C9762E);
+  }
+
+  .nc-wbox-pill-tag[data-tone='beta'] {
+    background-color: var(--nc-ev-beta-bg, #EFEBE9);
+    color: var(--nc-ev-beta-fg, #5D4037);
+  }
+
+  @media (max-width: 34rem) {
+    .nc-wbox-row {
+      grid-template-columns: 1fr;
+    }
+
+    .nc-wbox-row-label {
+      border-inline-end: none;
+      border-bottom: 1px dashed var(--nc-border, var(--sl-color-hairline));
+      padding: 0.3rem 0.58rem;
+    }
+  }
+</style>

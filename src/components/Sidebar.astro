@@ -10,11 +10,13 @@ const normalizedPath = pathname.replace(/^\/en(?=\/|$)/, '') || '/';
 const localePrefix = isEn ? '/en' : '';
 
 const sections = [
+  { label: isEn ? 'Wiki' : '百科', href: `${localePrefix}/wiki/`, prefix: '/wiki', groupLabel: isEn ? 'Wiki & Tools' : '百科与工坊' },
+  { label: isEn ? 'Tools' : '工坊', href: `${localePrefix}/tools/`, prefix: '/tools', groupLabel: isEn ? 'Wiki & Tools' : '百科与工坊' },
   { label: isEn ? 'Chronicle' : '编年史', href: `${localePrefix}/chronicle/timeline/`, prefix: '/chronicle', groupLabel: isEn ? 'Starsea Chronicle' : '星海编年史' },
   { label: isEn ? 'Neighbors' : '人物志', href: `${localePrefix}/neighbors/nalo/`, prefix: '/neighbors', groupLabel: isEn ? 'Neighbors & Characters' : '街市人物志' },
-  { label: isEn ? 'Stories' : '旅人故事集', href: `${localePrefix}/stories/preface/`, prefix: '/stories', groupLabel: isEn ? 'Traveler Stories' : '旅人故事集' },
-  { label: isEn ? 'Almanac' : '风物与生活手账', href: `${localePrefix}/archive/cafe-menu/`, prefix: '/archive', groupLabel: isEn ? 'Flora & Living Almanac' : '风物与生活手账' },
-  { label: isEn ? 'About' : '关于我们', href: `${localePrefix}/preface/about/`, prefix: '/preface', groupLabel: isEn ? 'About' : '关于我们' },
+  { label: isEn ? 'Stories' : '故事集', href: `${localePrefix}/stories/preface/`, prefix: '/stories', groupLabel: isEn ? 'Traveler Stories' : '旅人故事集' },
+  { label: isEn ? 'Almanac' : '风物手账', href: `${localePrefix}/archive/cafe-menu/`, prefix: '/archive', groupLabel: isEn ? 'Flora & Living Almanac' : '风物与生活手账' },
+  { label: isEn ? 'About' : '关于', href: `${localePrefix}/preface/about/`, prefix: '/preface', groupLabel: isEn ? 'About' : '关于我们' },
 ];
 
 const activeSection = sections.find((s) => normalizedPath.startsWith(s.prefix));

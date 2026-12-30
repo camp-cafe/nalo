@@ -1,0 +1,152 @@
+---
+import type { EvidenceStatus, Locale } from '../../data/types';
+
+export interface Props {
+  status: EvidenceStatus;
+  locale?: Locale;
+  compact?: boolean;
+}
+
+const { status, locale, compact = false } = Astro.props;
+
+const resolvedLocale: Locale =
+  locale ??
+  (Astro.locals.starlightRoute?.lang === 'en' || /^\/en(\/|$)/.test(Astro.url.pathname)
+    ? 'en'
+    : 'zh-CN');
+
+const isEn = resolvedLocale === 'en';
+
+interface BadgeMeta {
+  zhLabel: string;
+  enLabel: string;
+  zhTitle: string;
+  enTitle: string;
+  tokenKey: string;
+}
+
+const META: Record<EvidenceStatus, BadgeMeta> = {
+  official: {
+    zhLabel: '官方确认',
+    enLabel: 'Official',
+    zhTitle: '官方公告、官网或官方社交账号明确记载',
+    enTitle: 'Explicitly confirmed by official announcements, website, or social accounts',
+    tokenKey: 'official',
+  },
+  verified: {
+    zhLabel: '实机核验',
+    enLabel: 'Verified',
+    zhTitle: '公测 1.0 客户端或实机多源交叉核验',
+    enTitle: 'Cross-checked across multiple 1.0 live-client or in-game records',
+    tokenKey: 'verified',
+  },
+  consensus: {
+    zhLabel: '社区共识',
+    enLabel: 'Consensus',
+    zhTitle: '社区玩家广泛实测后达成一致的结论',
+    enTitle: 'Widely tested and agreed upon by the player community',
+    tokenKey: 'consensus',
+  },
+  conflicting: {
+    zhLabel: '存在分歧',
+    enLabel: 'Conflicting',
+    zhTitle: '多方来源记录存在差异，正文已并列说明',
+    enTitle: 'Multiple sources disagree; differences are noted side by side',
+    tokenKey: 'conflicting',
+  },
+  single_source: {
+    zhLabel: '单源待核',
+    enLabel: 'Single Source',
+    zhTitle: '来自单一社区记录，尚待更多实机复核',
+    enTitle: 'Based on a single community report; awaiting further verification',
+    tokenKey: 'single',
+  },
+  beta: {
+    zhLabel: '测试旧数据',
+    enLabel: 'Beta Data',
+    zhTitle: '测试期历史数据，公测版本数值或规则可能已调整',
+    enTitle: 'Legacy beta data; values or mechanics may have changed in the live release',
+    tokenKey: 'beta',
+  },
+};
+
+const item = META[status] ?? META.single_source;
+const label = isEn ? item.enLabel : item.zhLabel;
+const title = isEn ? item.enTitle : item.zhTitle;
+---
+
+<span
+  class:list={['nc-ev-badge', 'not-content', { 'is-compact': compact }]}
+  data-status={item.tokenKey}
+  title={title}
+  aria-label={isEn ? `${label}: ${title}` : `${label}：${title}`}
+>
+  <span class="nc-ev-dot" aria-hidden="true"></span>
+  <span class="nc-ev-label">{label}</span>
+</span>
+
+<style>
+  .nc-ev-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    padding: 0.2em 0.65em;
+    border-radius: var(--nc-radius-pill, 999px);
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.35;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: help;
+    border: 1px solid transparent;
+    transition: border-color 140ms ease, filter 140ms ease;
+  }
+
+  .nc-ev-badge.is-compact {
+    padding: 0.12em 0.5em;
+    font-size: 0.72rem;
+    gap: 0.28em;
+  }
+
+  .nc-ev-badge:hover {
+    border-color: currentColor;
+  }
+
+  .nc-ev-dot {
+    width: 0.48em;
+    height: 0.48em;
+    border-radius: 50%;
+    background-color: currentColor;
+    flex-shrink: 0;
+  }
+
+  .nc-ev-badge[data-status='official'] {
+    background-color: var(--nc-ev-official-bg, #E6F4EA);
+    color: var(--nc-ev-official-fg, #1E6B3A);
+  }
+
+  .nc-ev-badge[data-status='verified'] {
+    background-color: var(--nc-ev-verified-bg, #E3F2FD);
+    color: var(--nc-ev-verified-fg, #15588A);
+  }
+
+  .nc-ev-badge[data-status='consensus'] {
+    background-color: var(--nc-ev-consensus-bg, #F1F8E9);
+    color: var(--nc-ev-consensus-fg, #3B6E22);
+  }
+
+  .nc-ev-badge[data-status='conflicting'] {
+    background-color: var(--nc-ev-conflicting-bg, #FFF3E0);
+    color: var(--nc-ev-conflicting-fg, #9A4D00);
+  }
+
+  .nc-ev-badge[data-status='single'] {
+    background-color: var(--nc-ev-single-bg, #F3E5F5);
+    color: var(--nc-ev-single-fg, #6A2C70);
+  }
+
+  .nc-ev-badge[data-status='beta'] {
+    background-color: var(--nc-ev-beta-bg, #EFEBE9);
+    color: var(--nc-ev-beta-fg, #5D4037);
+  }
+</style>

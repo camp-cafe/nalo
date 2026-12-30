@@ -1,0 +1,422 @@
+{
+  "red_spotted_loach": {
+    "path": "/game-assets/creatures/red_spotted_loach.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41058_Cre_3fish_hongzuanxiqiu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 41197
+  },
+  "yellow_dappled_koi": {
+    "path": "/game-assets/creatures/yellow_dappled_koi.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41060_Cre_3fish_lubanqianhuangjinli_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 52683
+  },
+  "yellow_boxfish": {
+    "path": "/game-assets/creatures/yellow_boxfish.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41285_Cre_3fish_xiangtun_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 55294
+  },
+  "banded_skimmer": {
+    "path": "/game-assets/creatures/banded_skimmer.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44095_Cre_4insect_yudaiqing_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 44219
+  },
+  "blue_riverdamselfly": {
+    "path": "/game-assets/creatures/blue_riverdamselfly.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44101_Cre_4insect_tianlandouniang_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 43501
+  },
+  "common_flangetail": {
+    "path": "/game-assets/creatures/common_flangetail.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44109_Cre_4insect_bawangyechunting_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 47204
+  },
+  "giant_helicopter_damselfly": {
+    "path": "/game-assets/creatures/giant_helicopter_damselfly.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44115_Cre_4insect_zhishengjidouniang_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 42939
+  },
+  "red_necked_longhorn_beetle": {
+    "path": "/game-assets/creatures/red_necked_longhorn_beetle.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44100_Cre_4insect_taohongjingtianniu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 46449
+  },
+  "white_lipped_snail": {
+    "path": "/game-assets/creatures/white_lipped_snail.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44106_Cre_4insect_huayuancongwoniu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 58820
+  },
+  "fiddler_crab": {
+    "path": "/game-assets/creatures/fiddler_crab.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43064_Cre_2biobeach_zhaochaoxie_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 66155
+  },
+  "sea_cactus": {
+    "path": "/game-assets/creatures/sea_cactus.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43068_Cre_2biobeach_haixianrenzhang_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 38231
+  },
+  "tuberculate_pebble_crab": {
+    "path": "/game-assets/creatures/tuberculate_pebble_crab.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43133_Cre_2biobeach_gedaquanxie_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 74924
+  },
+  "chum_salmon": {
+    "path": "/game-assets/creatures/chum_salmon.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41074_Cre_3fish_damahayu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 46647
+  },
+  "pond_smelt": {
+    "path": "/game-assets/creatures/pond_smelt.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41075_Cre_3fish_chizhaogongyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 46172
+  },
+  "cod": {
+    "path": "/game-assets/creatures/cod.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41298_Cre_3fish_xueyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 47970
+  },
+  "ocean_sunfish": {
+    "path": "/game-assets/creatures/ocean_sunfish.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41307_Cre_3fish_fanchetun_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 54332
+  },
+  "rosalia_longhorn_beetle": {
+    "path": "/game-assets/creatures/rosalia_longhorn_beetle.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44137_Cre_4insect_jilanxingtianniu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 51429
+  },
+  "snowy_window_firefly": {
+    "path": "/game-assets/creatures/snowy_window_firefly.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44136_Cre_4insect_jujiaoxueying_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 37510
+  },
+  "woolly_aphid": {
+    "path": "/game-assets/creatures/woolly_aphid.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44135_Cre_4insect_xuechong_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 41618
+  },
+  "yeti_isopod": {
+    "path": "/game-assets/creatures/yeti_isopod.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44128_Cre_4insect_xuerenshufu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 44373
+  },
+  "bubble_tip_anemone": {
+    "path": "/game-assets/creatures/bubble_tip_anemone.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43070_Cre_2biobeach_zhangtouhaikui_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 52066
+  },
+  "keeltail_mantis_shrimp": {
+    "path": "/game-assets/creatures/keeltail_mantis_shrimp.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43097_Cre_2biobeach_jiweichizhixiagu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 60491
+  },
+  "h84_blackspotted_pike": {
+    "path": "/game-assets/creatures/h84_blackspotted_pike.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41107_Cre_3fish_heibangouyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 40113
+  },
+  "h84_whitespotted_pike": {
+    "path": "/game-assets/creatures/h84_whitespotted_pike.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41106_Cre_3fish_baibangouyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 39950
+  },
+  "h84_giant_freshwater_stingray": {
+    "path": "/game-assets/creatures/h84_giant_freshwater_stingray.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41105_Cre_3fish_duolinshalihong_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 39243
+  },
+  "h84_silver_arowana": {
+    "path": "/game-assets/creatures/h84_silver_arowana.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41104_Cre_3fish_yinlongyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 38089
+  },
+  "h84_mint_tetra": {
+    "path": "/game-assets/creatures/h84_mint_tetra.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41098_Cre_3fish_bohexuancaidengyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 48141
+  },
+  "h84_redfin_pickerel": {
+    "path": "/game-assets/creatures/h84_redfin_pickerel.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41101_Cre_3fish_daiwengouyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 42209
+  },
+  "h84_argus_snakehead": {
+    "path": "/game-assets/creatures/h84_argus_snakehead.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41103_Cre_3fish_heiyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 49176
+  },
+  "h84_burtons_mouthbrooder": {
+    "path": "/game-assets/creatures/h84_burtons_mouthbrooder.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41099_Cre_3fish_boshirenliyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 59219
+  },
+  "h84_shiro_utsuri_koi": {
+    "path": "/game-assets/creatures/h84_shiro_utsuri_koi.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41102_Cre_3fish_xieli_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 47734
+  },
+  "h84_lyretail_killifish": {
+    "path": "/game-assets/creatures/h84_lyretail_killifish.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41100_Cre_3fish_xueliqijiang_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 47034
+  },
+  "h84_red_garra": {
+    "path": "/game-assets/creatures/h84_red_garra.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41097_Cre_3fish_danhongmotouyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 49049
+  },
+  "h84_noodlefish": {
+    "path": "/game-assets/creatures/h84_noodlefish.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41082_Cre_3fish_yinyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 40101
+  },
+  "h84_bluefin_tuna": {
+    "path": "/game-assets/creatures/h84_bluefin_tuna.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41328_Cre_3fish_heiwei_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 48798
+  },
+  "h84_sheepshead_wrasse": {
+    "path": "/game-assets/creatures/h84_sheepshead_wrasse.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41329_Cre_3fish_huangjintuelongtouyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 54157
+  },
+  "h84_round_ribbontail_ray": {
+    "path": "/game-assets/creatures/h84_round_ribbontail_ray.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41326_Cre_3fish_heibantiaoweihong_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 44558
+  },
+  "h84_peacock_flounder": {
+    "path": "/game-assets/creatures/h84_peacock_flounder.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41327_Cre_3fish_kongqueping_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 67787
+  },
+  "h84_peacock_sole": {
+    "path": "/game-assets/creatures/h84_peacock_sole.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41324_Cre_3fish_baota_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 56914
+  },
+  "h84_orangeside_triggerfish": {
+    "path": "/game-assets/creatures/h84_orangeside_triggerfish.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41321_Cre_3fish_zhenduojilintun_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 57036
+  },
+  "h84_bluespotted_ribbontail_ray": {
+    "path": "/game-assets/creatures/h84_bluespotted_ribbontail_ray.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41325_Cre_3fish_lanbantiaoweihong_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 41956
+  },
+  "h84_king_salmon": {
+    "path": "/game-assets/creatures/h84_king_salmon.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41320_Cre_3fish_diwanggui_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 46732
+  },
+  "h84_half_and_half_chromis": {
+    "path": "/game-assets/creatures/h84_half_and_half_chromis.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41322_Cre_3fish_banguangmiguangsaiyu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 53014
+  },
+  "h84_leopard_flounder": {
+    "path": "/game-assets/creatures/h84_leopard_flounder.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41323_Cre_3fish_shiping_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 63345
+  },
+  "h84_brown_marbled_grouper": {
+    "path": "/game-assets/creatures/h84_brown_marbled_grouper.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41319_Cre_3fish_laohuban_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 66917
+  },
+  "h84_pinktail_triggerfish": {
+    "path": "/game-assets/creatures/h84_pinktail_triggerfish.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/41318_Cre_3fish_jiaobanjitun_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 58855
+  },
+  "h84_blizzard_leopard_gecko": {
+    "path": "/game-assets/creatures/h84_blizzard_leopard_gecko.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44164_Cre_4insect_baofengxuebaowenshougong_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 35313
+  },
+  "h84_great_purple_hairstreak": {
+    "path": "/game-assets/creatures/h84_great_purple_hairstreak.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44163_Cre_4insect_baolvhuidie_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 76107
+  },
+  "h84_spotless_ladybug": {
+    "path": "/game-assets/creatures/h84_spotless_ladybug.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44124_Cre_4insect_xuehonghuanpiaochong_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 47615
+  },
+  "h84_blushing_snail": {
+    "path": "/game-assets/creatures/h84_blushing_snail.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44134_Cre_4insect_qingshanwoniu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 63402
+  },
+  "h84_gold_spotted_flower_chafer": {
+    "path": "/game-assets/creatures/h84_gold_spotted_flower_chafer.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44160_Cre_4insect_jinbanheihuajingui_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 51532
+  },
+  "h84_blue_dasher": {
+    "path": "/game-assets/creatures/h84_blue_dasher.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44159_Cre_4insect_laneshumaiqing_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 48921
+  },
+  "h84_golden_emperor_moth": {
+    "path": "/game-assets/creatures/h84_golden_emperor_moth.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44162_Cre_4insect_tengbaodacane_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 57622
+  },
+  "h84_army_ant": {
+    "path": "/game-assets/creatures/h84_army_ant.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44161_Cre_4insect_xingjunyi_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 39874
+  },
+  "h84_white_scarab_beetle": {
+    "path": "/game-assets/creatures/h84_white_scarab_beetle.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44155_Cre_4insect_baijingui_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 48863
+  },
+  "h84_giant_hornet": {
+    "path": "/game-assets/creatures/h84_giant_hornet.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44156_Cre_4insect_hutoufeng_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 53468
+  },
+  "h84_giant_land_snail": {
+    "path": "/game-assets/creatures/h84_giant_land_snail.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44158_Cre_4insect_baiyuwoniu_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 60075
+  },
+  "h84_pale_grass_blue": {
+    "path": "/game-assets/creatures/h84_pale_grass_blue.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/44157_Cre_4insect_cujianghuidie_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 64197
+  },
+  "h84_giant_isopod": {
+    "path": "/game-assets/creatures/h84_giant_isopod.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43120_Cre_2biobeach_dawangjuzuchong_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 58568
+  },
+  "h84_round_bald_crab": {
+    "path": "/game-assets/creatures/h84_round_bald_crab.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43121_Cre_2biobeach_feipangtutouxie_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 62271
+  },
+  "h84_crystal_crab": {
+    "path": "/game-assets/creatures/h84_crystal_crab.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43069_Cre_2biobeach_shuijingxie_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 69819
+  },
+  "h84_green_abalone": {
+    "path": "/game-assets/creatures/h84_green_abalone.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43115_Cre_2biobeach_huangjinbao_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 67127
+  },
+  "h84_calico_box_crab": {
+    "path": "/game-assets/creatures/h84_calico_box_crab.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43117_Cre_2biobeach_huabanxiangxie_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 75865
+  },
+  "h84_electric_blue_hermit_crab": {
+    "path": "/game-assets/creatures/h84_electric_blue_hermit_crab.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43072_Cre_2biobeach_xiuliyingkejijuxie_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 64729
+  },
+  "h84_red_swimming_crab": {
+    "path": "/game-assets/creatures/h84_red_swimming_crab.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43116_Cre_2biobeach_yongjiansuozixie_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 76202
+  },
+  "h84_regal_thorny_oyster": {
+    "path": "/game-assets/creatures/h84_regal_thorny_oyster.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43119_Cre_2biobeach_xingxinghaijuge_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 76476
+  },
+  "h84_deep_sea_clawed_lobster": {
+    "path": "/game-assets/creatures/h84_deep_sea_clawed_lobster.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43118_Cre_2biobeach_nihaiaoxia_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 56700
+  },
+  "h84_calling_fiddler_crab": {
+    "path": "/game-assets/creatures/h84_calling_fiddler_crab.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43113_Cre_2biobeach_chouzhaochaoxie_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 71952
+  },
+  "h84_whiteleg_shrimp": {
+    "path": "/game-assets/creatures/h84_whiteleg_shrimp.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43112_Cre_2biobeach_baiduixia_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 30267
+  },
+  "h84_stained_collector_urchin": {
+    "path": "/game-assets/creatures/h84_stained_collector_urchin.png",
+    "sourceUrl": "https://cdn.miracleparade.com/icons/full/43114_Cre_2biobeach_banmohaidan_b.png",
+    "credit": "© miHoYo / HoYoverse · Source: Miracle Parade",
+    "bytes": 69089
+  }
+}

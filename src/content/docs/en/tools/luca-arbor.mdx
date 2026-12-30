@@ -1,0 +1,23 @@
+---
+title: Luca Arbor 40-Level Planner
+description: Plan your Petit Planet Luca Arbor growth from Lv.1 to Lv.40, compare farming plots (35 to 90), neighbor cap (6 to 10), and fruit slots (1 to 10), and browse key milestones.
+tableOfContents: false
+---
+
+import LucaArborPlanner from '../../../../components/tools/LucaArborPlanner.tsx';
+import lucaData from '../../../../data/luca-arbor.json';
+
+<div class="nc-tool-wide not-content">
+  <LucaArborPlanner client:load data={lucaData} locale="en" />
+</div>
+
+## Related Guides
+
+- [Hybrids, Luca Arbor &amp; Recipes](/en/archive/farming-and-cooking/) — Full Luca Arbor unlocks, 3x3 crop mutations, and 153 dishes
+- [Planet Ecology &amp; Core Loops](/en/archive/planet-life/) — Daily progression pacing, biomes, and life systems
+
+## Data Notes
+
+- Raising the Luca Arbor from Lv.1 to Lv.40 requires a cumulative 1,000 Luca Points and returns 800 Luca Sprouts.
+- Launch data starts farming at 35 plots (reaching the 90-plot cap at Lv.29), expands neighbor capacity from 6 to 10, and unlocks up to 10 Luca Fruit display slots.
+- Your selected level range is saved locally in your browser (nalo:luca-level:v1) and never uploaded.

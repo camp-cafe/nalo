@@ -10,7 +10,7 @@ description: 露卡树 40 级成长解锁清单、九宫格作物变异与梦幻
 
 ---
 
-## 一、露卡树（Luca Arbor）40 级成长与解锁清单
+## 一、露卡树 40 级成长与解锁清单
 
 从种下第一颗「露卡种子」开始，将露卡树从 1 级培养至满级 40 级共需 **1,000 点露卡**（累计返还 **800 枚露芽**），并逐步长出沙滩、山脉、天气、流星雨，同时扩展农田上限与友邻入住名额[^gameta-luca]：
 
@@ -50,40 +50,53 @@ description: 露卡树 40 级成长解锁清单、九宫格作物变异与梦幻
 
 > **关键提醒**：变异作物**一旦采收就会失去变异形态**（可多次采收的作物亦然），若需调整布局请务必用铲子**整株移栽**；种植 Lv.3 解锁的「提品肥料」可提高变异概率。
 
+### 公测首发 17 种作物一览
+
+| 作物 | 作物 | 作物 | 作物 |
+| :--- | :--- | :--- | :--- |
+| <span class="nc-npc-cell"><img src="/game-assets/crops/wheat.webp" alt="" width="28" height="28" loading="lazy" />小麦</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/tomato.webp" alt="" width="28" height="28" loading="lazy" />番茄</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/rice.webp" alt="" width="28" height="28" loading="lazy" />水稻</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/strawberry.webp" alt="" width="28" height="28" loading="lazy" />草莓</span> |
+| <span class="nc-npc-cell"><img src="/game-assets/crops/carrot.webp" alt="" width="28" height="28" loading="lazy" />胡萝卜</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/garlic.webp" alt="" width="28" height="28" loading="lazy" />大蒜</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/potato.webp" alt="" width="28" height="28" loading="lazy" />土豆</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/corn.webp" alt="" width="28" height="28" loading="lazy" />玉米</span> |
+| <span class="nc-npc-cell"><img src="/game-assets/crops/pepper.webp" alt="" width="28" height="28" loading="lazy" />辣椒</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/eggplant.webp" alt="" width="28" height="28" loading="lazy" />茄子</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/cabbage.webp" alt="" width="28" height="28" loading="lazy" />卷心菜</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/dragon-fruit.webp" alt="" width="28" height="28" loading="lazy" />火龙果</span> |
+| <span class="nc-npc-cell"><img src="/game-assets/crops/cucumber.webp" alt="" width="28" height="28" loading="lazy" />黄瓜</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/blueberry.webp" alt="" width="28" height="28" loading="lazy" />蓝莓</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/melon.webp" alt="" width="28" height="28" loading="lazy" />甜瓜</span> | <span class="nc-npc-cell"><img src="/game-assets/crops/pineapple.webp" alt="" width="28" height="28" loading="lazy" />菠萝</span> |
+| <span class="nc-npc-cell"><img src="/game-assets/crops/passion-fruit.webp" alt="" width="28" height="28" loading="lazy" />百香果</span> | — | — | — |
+
 ### 2. 花卉杂交基础与 18 条原生配方
-花卉杂交同样遵循 **同花系、亲本相邻（周围 8 格含斜角）、留出空格、浇水（访客帮忙浇水可提概率）** 的原则，每日全岛最多长出 **10 株**新杂交花[^gamenavi-farm]：
-- **采摘耐久（待考）**：Uncommon 档可采 7 次、Rare 档 6 次、Stellar 档 5 次后退回普通花色。
+:::tip[已上线交互工具 & 全 14 种花卉扩展]
+下方保留的是早期整理的 6 种母星原生花速查。想查询 <strong>全 14 种 / 93 色花卉（含星屿花卉与沐雪季冰凌花）的 51 条配方</strong>、规划花田沙盘、记录采摘耐久或对比社区推断模型，请直接打开 [花卉杂交计算器与花田沙盘](/tools/flower-breeding/)。染发相关用途见 [魔发小铺与染发机制指南](/archive/hair-dye/)。
+:::
+花卉杂交同样遵循 **同花系、亲本相邻（周围 8 格含斜角）、留出空格、浇水（访客帮忙浇水可提概率）** 的原则，每日全岛最多长出 **10 株** 新杂交花[^gamenavi-farm]：
+- **采摘耐久（待考）**：一阶蓝档可采 7 次、二阶紫档 6 次、三阶金档 5 次后退回普通花色。
 - **禾夏花系配方**：
-  - **星光百合（Lily）**：黄 + 白 → 金黄（Uncommon）；青绿 + 青绿 → 淡紫（Uncommon）；淡紫 + 淡紫 → 黑天鹅绒（Rare）
-  - **雏菊（Daisy）**：黄 + 白 → 香槟（Uncommon）；青绿 + 青绿 → 青柠（Uncommon）；香槟 + 青柠 → 紫罗兰（Rare）
-  - **月轮玫瑰（Mooncycle Rose）**：粉 + 蓝 → 淡紫（Uncommon）；青绿 + 青绿 → 奶油白（Uncommon）；淡紫 + 淡紫 → 黑天鹅绒（Rare）
+  - **百合**：白百合 + 黄百合 → 灿黄百合（一阶蓝）；青百合 + 青百合 → 紫霞百合（一阶蓝）；紫霞百合 + 紫霞百合 → 黑绒百合（二阶紫）
+  - **雏菊**：白雏菊 + 黄雏菊 → 淡粉雏菊（一阶蓝，测试期曾称香槟雏菊）；青雏菊 + 青雏菊 → 青夏雏菊（一阶蓝）；淡粉雏菊 + 青夏雏菊 → 堇紫雏菊（二阶紫）
+  - **月季**：粉月季 + 蓝月季 → 紫霞月季（一阶蓝）；青月季 + 青月季 → 奶黄月季（一阶蓝）；紫霞月季 + 紫霞月季 → 黑绒月季（二阶紫）
 - **塔法花系配方**：
-  - **向日葵（Sunflower）**：黄 + 红 → 橘红（Uncommon）；绿 + 绿 → 奶油白（Uncommon）；橘红 + 奶油白 → 粉彩粉（Rare）
-  - **帝王花（King Protea）**：紫 + 白 → 腮红粉（Uncommon）；红 + 红 → 赭石（Uncommon）；赭石 + 赭石 → 日落橘（Rare）
-  - **孤挺花（Amaryllis）**：红 + 白 → 腮红粉（Uncommon）；橙 + 橙 → 金丝雀黄（Uncommon）；金丝雀黄 + 金丝雀黄 → 青柠（Rare）
+  - **向日葵**：红向日葵 + 黄向日葵 → 炽橙向日葵（一阶蓝）；绿向日葵 + 绿向日葵 → 奶黄向日葵（一阶蓝）；炽橙向日葵 + 奶黄向日葵 → 淡粉向日葵（二阶紫）
+  - **帝王花**：紫帝王花 + 白帝王花 → 奶桃帝王花（一阶蓝）；红帝王花 + 红帝王花 → 瑰茶帝王花（一阶蓝）；瑰茶帝王花 + 瑰茶帝王花 → 炽霞帝王花（二阶紫）
+  - **朱顶红**：红朱顶红 + 白朱顶红 → 奶桃朱顶红（一阶蓝）；橘朱顶红 + 橘朱顶红 → 雀黄朱顶红（一阶蓝）；雀黄朱顶红 + 雀黄朱顶红 → 青夏朱顶红（二阶紫）
 
 ---
 
 ## 三、全料理图鉴：三大厨具、153 道食谱与六大增益
 
-除了野咖啡吧台的招牌饮品外，《星布谷地》的日常烹饪共覆盖 **三大厨具**——**烹饪锅（Cooking Pot）**、**搅拌机（Blender）**与**烤箱（Oven）**，公测官方图鉴共收录 **153 道正式食谱**[^gamenavi-cook]：
+除了野咖啡吧台的招牌饮品外，《星布谷地》的日常烹饪共覆盖 **三大厨具**——**烹饪锅**、**搅拌机** 与 **烤箱**，公测官方图鉴共收录 **153 道正式食谱**[^gamenavi-cook]：
 
 | 食谱品阶 | 收录数量 | 解锁 / 获取方式 |
 | :--- | :--- | :--- |
-| **简易料理（Simple）** | 53 道 | 初期解锁或主线 / 友邻赠送 |
-| **招牌料理（Signature）** | 43 道 | 烹饪技能 **Lv.5** 起逐步解锁 |
-| **宴会料理（Banquet）** | 32 道 | 烹饪技能 **Lv.8** 起逐步解锁 |
-| **秘传料理（Secret）** | 25 道 | 探索、友邻高好感或特定事件解锁 |
+| **简易料理** | 53 道 | 初期解锁或主线 / 友邻赠送 |
+| **招牌料理** | 43 道 | 烹饪技能 **Lv.5** 起逐步解锁 |
+| **宴会料理** | 32 道 | 烹饪技能 **Lv.8** 起逐步解锁 |
+| **秘传料理** | 25 道 | 探索、友邻高好感或特定事件解锁 |
 | **特殊补充** | 8 道奇迹盛宴 + 若干失败「神秘料理」 | 失败产物可用于特定友邻（如云果不排斥神秘菜肴）或趣味收集 |
 
-### 实用生活增益（Buff）体系
+### 实用生活增益体系
 公测版本强化了料理在日常劳作中的功能性，食用对应菜品有概率触发以下 **6 种生活增益**：
-1. **快速翻土（Quick Tilling）**：提升铲子开垦与挖坑速度。
-2. **大力播洒（Power Spread）**：一阶可让单次浇水或施肥覆盖周围最多 **12 格**（可用 4 次），推荐菜品包括「清炒时蔬」「沁凉水果面」「番茄龙虾浓汤」。
-3. **垂钓之力（Angler's Strength）**：辅助钓鱼对抗，提升大鱼上钩稳定性。
-4. **轻盈步伐（Lightfoot）**：潜行靠近海滨或陆生生物时更不易惊扰目标（如抓螯龙虾）。
-5. **强力一击（Mighty Strike）**：提高砍伐或采矿时的效率。
-6. **分享喜悦（Spreading Joy）**：社交与多人互动类氛围增益。
+1. **快速翻土**：提升铲子开垦与挖坑速度。
+2. **大力播洒**：一阶可让单次浇水或施肥覆盖周围最多 **12 格**（可用 4 次），推荐菜品包括「清炒时蔬」「沁凉水果面」「番茄龙虾浓汤」。
+3. **垂钓之力**：辅助钓鱼对抗，提升大鱼上钩稳定性。
+4. **轻盈步伐**：潜行靠近海滨或陆生生物时更不易惊扰目标（如抓螯龙虾）。
+5. **强力一击**：提高砍伐或采矿时的效率。
+6. **分享喜悦**：社交与多人互动类氛围增益。
 
 ---
 
